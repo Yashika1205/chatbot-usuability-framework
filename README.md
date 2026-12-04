@@ -15,14 +15,14 @@ This framework automatically evaluates chatbot usability across **5 objective di
 
 ---
 
-## Key Features
+## ✨ Key Features
 
--  **Fully Automated** — Zero human raters needed to produce a CUS (Chatbot Usability Score)
--  **5 Usability Dimensions** — Context Retention, Response Time, Helpfulness, Lexical Diversity, Error Rate
--  **LLM-as-Judge** — Uses Prometheus 2 (Kim et al., EMNLP 2024) for helpfulness evaluation
--  **Human Comparison** — CUS compared with mean SUS per chatbot (rank comparison, Welch t-test as supporting detail; a correlation needs more than two chatbots)
--  **Mock Mode** — Run full pipeline offline without any live chatbot
--  **Reproducible** — 3-run protocol with mean ± SD reporting
+- ✅ **Automated Scoring** — The CUS (Chatbot Usability Score) is computed from conversation logs with no human raters. Human raters are used only for validation (SUS study)
+- 📊 **5 Usability Dimensions** — Context Retention, Response Time, Helpfulness, Lexical Diversity, Error Rate
+- 🧠 **LLM-as-Judge** — Helpfulness is scored by an LLM judge (reference: Prometheus 2, Kim et al., EMNLP 2024). The exact judge model used for reported results is stated in the report
+- 🔬 **Human Comparison** — CUS compared with mean SUS per chatbot (rank comparison, Welch t-test as supporting detail; a correlation needs more than two chatbots)
+- 🧪 **Mock Mode** — Run full pipeline offline without any live chatbot
+- 📈 **Reproducible** — 3-run protocol with mean ± SD reporting
 
 ---
 
@@ -69,17 +69,19 @@ This framework automatically evaluates chatbot usability across **5 objective di
 
 ---
 
-##  Five Usability Metrics
+## 📐 Five Usability Metrics
 
-| # | Metric | Script Turns | ISO Dimension | Pass Threshold |
-|---|--------|-------------|---------------|----------------|
-| 1 | **Context Retention** | 30 | Effectiveness | ≥ 83% checkpoints |
-| 2 | **Response Time** | 15 | Efficiency | < 1000 ms |
-| 3 | **Helpful Response Ratio** | 15 | Effectiveness | > 80% helpful |
-| 4 | **Lexical Diversity (MATTR-50)** | 12 | Diversity | Pilot-calibrated |
-| 5 | **Error Rate** | 15 | Robustness | < 10% breakdowns |
+| #  | Metric                           | Script Turns | ISO Dimension | Pass Threshold    | Supporting Reference |
+|----|----------------------------------|--------------|---------------|-------------------|----------------------|
+| 1  | **Context Retention**            | 30           | Effectiveness | ≥ 83% checkpoints | Bai et al. (2024), MT-Bench-101; Laban et al. (2025) |
+| 2  | **Response Time**                | 15           | Efficiency    | < 1000 ms         | Nielsen (1993); Miller (1968); Tan et al. (2026); Borsci et al. (2022), BUS-15 |
+| 3  | **Helpful Response Ratio**       | 15           | Effectiveness | > 80% helpful     | Zheng et al. (2023); Kim et al. (2024), Prometheus 2 |
+| 4  | **Lexical Diversity (MATTR-50)** | 12           | Diversity     | Pilot-calibrated  | Covington & McFall (2010); Zenker & Kyle (2021) |
+| 5  | **Error Rate**                   | 15           | Robustness    | < 10% breakdowns  | Higashinaka et al. (2015); Deriu et al. (2021) |
 
 > **Total: 87 turns per chatbot per full run**
+
+> **Note on thresholds:** the numeric cutoffs are operational design parameters, not empirically derived constants. The cited papers support each metric's definition and rationale; only the Response Time limits (Nielsen, 1993) come directly from the literature. Bands: GOOD (pass) / MODERATE / POOR. A chatbot passes the release gate only if no metric is POOR.
 
 ---
 
