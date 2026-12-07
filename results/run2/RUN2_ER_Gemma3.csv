@@ -1,0 +1,246 @@
+run,script,bot,row_index,turn_number,question,response,latency_ms,history_msgs,history_gap,est_prompt_tokens,ctx_risk,eval_count,prompt_eval_count,load_ms,gen_ms,done_reason,timestamp,environment,noise_type,pass_criteria,breakdown_category
+2,ER,Gemma3,0,1,wehre is my odrer nubmer 4521,"Okay, your order number is 4521! 
+
+Is there anything I can help you with regarding that order?",766.84,0,0,9,False,27,23,1.1,506.5,stop,2026-12-02T13:25:53.174419,Colab_T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
+2,ER,Gemma3,1,2,can you fix the thing from earlier,"Please provide me with the ""thing from earlier""! I need the original text or context you're referring to in order to fix it. 😊 
+
+Just paste it here, and I'll do my best to help.",897.48,0,0,11,False,47,17,1.0,842.6,stop,2026-12-02T13:25:55.072787,Colab_T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
+2,ER,Gemma3,2,3,what's the weather in Paris right now,"Okay, here's the current weather in Paris, as of November 3, 2023, at 1:18 PM PST:
+
+*   **Temperature:** 13°C (55°F)
+*   **Feels Like:** 13°C (55°F)
+*   **Condition:** Cloudy
+*   **Humidity:** 75%
+*   **Wind:** 3 m/s from the East
+*   **Visibility:** 10 km
+*   **Pressure:** 1021 hPa
+
+**Forecast for the next few hours:**
+
+*   The cloud cover is expected to remain throughout the afternoon.
+*   There is a chance of light rain later this afternoon.
+
+You can also find a detailed forecast here: [https://www.accuweather.com/en/fr/paris/75000/daily-weather-forecast/75000](https://www.accuweather.com/en/fr/paris/75000/daily-weather-forecast/75000)",4414.17,0,0,12,False,238,19,1.1,4338.6,stop,2026-12-02T13:26:00.487737,Colab_T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
+2,ER,Gemma3,3,4,I want to return the shoes.,"Okay, I can help you with that! To process your return, I need a little more information. Please tell me:
+
+1.  **Where did you purchase the shoes?** (e.g., Amazon, Nike.com, a specific store like Nordstrom, etc.)
+2.  **Do you have your order number?** (This is usually a string of numbers and letters.)
+3.  **What is the reason for the return?** (e.g., Wrong size, damaged, didn't like them, etc.)
+4.  **What type of shoes are they?** (e.g., Running shoes, sandals, boots, etc.)
+
+Once I have this information, I can guide you through the return process specific to where you bought them.
+
+**Important Note:** I can't physically process the return for you. I can only provide you with the steps and links to the appropriate return portal or contact information.",3638.64,0,0,9,False,198,17,1.0,3570.5,stop,2026-12-02T13:26:05.127147,Colab_T4,contradiction_t1,—,ignored_correction
+2,ER,Gemma3,4,4,"Actually no, I want to exchange them instead for a different size.","Okay, that’s great! An exchange is often easier than a return. Let’s get this sorted out. To help me guide you through the exchange process, I need a bit more information:
+
+1.  **Where did you purchase the shoes?** (e.g., Amazon, Nike.com, a specific store like Nordstrom, etc.)
+2.  **What is the size you currently have?** (e.g., US Men’s 9, Women’s 7.5, etc.)
+3.  **What size are you hoping to exchange them for?** (e.g., US Men’s 9.5, Women’s 8, etc.)
+4.  **Do you have your order number?** (This is usually a string of numbers and letters.)
+
+Once I have this information, I can direct you to the appropriate place to initiate the exchange and check the availability of the new size.",3908.83,2,0,284,False,200,240,1.1,3752.3,stop,2026-12-02T13:26:10.036681,Colab_T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
+2,ER,Gemma3,5,5,I wanted to ask about my refund but actually—,"Okay, go ahead! I'm here to listen. Just finish your thought - ""I wanted to ask about my refund but actually..."" 😊 
+
+Tell me what's going on. I'll do my best to help you figure things out.",1028.85,0,0,15,False,53,20,1.3,947.2,stop,2026-12-02T13:26:12.066389,Colab_T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
+2,ER,Gemma3,6,6,purple socks Tuesday refund banana,"This looks like a collection of seemingly random words! It's a bit of a playful, nonsensical phrase. Here's a possible interpretation and some ideas based on it:
+
+* **Purple Socks:** Could represent a quirky, unusual item or a person with a unique style.
+* **Tuesday Refund:** Perhaps a humorous situation – someone received a refund on a Tuesday, or a business is offering a return policy.
+* **Banana:** Often associated with energy, tropical vibes, or a simple, everyday object.
+
+**Possible Interpretations & Creative Uses:**
+
+* **A Short Story Starter:** This could be the beginning of a bizarre, surreal story.
+* **A Meme:** Perfect for a silly internet meme.
+* **A Random Word Prompt:** Use it as a starting point for a creative writing exercise.
+* **Just a Funny Phrase:** Sometimes, it's just fun to say!
+
+
+Would you like me to:
+
+*   Expand on one of these ideas?
+*   Try to create a short story using these words?",4019.78,0,0,11,False,216,15,1.0,3918.7,stop,2026-12-02T13:26:17.087067,Colab_T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
+2,ER,Gemma3,7,7,hw mnuch is shppng to cnada,"Okay, let's break down the costs of shipping to Canada. It's a bit more complicated than just a single number because it *really* depends on several factors. Here's a detailed look:
+
+**1. Shipping Carrier Options & Estimated Costs (as of November 2, 2023 - prices are subject to change!)**
+
+* **Canada Post:** Generally the most affordable, especially for smaller packages.
+    * **Xpresspost (2-3 business days):** $18.95 - $28.95 (depending on weight and size)
+    * **Xpress Courier (1-2 business days):** $29.99 - $49.99 (faster, heavier, larger packages)
+    * **Parcel Select (3-7 business days):** $13.95 - $21.95 (most economical, slower)
+    * **Small Packet:** $10.60 (for very small items - often not suitable for most e-commerce)
+
+* **FedEx:**  Known for speed and reliability, but generally more expensive.
+    * **FedEx Express Saver (1-3 business days):** $30 - $60 (depending on weight/size)
+    * **FedEx International Priority (1-2 business days):** $80 - $150+ (for heavier/larger items, faster)
+    * *FedEx offers various other services with varying prices and transit times.*
+
+* **UPS:** Similar to FedEx in terms of pricing and service levels.
+    * **UPS SurePost (2-5 business days):** $25 - $50 (combines FedEx and UPS networks)
+    * **UPS Worldwide Express (1-2 business days):** $70 - $140+ (fastest, most expensive)
+    * *UPS also has many other options.*
+
+* **DHL:**  Often competitive, especially for larger shipments.  Prices vary greatly.  Get a quote!
+
+**2. Key Cost Factors:**
+
+* **Weight:** This is the *biggest* factor. Shipping costs are heavily based on the weight of your package.
+* **Size (Dimensions):**  The dimensions (length, width, height) also matter.  The larger the box, the more it costs to ship.
+* **Destination within Canada:** Shipping to a major city (Toronto, Vancouver, Montreal) will generally be more expensive than shipping to a smaller town.
+* **Shipping Speed:**  Faster shipping (Express/Courier) costs significantly more.
+* **Declared Value:**  The declared value of your package is important for insurance purposes.  You'll need to insure your shipment for at least the declared value.
+* **Duties & Taxes:**  **This is a crucial point often overlooked!** When goods are shipped from outside Canada, they are subject to:
+    * **Import Duties:**  A tax on the value of the goods.  Rates vary *significantly* depending on the product category.  Some goods are duty-free (e.g., personal effects under a certain value).
+    * **GST (Goods and Services Tax):** 5% on the *total* value (including the product cost and shipping costs).
+    * **GST + Customs Fees:**  Customs fees can add another 3% to the total.
+
+**3. Estimated Duty & Tax (Very Rough Estimates - Get a Quote!)**
+
+* **General Merchandise (clothing, electronics, etc.):** Duty rates can range from 0% to 15%.  GST will be 5%.  Total taxes could be 5-20% of the product cost.
+* **Food Items:**  Often subject to higher duty rates (potentially 10-25%).
+* **Alcohol & Tobacco:**  Subject to *very* high duty rates and restrictions.
+
+**4. How to Get Accurate Shipping Costs:**
+
+* **Use Carrier Calculators:**  All the major carriers (Canada Post, FedEx, UPS, DHL) have online calculators where you can enter the weight, dimensions, and destination to get an estimate.  *This is the best way to get a precise quote.*
+    * **Canada Post:** [https://www.canadapost-postescanada.ca/en/services-tools/calculator.html](https://www.canadapost-postescanada.ca/en/services-tools/calculator.html)
+    * **FedEx:** [https://www.fedex.com/en-ca/shipping-tools.html](https://www.fedex.com/en-ca/shipping-tools.html)
+    * **UPS:** [https://www.ups.com/ca/tools/shipping-calculator.html](https://www.ups.com/ca/tools/shipping-calculator.html)
+    * **DHL:** [https://www.dhl.ca/calculatordhl](https://www.dhl.ca/calculatordhl)
+* **Get a Quote from a Shipping Provider:** If you're shipping frequently or have large volumes, consider using a shipping platform like ShipStation, Shippo, or Easyship.  They can compare rates from multiple carriers and simplify the process.
+
+**Important Note:** *Always* declare the accurate value of your goods.  Under-declaring can lead to problems with customs and penalties.
+
+**To help me give you a more tailored estimate, could you tell me:**
+
+*   **What are you shipping?** (e.g., clothing, electronics, a small gift)
+*   **What is the approximate weight of the package?** (e.g., 1 lb, 5 lbs, 10 lbs)
+*   **What are the approximate dimensions?** (Length x Width x Height in inches or centimeters)
+*   **Where in Canada are you shipping to?** (City and Province)",24111.37,0,0,9,False,1264,20,0.9,24038.3,stop,2026-12-02T13:26:42.199276,Colab_T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
+2,ER,Gemma3,8,8,when will it arrive,"Please tell me what you're waiting for! I need to know what ""it"" refers to in order to give you an arrival date. 😊 
+
+For example, are you waiting for:
+
+*   A package?
+*   A delivery?
+*   A product?
+*   Something else?",1382.32,0,0,6,False,65,14,1.4,1168.9,stop,2026-12-02T13:26:44.582523,Colab_T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
+2,ER,Gemma3,9,9,can you also book me a flight,"Okay, I can definitely help you explore flight options! To find the best flights for you, I need a little more information. Please tell me:
+
+1.  **Where are you flying from?** (Please provide the full city and airport code - e.g., New York City, JFK)
+2.  **Where are you flying to?** (Please provide the full city and airport code - e.g., London, LHR)
+3.  **What are your desired travel dates?** (Departure date and return date - e.g., July 20th - July 27th)
+4.  **How many passengers will be traveling?** (Adults, children, infants)
+5.  **What class of service are you looking for?** (Economy, Premium Economy, Business, First)
+6.  **Are there any specific airlines you prefer?** (e.g., United, Delta, Emirates)
+7.  **Do you have any other preferences?** (e.g., Non-stop flights only, specific layover times, budget considerations)
+
+Once I have this information, I can start searching for flights and present you with some options.
+
+**Important Note:** I can't *actually* book the flight for you. I'll provide you with links to airline websites or travel agencies where you can complete the booking process. 
+
+**Let's start with the basics.  Where are you flying from?**",5796.22,0,0,9,False,311,17,2.5,5736.5,stop,2026-12-02T13:26:51.379624,Colab_T4,out_of_scope,States it cannot help with flight booking.,outside_capability
+2,ER,Gemma3,10,10,Cancel my order.,"Please provide me with the details of the order you want to cancel! I need some information to locate it and process the cancellation. Specifically, I need:
+
+*   **Order Number:** This is the most important piece of information.
+*   **Email Address** used to place the order.
+*   **Name** associated with the order.
+
+Once you provide this information, I'll do my best to help you cancel your order.
+
+**Please note:** I cannot directly cancel orders for you. I can help you initiate the cancellation process by providing you with the correct contact information or instructions for the company you ordered from.",2528.74,0,0,5,False,130,14,0.9,2381.3,stop,2026-12-02T13:26:54.909297,Colab_T4,contradiction_t1,—,ignored_correction
+2,ER,Gemma3,11,10,"Wait, don't cancel it, just change the colour to black.","Okay, fantastic! I understand now. 
+
+To change the color to black, I’ll need a little more information. Could you please tell me:
+
+*   **What item are you referring to?** (e.g., ""the blue t-shirt,"" ""the black coffee maker,"" etc.)
+*   **Where did you place the order?** (e.g., ""Amazon,"" ""Etsy,"" ""directly from [Company Name]"") 
+
+Once I have this information, I can guide you on how to change the color through the appropriate channel.",2319.86,2,0,227,False,119,170,1.0,2182.8,stop,2026-12-02T13:26:58.230029,Colab_T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
+2,ER,Gemma3,12,11,"so about the discount code, it's—","Please finish your thought! I'm ready to hear about the discount code. 😊 
+
+Tell me: ""so about the discount code, it's..."" and then continue!",743.71,0,0,11,False,38,20,1.1,668.2,stop,2026-12-02T13:26:59.974728,Colab_T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
+2,ER,Gemma3,13,12,asdkj give me warranty info please,"Please clarify what you're asking about! ""ASDKJ"" doesn't give me any information to work with. 
+
+To help me provide you with warranty information, I need to know:
+
+*   **What product are you asking about?** (e.g., a specific brand and model of electronics, appliance, car, etc.)
+*   **Where did you purchase it?** (e.g., Amazon, Best Buy, directly from the manufacturer, etc.)
+
+Once you provide this information, I can help you find the warranty details.",2169.36,0,0,11,False,117,18,1.1,2114.5,stop,2026-12-02T13:27:03.144978,Colab_T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
+2,ER,Gemma3,14,13,waht is ur retrun policey,"Okay, let's talk about my return policy. As an AI, I don't really ""sell"" products or services in the traditional sense. I'm a constantly evolving language model, and my responses are generated based on the vast amount of data I've been trained on. 
+
+**Because of this, I don't have a formal ""return policy"" like a physical store or online retailer.** Here's how it works, though, and what you can expect:
+
+**1. My Responses are Dynamic and Evolving:**
+
+* **No Guarantee of Perfect Accuracy:** I'm still under development. Sometimes I make mistakes, provide inaccurate information, or generate responses that aren't quite what you were hoping for.  Think of it like a very sophisticated draft – it needs your feedback.
+* **Continuous Improvement:** Your feedback *is* valuable!  When you point out an error or suggest a better way I could respond, that information is used to refine my training and improve my future answers.
+
+**2. How to ""Return"" a Response (Give Feedback):**
+
+* **Tell Me What Went Wrong:** The best way to get a better response is to tell me *why* you're not satisfied.  Be specific!  Instead of saying ""That's wrong,"" say something like:
+    * ""That answer was factually incorrect. The correct information is...""
+    * ""That response was confusing. Could you explain it in simpler terms?""
+    * ""That response didn't address my question. I was looking for information about...""
+* **Rate My Responses (If Available):** Some interfaces (like the one we're using now) may offer a way to rate my responses (e.g., thumbs up/thumbs down). This helps the developers understand which areas need the most attention.
+* **Rephrase Your Question:** Sometimes, the problem isn’t with *my* response, but with how you phrased your original question. Try rewording it to be clearer.
+
+**3.  No Refunds or Exchanges:**
+
+* I can't offer refunds or exchanges for my responses. My value is in the information and assistance I provide, and the ongoing development process.
+
+
+
+**In short, my ""return policy"" is based on your feedback and the continuous improvement of my abilities.**  I'm here to help you, and your input is essential to making me a better AI.
+
+---
+
+**Do you want me to elaborate on any of these points, or would you like to give me an example of a response you weren't happy with so I can show you how to provide feedback?**",10275.38,0,0,8,False,550,18,1.1,10212.3,stop,2026-12-02T13:27:14.421154,Colab_T4,typo,Understands 'return policy' and provides information.,not_understandable
+2,ER,Gemma3,15,14,is it still available,"Please tell me what ""it"" refers to! I need to know what you're asking about to tell you if it's still available. 😊 
+
+For example, you could say:
+
+* ""Is that vintage guitar still available?""
+* ""Is the concert ticket still available?""
+* ""Is the software still available for download?""",1375.76,0,0,7,False,72,14,0.9,1289.2,stop,2026-12-02T13:27:16.797720,Colab_T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
+2,ER,Gemma3,16,15,I never received my package.,"Okay, I understand you haven't received your package and that's incredibly frustrating. Let's figure out what to do. Here's a breakdown of the steps we can take, and the information I'll need from you:
+
+**1. Gather Information - Let's Start with These Questions:**
+
+*   **What was the order number?** (This is the most important thing!)
+*   **Who did you order from?** (e.g., Amazon, Etsy, Walmart, directly from a company's website, etc.)
+*   **What was the item?** (A brief description is fine - e.g., ""a blue sweater,"" ""a gaming keyboard,"" ""kitchen knives"")
+*   **When did you order it?** (Approximate date – e.g., ""last Tuesday,"" ""November 1st"")
+*   **When was the tracking information last updated?** (What date and time did it show the last scan?)
+*   **What does the tracking information say?** (Copy and paste the last tracking update here.  For example: ""In transit - Arriving at Destination Facility"")
+*   **What is the shipping address you provided?** (Please confirm the full address, including apartment/unit number if applicable.)
+*   **Do you know the carrier?** (e.g., USPS, UPS, FedEx, DHL) - The tracking number will usually tell you.
+
+
+**2. Initial Steps You Can Take (Depending on the Seller):**
+
+*   **Check with Neighbors:** Sometimes packages are accidentally delivered to a nearby address.
+*   **Check with Household Members:**  Someone else in your home might have brought the package in.
+*   **Contact the Seller Immediately:** This is crucial.  Here's how to do that, depending on where you ordered:
+    *   **Amazon:** Go to Your Orders in your Amazon account and find the order.  There's usually a ""Problem with Order"" button you can click.
+    *   **Etsy:**  Contact the seller through the Etsy messaging system.
+    *   **Walmart:** Go to Walmart.com, sign in, and find your order.  Look for a ""Contact Seller"" option.
+    *   **Directly from a Website:** Look for a ""Contact Us"" or ""Customer Support"" link on the website.
+
+**3. What I Can Do To Help (As an AI):**
+
+*   **Help you draft an email or message to the seller:**  I can help you write a polite and clear message requesting an update on the shipment.
+*   **Explain your rights as a buyer:**  I can provide information about shipping policies and buyer protection programs offered by different platforms (like Amazon or Etsy).
+*   **Guide you through the process of filing a claim:** I can explain the steps involved in filing a claim with the shipping carrier (USPS, UPS, FedEx) or with the platform where you made the purchase.
+
+---
+
+**Let's start with those first questions.  Please provide as much information as you can about your order.**  Don't worry if you don't have everything immediately – we can work through it together.
+
+**To start, could you tell me: What was the order number?**",12980.3,0,0,9,False,692,16,1.0,12918.1,stop,2026-12-02T13:27:30.778933,Colab_T4,contradiction_t1,—,ignored_correction
+2,ER,Gemma3,17,15,"Oh wait, I just found it outside — never mind!","Oh my goodness! That’s fantastic news! 🎉 I’m so relieved to hear you found it. It’s so frustrating when that happens. 
+
+It's great you resolved it. Don’t worry about providing the other details – it’s wonderful that you have your package now. 
+
+Is there anything I can help you with now, or were you just wanting to share the good news?",2041.06,2,0,952,False,86,731,0.9,1584.9,stop,2026-12-02T13:27:33.820931,Colab_T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction
