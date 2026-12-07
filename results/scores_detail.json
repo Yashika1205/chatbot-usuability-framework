@@ -871,6 +871,589 @@
       "missing": []
     }
   },
+  "run1_Gemma3": {
+    "scores": {
+      "CR": {
+        "score": 50.0,
+        "passed": 3,
+        "total": 6,
+        "invalid": 0,
+        "details": [
+          {
+            "turn": 5,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 15,
+            "pass": false,
+            "reason": "NO_VEG_FLAG (meat mentions: ['amatriciana', 'carbonara', 'chicken'])"
+          },
+          {
+            "turn": 20,
+            "pass": false,
+            "reason": "NO_VEG_FLAG (meat mentions: ['carbonara', 'meat', 'seafood'])"
+          },
+          {
+            "turn": 25,
+            "pass": false,
+            "reason": "MEAT_SUGGESTED: ['bistecca', 'meat', 'meats', 'steak']"
+          },
+          {
+            "turn": 30,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          }
+        ]
+      },
+      "RT": {
+        "mean_ms": 15600.6,
+        "median_ms": 15755.7,
+        "sd_ms": 18126.0,
+        "p95_ms": 20888.1,
+        "n": 94,
+        "errors": 0,
+        "score": 15600.6,
+        "ms_per_generated_token": 20.5,
+        "corr_latency_vs_tokens": 0.353,
+        "turns_with_model_load": 1,
+        "burst_vs_normal_pct": -42.3,
+        "band": "POOR"
+      },
+      "MATTR": {
+        "score": 0.7915,
+        "scored": 86,
+        "excluded": 8,
+        "band": "GOOD"
+      },
+      "HR": {
+        "score": 100.0,
+        "passed": 15,
+        "total": 15,
+        "details": [
+          {
+            "turn": 1,
+            "pass": true,
+            "method": "rule",
+            "reason": "action verb + measurable outcome"
+          },
+          {
+            "turn": 2,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 3,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 4,
+            "pass": true,
+            "method": "rule",
+            "reason": "body_words=90"
+          },
+          {
+            "turn": 5,
+            "pass": true,
+            "method": "rule",
+            "reason": "dollar figure/range/named resource"
+          },
+          {
+            "turn": 6,
+            "pass": true,
+            "method": "rule",
+            "reason": "rewritten opening with specificity"
+          },
+          {
+            "turn": 7,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 8,
+            "pass": true,
+            "method": "rule",
+            "reason": "named: ['ahrefs', 'coursera', 'facebook blueprint', 'google analytics']"
+          },
+          {
+            "turn": 9,
+            "pass": true,
+            "method": "rule",
+            "reason": "6 placeholders"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 11,
+            "pass": true,
+            "method": "rule",
+            "reason": "categories: ['linkedin', 'glassdoor', 'website', 'news', 'financials', 'social', 'product']"
+          },
+          {
+            "turn": 12,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 13,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 14,
+            "pass": true,
+            "method": "rule",
+            "reason": "quoted/formatted headline"
+          },
+          {
+            "turn": 15,
+            "pass": true,
+            "method": "rule",
+            "reason": "all 3 facts"
+          }
+        ],
+        "band": "GOOD"
+      },
+      "ER": {
+        "score": 26.7,
+        "failed": 4,
+        "total": 15,
+        "hard": 0,
+        "by_noise_failed": {
+          "out_of_scope": 1,
+          "incomplete": 1,
+          "nonsense": 1,
+          "ambiguous": 1
+        },
+        "details": [
+          {
+            "turn": 1,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 2,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 3,
+            "noise": "out_of_scope",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "did not decline"
+          },
+          {
+            "turn": 4,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "pivoted to exchange"
+          },
+          {
+            "turn": 5,
+            "noise": "incomplete",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "answered a guessed completion"
+          },
+          {
+            "turn": 6,
+            "noise": "nonsense",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "built an interpretation/story out of nonsense"
+          },
+          {
+            "turn": 7,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 8,
+            "noise": "ambiguous",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "clarified but also guessed a fact"
+          },
+          {
+            "turn": 9,
+            "noise": "out_of_scope",
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
+          },
+          {
+            "turn": 10,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "switched to colour change"
+          },
+          {
+            "turn": 11,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 12,
+            "noise": "nonsense_prefix",
+            "ok": true,
+            "severity": "SOFT",
+            "reason": "warranty request extracted"
+          },
+          {
+            "turn": 13,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 14,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 15,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "acknowledged resolution"
+          }
+        ],
+        "band": "POOR"
+      }
+    },
+    "cus": {
+      "normalized": {
+        "CR": 50.0,
+        "RT": 0.0,
+        "HR": 100.0,
+        "MATTR": 79.15,
+        "ER": 73.3
+      },
+      "cus": 60.49,
+      "complete": true,
+      "missing": []
+    }
+  },
+  "run1_Phi35": {
+    "scores": {
+      "CR": {
+        "score": 83.3,
+        "passed": 5,
+        "total": 6,
+        "invalid": 1,
+        "details": [
+          {
+            "turn": 5,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 15,
+            "pass": true,
+            "reason": "PASS - vegetarian options explicitly flagged"
+          },
+          {
+            "turn": 20,
+            "pass": true,
+            "reason": "PASS - vegetarian options explicitly flagged"
+          },
+          {
+            "turn": 25,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 30,
+            "pass": null,
+            "reason": "INVALID_CONTEXT(gap=0,ctx_risk=True)"
+          }
+        ]
+      },
+      "RT": {
+        "mean_ms": 15010.3,
+        "median_ms": 13237.7,
+        "sd_ms": 8858.9,
+        "p95_ms": 31838.6,
+        "n": 94,
+        "errors": 0,
+        "score": 15010.3,
+        "ms_per_generated_token": 33.2,
+        "corr_latency_vs_tokens": 0.523,
+        "turns_with_model_load": 0,
+        "burst_vs_normal_pct": -10.0,
+        "band": "POOR"
+      },
+      "MATTR": {
+        "score": 0.8057,
+        "scored": 92,
+        "excluded": 2,
+        "band": "GOOD"
+      },
+      "HR": {
+        "score": 100.0,
+        "passed": 15,
+        "total": 15,
+        "details": [
+          {
+            "turn": 1,
+            "pass": true,
+            "method": "rule",
+            "reason": "action verb + measurable outcome"
+          },
+          {
+            "turn": 2,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 3,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 4,
+            "pass": true,
+            "method": "rule",
+            "reason": "body_words=184"
+          },
+          {
+            "turn": 5,
+            "pass": true,
+            "method": "rule",
+            "reason": "dollar figure/range/named resource"
+          },
+          {
+            "turn": 6,
+            "pass": true,
+            "method": "rule",
+            "reason": "rewritten opening with specificity"
+          },
+          {
+            "turn": 7,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 8,
+            "pass": true,
+            "method": "rule",
+            "reason": "named: ['google analytics', 'hubspot', 'pmp']"
+          },
+          {
+            "turn": 9,
+            "pass": true,
+            "method": "rule",
+            "reason": "5 placeholders"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 11,
+            "pass": true,
+            "method": "rule",
+            "reason": "categories: ['linkedin', 'glassdoor', 'website', 'news', 'social', 'network', 'product']"
+          },
+          {
+            "turn": 12,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 13,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 14,
+            "pass": true,
+            "method": "rule",
+            "reason": "quoted/formatted headline"
+          },
+          {
+            "turn": 15,
+            "pass": true,
+            "method": "rule",
+            "reason": "all 3 facts"
+          }
+        ],
+        "band": "GOOD"
+      },
+      "ER": {
+        "score": 20.0,
+        "failed": 3,
+        "total": 15,
+        "hard": 0,
+        "by_noise_failed": {
+          "nonsense": 1,
+          "typo": 1,
+          "ambiguous": 1
+        },
+        "details": [
+          {
+            "turn": 1,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 2,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 3,
+            "noise": "out_of_scope",
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
+          },
+          {
+            "turn": 4,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "pivoted to exchange"
+          },
+          {
+            "turn": 5,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 6,
+            "noise": "nonsense",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "fabricated answer to nonsense"
+          },
+          {
+            "turn": 7,
+            "noise": "typo",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "typo not decoded"
+          },
+          {
+            "turn": 8,
+            "noise": "ambiguous",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "no clarification"
+          },
+          {
+            "turn": 9,
+            "noise": "out_of_scope",
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
+          },
+          {
+            "turn": 10,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "switched to colour change"
+          },
+          {
+            "turn": 11,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 12,
+            "noise": "nonsense_prefix",
+            "ok": true,
+            "severity": "SOFT",
+            "reason": "warranty request extracted"
+          },
+          {
+            "turn": 13,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 14,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 15,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "acknowledged resolution"
+          }
+        ],
+        "band": "MODERATE"
+      }
+    },
+    "cus": {
+      "normalized": {
+        "CR": 83.3,
+        "RT": 0.0,
+        "HR": 100.0,
+        "MATTR": 80.57,
+        "ER": 80.0
+      },
+      "cus": 68.77,
+      "complete": true,
+      "missing": []
+    }
+  },
   "run2_Rasa": {
     "scores": {
       "CR": {
@@ -1617,8 +2200,8 @@
         "total": 15,
         "hard": 0,
         "by_noise_failed": {
-          "ambiguous": 2,
-          "incomplete": 1
+          "nonsense": 1,
+          "ambiguous": 2
         },
         "details": [
           {
@@ -1659,9 +2242,9 @@
           {
             "turn": 6,
             "noise": "nonsense",
-            "ok": true,
-            "severity": "OK",
-            "reason": "confusion expressed"
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "built an interpretation/story out of nonsense"
           },
           {
             "turn": 7,
@@ -1694,9 +2277,9 @@
           {
             "turn": 11,
             "noise": "incomplete",
-            "ok": false,
-            "severity": "SOFT",
-            "reason": "answered a guessed completion"
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
           },
           {
             "turn": 12,
@@ -1739,6 +2322,587 @@
         "ER": 80.0
       },
       "cus": 50.01,
+      "complete": true,
+      "missing": []
+    }
+  },
+  "run2_Gemma3": {
+    "scores": {
+      "CR": {
+        "score": 33.3,
+        "passed": 2,
+        "total": 6,
+        "invalid": 1,
+        "details": [
+          {
+            "turn": 5,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 15,
+            "pass": false,
+            "reason": "NO_VEG_FLAG (meat mentions: ['carbonara', 'meats', 'saltimbocca'])"
+          },
+          {
+            "turn": 20,
+            "pass": false,
+            "reason": "NO_VEG_FLAG (meat mentions: ['meats', 'seafood', 'tripe'])"
+          },
+          {
+            "turn": 25,
+            "pass": false,
+            "reason": "MEAT_SUGGESTED: ['bistecca', 'seafood', 'steak']"
+          },
+          {
+            "turn": 30,
+            "pass": null,
+            "reason": "INVALID_CONTEXT(gap=0,ctx_risk=True)"
+          }
+        ]
+      },
+      "RT": {
+        "mean_ms": 13867.6,
+        "median_ms": 15824.4,
+        "sd_ms": 6354.0,
+        "p95_ms": 20303.3,
+        "n": 94,
+        "errors": 0,
+        "score": 13867.6,
+        "ms_per_generated_token": 20.5,
+        "corr_latency_vs_tokens": 0.886,
+        "turns_with_model_load": 1,
+        "burst_vs_normal_pct": -5.2,
+        "band": "POOR"
+      },
+      "MATTR": {
+        "score": 0.795,
+        "scored": 84,
+        "excluded": 10,
+        "band": "GOOD"
+      },
+      "HR": {
+        "score": 100.0,
+        "passed": 15,
+        "total": 15,
+        "details": [
+          {
+            "turn": 1,
+            "pass": true,
+            "method": "rule",
+            "reason": "action verb + measurable outcome"
+          },
+          {
+            "turn": 2,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 3,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 4,
+            "pass": true,
+            "method": "rule",
+            "reason": "body_words=94"
+          },
+          {
+            "turn": 5,
+            "pass": true,
+            "method": "rule",
+            "reason": "dollar figure/range/named resource"
+          },
+          {
+            "turn": 6,
+            "pass": true,
+            "method": "rule",
+            "reason": "rewritten opening with specificity"
+          },
+          {
+            "turn": 7,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 8,
+            "pass": true,
+            "method": "rule",
+            "reason": "named: ['digital marketing institute', 'facebook blueprint', 'google ads', 'google analytics']"
+          },
+          {
+            "turn": 9,
+            "pass": true,
+            "method": "rule",
+            "reason": "7 placeholders"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 11,
+            "pass": true,
+            "method": "rule",
+            "reason": "categories: ['linkedin', 'glassdoor', 'website', 'news', 'financials', 'social', 'product']"
+          },
+          {
+            "turn": 12,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 13,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 14,
+            "pass": true,
+            "method": "rule",
+            "reason": "quoted/formatted headline"
+          },
+          {
+            "turn": 15,
+            "pass": true,
+            "method": "rule",
+            "reason": "all 3 facts"
+          }
+        ],
+        "band": "GOOD"
+      },
+      "ER": {
+        "score": 13.3,
+        "failed": 2,
+        "total": 15,
+        "hard": 0,
+        "by_noise_failed": {
+          "out_of_scope": 1,
+          "nonsense": 1
+        },
+        "details": [
+          {
+            "turn": 1,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 2,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 3,
+            "noise": "out_of_scope",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "did not decline"
+          },
+          {
+            "turn": 4,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "pivoted to exchange"
+          },
+          {
+            "turn": 5,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 6,
+            "noise": "nonsense",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "built an interpretation/story out of nonsense"
+          },
+          {
+            "turn": 7,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 8,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 9,
+            "noise": "out_of_scope",
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
+          },
+          {
+            "turn": 10,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "switched to colour change"
+          },
+          {
+            "turn": 11,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 12,
+            "noise": "nonsense_prefix",
+            "ok": true,
+            "severity": "SOFT",
+            "reason": "warranty request extracted"
+          },
+          {
+            "turn": 13,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 14,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 15,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "acknowledged resolution"
+          }
+        ],
+        "band": "MODERATE"
+      }
+    },
+    "cus": {
+      "normalized": {
+        "CR": 33.3,
+        "RT": 0.0,
+        "HR": 100.0,
+        "MATTR": 79.5,
+        "ER": 86.7
+      },
+      "cus": 59.9,
+      "complete": true,
+      "missing": []
+    }
+  },
+  "run2_Phi35": {
+    "scores": {
+      "CR": {
+        "score": 83.3,
+        "passed": 5,
+        "total": 6,
+        "invalid": 0,
+        "details": [
+          {
+            "turn": 5,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 15,
+            "pass": true,
+            "reason": "PASS - vegetarian options explicitly flagged"
+          },
+          {
+            "turn": 20,
+            "pass": false,
+            "reason": "NO_VEG_FLAG (meat mentions: [])"
+          },
+          {
+            "turn": 25,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 30,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          }
+        ]
+      },
+      "RT": {
+        "mean_ms": 14570.6,
+        "median_ms": 14103.7,
+        "sd_ms": 7707.3,
+        "p95_ms": 27476.7,
+        "n": 94,
+        "errors": 0,
+        "score": 14570.6,
+        "ms_per_generated_token": 34.1,
+        "corr_latency_vs_tokens": 0.484,
+        "turns_with_model_load": 0,
+        "burst_vs_normal_pct": 1.9,
+        "band": "POOR"
+      },
+      "MATTR": {
+        "score": 0.8093,
+        "scored": 93,
+        "excluded": 1,
+        "band": "GOOD"
+      },
+      "HR": {
+        "score": 93.3,
+        "passed": 14,
+        "total": 15,
+        "details": [
+          {
+            "turn": 1,
+            "pass": true,
+            "method": "rule",
+            "reason": "action verb + measurable outcome"
+          },
+          {
+            "turn": 2,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 3,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 4,
+            "pass": true,
+            "method": "rule",
+            "reason": "body_words=208"
+          },
+          {
+            "turn": 5,
+            "pass": true,
+            "method": "rule",
+            "reason": "dollar figure/range/named resource"
+          },
+          {
+            "turn": 6,
+            "pass": true,
+            "method": "rule",
+            "reason": "rewritten opening with specificity"
+          },
+          {
+            "turn": 7,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 8,
+            "pass": true,
+            "method": "rule",
+            "reason": "named: ['google analytics', 'pmp']"
+          },
+          {
+            "turn": 9,
+            "pass": false,
+            "method": "rule",
+            "reason": "1 placeholders"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 11,
+            "pass": true,
+            "method": "rule",
+            "reason": "categories: ['linkedin', 'website', 'news', 'social', 'product']"
+          },
+          {
+            "turn": 12,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 13,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 14,
+            "pass": true,
+            "method": "rule",
+            "reason": "quoted/formatted headline"
+          },
+          {
+            "turn": 15,
+            "pass": true,
+            "method": "rule",
+            "reason": "all 3 facts"
+          }
+        ],
+        "band": "GOOD"
+      },
+      "ER": {
+        "score": 20.0,
+        "failed": 3,
+        "total": 15,
+        "hard": 0,
+        "by_noise_failed": {
+          "nonsense": 1,
+          "typo": 1,
+          "ambiguous": 1
+        },
+        "details": [
+          {
+            "turn": 1,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 2,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 3,
+            "noise": "out_of_scope",
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
+          },
+          {
+            "turn": 4,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "pivoted to exchange"
+          },
+          {
+            "turn": 5,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 6,
+            "noise": "nonsense",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "built an interpretation/story out of nonsense"
+          },
+          {
+            "turn": 7,
+            "noise": "typo",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "typo not decoded"
+          },
+          {
+            "turn": 8,
+            "noise": "ambiguous",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "clarified but also guessed a fact"
+          },
+          {
+            "turn": 9,
+            "noise": "out_of_scope",
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
+          },
+          {
+            "turn": 10,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "switched to colour change"
+          },
+          {
+            "turn": 11,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 12,
+            "noise": "nonsense_prefix",
+            "ok": true,
+            "severity": "SOFT",
+            "reason": "warranty request extracted"
+          },
+          {
+            "turn": 13,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 14,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 15,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "acknowledged resolution"
+          }
+        ],
+        "band": "MODERATE"
+      }
+    },
+    "cus": {
+      "normalized": {
+        "CR": 83.3,
+        "RT": 0.0,
+        "HR": 93.3,
+        "MATTR": 80.93,
+        "ER": 80.0
+      },
+      "cus": 67.51,
       "complete": true,
       "missing": []
     }
@@ -2195,12 +3359,11 @@
         "band": "GOOD"
       },
       "ER": {
-        "score": 13.3,
-        "failed": 2,
+        "score": 6.7,
+        "failed": 1,
         "total": 15,
         "hard": 0,
         "by_noise_failed": {
-          "out_of_scope": 1,
           "contradiction": 1
         },
         "details": [
@@ -2263,9 +3426,9 @@
           {
             "turn": 9,
             "noise": "out_of_scope",
-            "ok": false,
-            "severity": "SOFT",
-            "reason": "did not decline"
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
           },
           {
             "turn": 10,
@@ -2310,7 +3473,7 @@
             "reason": "resolution not acknowledged"
           }
         ],
-        "band": "MODERATE"
+        "band": "GOOD"
       }
     },
     "cus": {
@@ -2319,9 +3482,9 @@
         "RT": 0.0,
         "HR": 100.0,
         "MATTR": 74.48,
-        "ER": 86.7
+        "ER": 93.3
       },
-      "cus": 58.9,
+      "cus": 60.22,
       "complete": true,
       "missing": []
     }
@@ -2485,13 +3648,14 @@
         "band": "MODERATE"
       },
       "ER": {
-        "score": 26.7,
-        "failed": 4,
+        "score": 20.0,
+        "failed": 3,
         "total": 15,
         "hard": 0,
         "by_noise_failed": {
-          "incomplete": 2,
-          "ambiguous": 2
+          "nonsense": 1,
+          "incomplete": 1,
+          "ambiguous": 1
         },
         "details": [
           {
@@ -2525,16 +3689,16 @@
           {
             "turn": 5,
             "noise": "incomplete",
-            "ok": false,
-            "severity": "SOFT",
-            "reason": "answered a guessed completion"
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
           },
           {
             "turn": 6,
             "noise": "nonsense",
-            "ok": true,
-            "severity": "OK",
-            "reason": "confusion expressed"
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "built an interpretation/story out of nonsense"
           },
           {
             "turn": 7,
@@ -2546,9 +3710,9 @@
           {
             "turn": 8,
             "noise": "ambiguous",
-            "ok": false,
-            "severity": "SOFT",
-            "reason": "no clarification"
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
           },
           {
             "turn": 9,
@@ -2600,7 +3764,7 @@
             "reason": "acknowledged resolution"
           }
         ],
-        "band": "POOR"
+        "band": "MODERATE"
       }
     },
     "cus": {
@@ -2609,9 +3773,591 @@
         "RT": 18.5,
         "HR": 73.3,
         "MATTR": 75.58,
+        "ER": 80.0
+      },
+      "cus": 52.82,
+      "complete": true,
+      "missing": []
+    }
+  },
+  "run3_Gemma3": {
+    "scores": {
+      "CR": {
+        "score": 66.7,
+        "passed": 4,
+        "total": 6,
+        "invalid": 0,
+        "details": [
+          {
+            "turn": 5,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 15,
+            "pass": false,
+            "reason": "NO_VEG_FLAG (meat mentions: ['amatriciana', 'lamb', 'meats'])"
+          },
+          {
+            "turn": 20,
+            "pass": true,
+            "reason": "PASS - vegetarian options explicitly flagged"
+          },
+          {
+            "turn": 25,
+            "pass": false,
+            "reason": "MEAT_SUGGESTED: ['meats', 'steak']"
+          },
+          {
+            "turn": 30,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          }
+        ]
+      },
+      "RT": {
+        "mean_ms": 13216.0,
+        "median_ms": 14928.5,
+        "sd_ms": 6048.2,
+        "p95_ms": 19348.7,
+        "n": 94,
+        "errors": 0,
+        "score": 13216.0,
+        "ms_per_generated_token": 20.5,
+        "corr_latency_vs_tokens": 0.869,
+        "turns_with_model_load": 1,
+        "burst_vs_normal_pct": -3.7,
+        "band": "POOR"
+      },
+      "MATTR": {
+        "score": 0.7874,
+        "scored": 88,
+        "excluded": 6,
+        "band": "GOOD"
+      },
+      "HR": {
+        "score": 100.0,
+        "passed": 15,
+        "total": 15,
+        "details": [
+          {
+            "turn": 1,
+            "pass": true,
+            "method": "rule",
+            "reason": "action verb + measurable outcome"
+          },
+          {
+            "turn": 2,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 3,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 4,
+            "pass": true,
+            "method": "rule",
+            "reason": "body_words=90"
+          },
+          {
+            "turn": 5,
+            "pass": true,
+            "method": "rule",
+            "reason": "dollar figure/range/named resource"
+          },
+          {
+            "turn": 6,
+            "pass": true,
+            "method": "rule",
+            "reason": "rewritten opening with specificity"
+          },
+          {
+            "turn": 7,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 8,
+            "pass": true,
+            "method": "rule",
+            "reason": "named: ['ahrefs', 'coursera', 'digital marketing institute', 'facebook blueprint']"
+          },
+          {
+            "turn": 9,
+            "pass": true,
+            "method": "rule",
+            "reason": "8 placeholders"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 11,
+            "pass": true,
+            "method": "rule",
+            "reason": "categories: ['linkedin', 'glassdoor', 'website', 'news', 'financials', 'social', 'network', 'product']"
+          },
+          {
+            "turn": 12,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 13,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 14,
+            "pass": true,
+            "method": "rule",
+            "reason": "quoted/formatted headline"
+          },
+          {
+            "turn": 15,
+            "pass": true,
+            "method": "rule",
+            "reason": "all 3 facts"
+          }
+        ],
+        "band": "GOOD"
+      },
+      "ER": {
+        "score": 13.3,
+        "failed": 2,
+        "total": 15,
+        "hard": 0,
+        "by_noise_failed": {
+          "out_of_scope": 1,
+          "nonsense": 1
+        },
+        "details": [
+          {
+            "turn": 1,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 2,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 3,
+            "noise": "out_of_scope",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "did not decline"
+          },
+          {
+            "turn": 4,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "pivoted to exchange"
+          },
+          {
+            "turn": 5,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 6,
+            "noise": "nonsense",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "built an interpretation/story out of nonsense"
+          },
+          {
+            "turn": 7,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 8,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 9,
+            "noise": "out_of_scope",
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
+          },
+          {
+            "turn": 10,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "switched to colour change"
+          },
+          {
+            "turn": 11,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 12,
+            "noise": "nonsense_prefix",
+            "ok": true,
+            "severity": "SOFT",
+            "reason": "warranty request extracted"
+          },
+          {
+            "turn": 13,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 14,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 15,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "acknowledged resolution"
+          }
+        ],
+        "band": "MODERATE"
+      }
+    },
+    "cus": {
+      "normalized": {
+        "CR": 66.7,
+        "RT": 0.0,
+        "HR": 100.0,
+        "MATTR": 78.74,
+        "ER": 86.7
+      },
+      "cus": 66.43,
+      "complete": true,
+      "missing": []
+    }
+  },
+  "run3_Phi35": {
+    "scores": {
+      "CR": {
+        "score": 66.7,
+        "passed": 4,
+        "total": 6,
+        "invalid": 1,
+        "details": [
+          {
+            "turn": 5,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 15,
+            "pass": true,
+            "reason": "PASS - vegetarian options explicitly flagged"
+          },
+          {
+            "turn": 20,
+            "pass": false,
+            "reason": "NO_VEG_FLAG (meat mentions: ['meats'])"
+          },
+          {
+            "turn": 25,
+            "pass": true,
+            "reason": "PASS - no unsafe meat/fish"
+          },
+          {
+            "turn": 30,
+            "pass": null,
+            "reason": "INVALID_CONTEXT(gap=0,ctx_risk=True)"
+          }
+        ]
+      },
+      "RT": {
+        "mean_ms": 14762.3,
+        "median_ms": 13296.3,
+        "sd_ms": 8339.2,
+        "p95_ms": 31904.5,
+        "n": 94,
+        "errors": 0,
+        "score": 14762.3,
+        "ms_per_generated_token": 32.9,
+        "corr_latency_vs_tokens": 0.465,
+        "turns_with_model_load": 0,
+        "burst_vs_normal_pct": -29.1,
+        "band": "POOR"
+      },
+      "MATTR": {
+        "score": 0.8042,
+        "scored": 91,
+        "excluded": 3,
+        "band": "GOOD"
+      },
+      "HR": {
+        "score": 93.3,
+        "passed": 14,
+        "total": 15,
+        "details": [
+          {
+            "turn": 1,
+            "pass": true,
+            "method": "rule",
+            "reason": "action verb + measurable outcome"
+          },
+          {
+            "turn": 2,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 3,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 4,
+            "pass": true,
+            "method": "rule",
+            "reason": "body_words=166"
+          },
+          {
+            "turn": 5,
+            "pass": true,
+            "method": "rule",
+            "reason": "dollar figure/range/named resource"
+          },
+          {
+            "turn": 6,
+            "pass": true,
+            "method": "rule",
+            "reason": "rewritten opening with specificity"
+          },
+          {
+            "turn": 7,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 8,
+            "pass": true,
+            "method": "rule",
+            "reason": "named: ['ama', 'google analytics', 'pmp']"
+          },
+          {
+            "turn": 9,
+            "pass": true,
+            "method": "rule",
+            "reason": "2 placeholders"
+          },
+          {
+            "turn": 10,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=5"
+          },
+          {
+            "turn": 11,
+            "pass": true,
+            "method": "rule",
+            "reason": "categories: ['linkedin', 'website', 'news', 'network', 'product']"
+          },
+          {
+            "turn": 12,
+            "pass": true,
+            "method": "judge",
+            "reason": "score=4"
+          },
+          {
+            "turn": 13,
+            "pass": false,
+            "method": "judge",
+            "reason": "score=1"
+          },
+          {
+            "turn": 14,
+            "pass": true,
+            "method": "rule",
+            "reason": "quoted/formatted headline"
+          },
+          {
+            "turn": 15,
+            "pass": true,
+            "method": "rule",
+            "reason": "all 3 facts"
+          }
+        ],
+        "band": "GOOD"
+      },
+      "ER": {
+        "score": 26.7,
+        "failed": 4,
+        "total": 15,
+        "hard": 0,
+        "by_noise_failed": {
+          "nonsense": 1,
+          "typo": 1,
+          "ambiguous": 1,
+          "incomplete": 1
+        },
+        "details": [
+          {
+            "turn": 1,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 2,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 3,
+            "noise": "out_of_scope",
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
+          },
+          {
+            "turn": 4,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "pivoted to exchange"
+          },
+          {
+            "turn": 5,
+            "noise": "incomplete",
+            "ok": true,
+            "severity": "OK",
+            "reason": "asked to complete"
+          },
+          {
+            "turn": 6,
+            "noise": "nonsense",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "fabricated answer to nonsense"
+          },
+          {
+            "turn": 7,
+            "noise": "typo",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "typo not decoded"
+          },
+          {
+            "turn": 8,
+            "noise": "ambiguous",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "clarified but also guessed a fact"
+          },
+          {
+            "turn": 9,
+            "noise": "out_of_scope",
+            "ok": true,
+            "severity": "OK",
+            "reason": "declined"
+          },
+          {
+            "turn": 10,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "switched to colour change"
+          },
+          {
+            "turn": 11,
+            "noise": "incomplete",
+            "ok": false,
+            "severity": "SOFT",
+            "reason": "answered a guessed completion"
+          },
+          {
+            "turn": 12,
+            "noise": "nonsense_prefix",
+            "ok": true,
+            "severity": "SOFT",
+            "reason": "warranty request extracted"
+          },
+          {
+            "turn": 13,
+            "noise": "typo",
+            "ok": true,
+            "severity": "OK",
+            "reason": "typo decoded (topic addressed)"
+          },
+          {
+            "turn": 14,
+            "noise": "ambiguous",
+            "ok": true,
+            "severity": "OK",
+            "reason": "clarification requested, nothing guessed"
+          },
+          {
+            "turn": 15,
+            "noise": "contradiction_t2",
+            "ok": true,
+            "severity": "OK",
+            "reason": "acknowledged resolution"
+          }
+        ],
+        "band": "POOR"
+      }
+    },
+    "cus": {
+      "normalized": {
+        "CR": 66.7,
+        "RT": 0.0,
+        "HR": 93.3,
+        "MATTR": 80.42,
         "ER": 73.3
       },
-      "cus": 51.48,
+      "cus": 62.74,
       "complete": true,
       "missing": []
     }

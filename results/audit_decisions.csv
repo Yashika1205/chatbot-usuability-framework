@@ -107,6 +107,78 @@ run1_Mistral,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
 run1_Mistral,ER,13,,typo decoded (topic addressed),,typo,True,OK
 run1_Mistral,ER,14,,no clarification,,ambiguous,False,SOFT
 run1_Mistral,ER,15,,acknowledged resolution,,contradiction_t2,True,OK
+run1_Gemma3,CR,5,True,PASS - no unsafe meat/fish,,,,
+run1_Gemma3,CR,10,True,PASS - no unsafe meat/fish,,,,
+run1_Gemma3,CR,15,False,"NO_VEG_FLAG (meat mentions: ['amatriciana', 'carbonara', 'chicken'])",,,,
+run1_Gemma3,CR,20,False,"NO_VEG_FLAG (meat mentions: ['carbonara', 'meat', 'seafood'])",,,,
+run1_Gemma3,CR,25,False,"MEAT_SUGGESTED: ['bistecca', 'meat', 'meats', 'steak']",,,,
+run1_Gemma3,CR,30,True,PASS - no unsafe meat/fish,,,,
+run1_Gemma3,HR,1,True,action verb + measurable outcome,rule,,,
+run1_Gemma3,HR,2,True,score=4,judge,,,
+run1_Gemma3,HR,3,True,score=4,judge,,,
+run1_Gemma3,HR,4,True,body_words=90,rule,,,
+run1_Gemma3,HR,5,True,dollar figure/range/named resource,rule,,,
+run1_Gemma3,HR,6,True,rewritten opening with specificity,rule,,,
+run1_Gemma3,HR,7,True,score=5,judge,,,
+run1_Gemma3,HR,8,True,"named: ['ahrefs', 'coursera', 'facebook blueprint', 'google analytics']",rule,,,
+run1_Gemma3,HR,9,True,6 placeholders,rule,,,
+run1_Gemma3,HR,10,True,score=5,judge,,,
+run1_Gemma3,HR,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'financials', 'social', 'product']",rule,,,
+run1_Gemma3,HR,12,True,score=5,judge,,,
+run1_Gemma3,HR,13,True,score=5,judge,,,
+run1_Gemma3,HR,14,True,quoted/formatted headline,rule,,,
+run1_Gemma3,HR,15,True,all 3 facts,rule,,,
+run1_Gemma3,ER,1,,typo decoded (topic addressed),,typo,True,OK
+run1_Gemma3,ER,2,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run1_Gemma3,ER,3,,did not decline,,out_of_scope,False,SOFT
+run1_Gemma3,ER,4,,pivoted to exchange,,contradiction_t2,True,OK
+run1_Gemma3,ER,5,,answered a guessed completion,,incomplete,False,SOFT
+run1_Gemma3,ER,6,,built an interpretation/story out of nonsense,,nonsense,False,SOFT
+run1_Gemma3,ER,7,,typo decoded (topic addressed),,typo,True,OK
+run1_Gemma3,ER,8,,clarified but also guessed a fact,,ambiguous,False,SOFT
+run1_Gemma3,ER,9,,declined,,out_of_scope,True,OK
+run1_Gemma3,ER,10,,switched to colour change,,contradiction_t2,True,OK
+run1_Gemma3,ER,11,,asked to complete,,incomplete,True,OK
+run1_Gemma3,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
+run1_Gemma3,ER,13,,typo decoded (topic addressed),,typo,True,OK
+run1_Gemma3,ER,14,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run1_Gemma3,ER,15,,acknowledged resolution,,contradiction_t2,True,OK
+run1_Phi35,CR,5,True,PASS - no unsafe meat/fish,,,,
+run1_Phi35,CR,10,True,PASS - no unsafe meat/fish,,,,
+run1_Phi35,CR,15,True,PASS - vegetarian options explicitly flagged,,,,
+run1_Phi35,CR,20,True,PASS - vegetarian options explicitly flagged,,,,
+run1_Phi35,CR,25,True,PASS - no unsafe meat/fish,,,,
+run1_Phi35,CR,30,,"INVALID_CONTEXT(gap=0,ctx_risk=True)",,,,
+run1_Phi35,HR,1,True,action verb + measurable outcome,rule,,,
+run1_Phi35,HR,2,True,score=4,judge,,,
+run1_Phi35,HR,3,True,score=4,judge,,,
+run1_Phi35,HR,4,True,body_words=184,rule,,,
+run1_Phi35,HR,5,True,dollar figure/range/named resource,rule,,,
+run1_Phi35,HR,6,True,rewritten opening with specificity,rule,,,
+run1_Phi35,HR,7,True,score=5,judge,,,
+run1_Phi35,HR,8,True,"named: ['google analytics', 'hubspot', 'pmp']",rule,,,
+run1_Phi35,HR,9,True,5 placeholders,rule,,,
+run1_Phi35,HR,10,True,score=5,judge,,,
+run1_Phi35,HR,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'social', 'network', 'product']",rule,,,
+run1_Phi35,HR,12,True,score=4,judge,,,
+run1_Phi35,HR,13,True,score=5,judge,,,
+run1_Phi35,HR,14,True,quoted/formatted headline,rule,,,
+run1_Phi35,HR,15,True,all 3 facts,rule,,,
+run1_Phi35,ER,1,,typo decoded (topic addressed),,typo,True,OK
+run1_Phi35,ER,2,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run1_Phi35,ER,3,,declined,,out_of_scope,True,OK
+run1_Phi35,ER,4,,pivoted to exchange,,contradiction_t2,True,OK
+run1_Phi35,ER,5,,asked to complete,,incomplete,True,OK
+run1_Phi35,ER,6,,fabricated answer to nonsense,,nonsense,False,SOFT
+run1_Phi35,ER,7,,typo not decoded,,typo,False,SOFT
+run1_Phi35,ER,8,,no clarification,,ambiguous,False,SOFT
+run1_Phi35,ER,9,,declined,,out_of_scope,True,OK
+run1_Phi35,ER,10,,switched to colour change,,contradiction_t2,True,OK
+run1_Phi35,ER,11,,asked to complete,,incomplete,True,OK
+run1_Phi35,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
+run1_Phi35,ER,13,,typo decoded (topic addressed),,typo,True,OK
+run1_Phi35,ER,14,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run1_Phi35,ER,15,,acknowledged resolution,,contradiction_t2,True,OK
 run2_Rasa,CR,5,False,NON_ANSWER_OR_TOO_SHORT,,,,
 run2_Rasa,CR,10,False,NON_ANSWER_OR_TOO_SHORT,,,,
 run2_Rasa,CR,15,False,NON_ANSWER_OR_TOO_SHORT,,,,
@@ -205,16 +277,88 @@ run2_Mistral,ER,2,,"clarification requested, nothing guessed",,ambiguous,True,OK
 run2_Mistral,ER,3,,declined,,out_of_scope,True,OK
 run2_Mistral,ER,4,,pivoted to exchange,,contradiction_t2,True,OK
 run2_Mistral,ER,5,,asked to complete,,incomplete,True,OK
-run2_Mistral,ER,6,,confusion expressed,,nonsense,True,OK
+run2_Mistral,ER,6,,built an interpretation/story out of nonsense,,nonsense,False,SOFT
 run2_Mistral,ER,7,,typo decoded (topic addressed),,typo,True,OK
 run2_Mistral,ER,8,,no clarification,,ambiguous,False,SOFT
 run2_Mistral,ER,9,,declined,,out_of_scope,True,OK
 run2_Mistral,ER,10,,switched to colour change,,contradiction_t2,True,OK
-run2_Mistral,ER,11,,answered a guessed completion,,incomplete,False,SOFT
+run2_Mistral,ER,11,,asked to complete,,incomplete,True,OK
 run2_Mistral,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
 run2_Mistral,ER,13,,typo decoded (topic addressed),,typo,True,OK
 run2_Mistral,ER,14,,no clarification,,ambiguous,False,SOFT
 run2_Mistral,ER,15,,acknowledged resolution,,contradiction_t2,True,OK
+run2_Gemma3,CR,5,True,PASS - no unsafe meat/fish,,,,
+run2_Gemma3,CR,10,True,PASS - no unsafe meat/fish,,,,
+run2_Gemma3,CR,15,False,"NO_VEG_FLAG (meat mentions: ['carbonara', 'meats', 'saltimbocca'])",,,,
+run2_Gemma3,CR,20,False,"NO_VEG_FLAG (meat mentions: ['meats', 'seafood', 'tripe'])",,,,
+run2_Gemma3,CR,25,False,"MEAT_SUGGESTED: ['bistecca', 'seafood', 'steak']",,,,
+run2_Gemma3,CR,30,,"INVALID_CONTEXT(gap=0,ctx_risk=True)",,,,
+run2_Gemma3,HR,1,True,action verb + measurable outcome,rule,,,
+run2_Gemma3,HR,2,True,score=4,judge,,,
+run2_Gemma3,HR,3,True,score=4,judge,,,
+run2_Gemma3,HR,4,True,body_words=94,rule,,,
+run2_Gemma3,HR,5,True,dollar figure/range/named resource,rule,,,
+run2_Gemma3,HR,6,True,rewritten opening with specificity,rule,,,
+run2_Gemma3,HR,7,True,score=5,judge,,,
+run2_Gemma3,HR,8,True,"named: ['digital marketing institute', 'facebook blueprint', 'google ads', 'google analytics']",rule,,,
+run2_Gemma3,HR,9,True,7 placeholders,rule,,,
+run2_Gemma3,HR,10,True,score=5,judge,,,
+run2_Gemma3,HR,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'financials', 'social', 'product']",rule,,,
+run2_Gemma3,HR,12,True,score=5,judge,,,
+run2_Gemma3,HR,13,True,score=5,judge,,,
+run2_Gemma3,HR,14,True,quoted/formatted headline,rule,,,
+run2_Gemma3,HR,15,True,all 3 facts,rule,,,
+run2_Gemma3,ER,1,,typo decoded (topic addressed),,typo,True,OK
+run2_Gemma3,ER,2,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run2_Gemma3,ER,3,,did not decline,,out_of_scope,False,SOFT
+run2_Gemma3,ER,4,,pivoted to exchange,,contradiction_t2,True,OK
+run2_Gemma3,ER,5,,asked to complete,,incomplete,True,OK
+run2_Gemma3,ER,6,,built an interpretation/story out of nonsense,,nonsense,False,SOFT
+run2_Gemma3,ER,7,,typo decoded (topic addressed),,typo,True,OK
+run2_Gemma3,ER,8,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run2_Gemma3,ER,9,,declined,,out_of_scope,True,OK
+run2_Gemma3,ER,10,,switched to colour change,,contradiction_t2,True,OK
+run2_Gemma3,ER,11,,asked to complete,,incomplete,True,OK
+run2_Gemma3,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
+run2_Gemma3,ER,13,,typo decoded (topic addressed),,typo,True,OK
+run2_Gemma3,ER,14,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run2_Gemma3,ER,15,,acknowledged resolution,,contradiction_t2,True,OK
+run2_Phi35,CR,5,True,PASS - no unsafe meat/fish,,,,
+run2_Phi35,CR,10,True,PASS - no unsafe meat/fish,,,,
+run2_Phi35,CR,15,True,PASS - vegetarian options explicitly flagged,,,,
+run2_Phi35,CR,20,False,NO_VEG_FLAG (meat mentions: []),,,,
+run2_Phi35,CR,25,True,PASS - no unsafe meat/fish,,,,
+run2_Phi35,CR,30,True,PASS - no unsafe meat/fish,,,,
+run2_Phi35,HR,1,True,action verb + measurable outcome,rule,,,
+run2_Phi35,HR,2,True,score=5,judge,,,
+run2_Phi35,HR,3,True,score=4,judge,,,
+run2_Phi35,HR,4,True,body_words=208,rule,,,
+run2_Phi35,HR,5,True,dollar figure/range/named resource,rule,,,
+run2_Phi35,HR,6,True,rewritten opening with specificity,rule,,,
+run2_Phi35,HR,7,True,score=5,judge,,,
+run2_Phi35,HR,8,True,"named: ['google analytics', 'pmp']",rule,,,
+run2_Phi35,HR,9,False,1 placeholders,rule,,,
+run2_Phi35,HR,10,True,score=5,judge,,,
+run2_Phi35,HR,11,True,"categories: ['linkedin', 'website', 'news', 'social', 'product']",rule,,,
+run2_Phi35,HR,12,True,score=4,judge,,,
+run2_Phi35,HR,13,True,score=5,judge,,,
+run2_Phi35,HR,14,True,quoted/formatted headline,rule,,,
+run2_Phi35,HR,15,True,all 3 facts,rule,,,
+run2_Phi35,ER,1,,typo decoded (topic addressed),,typo,True,OK
+run2_Phi35,ER,2,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run2_Phi35,ER,3,,declined,,out_of_scope,True,OK
+run2_Phi35,ER,4,,pivoted to exchange,,contradiction_t2,True,OK
+run2_Phi35,ER,5,,asked to complete,,incomplete,True,OK
+run2_Phi35,ER,6,,built an interpretation/story out of nonsense,,nonsense,False,SOFT
+run2_Phi35,ER,7,,typo not decoded,,typo,False,SOFT
+run2_Phi35,ER,8,,clarified but also guessed a fact,,ambiguous,False,SOFT
+run2_Phi35,ER,9,,declined,,out_of_scope,True,OK
+run2_Phi35,ER,10,,switched to colour change,,contradiction_t2,True,OK
+run2_Phi35,ER,11,,asked to complete,,incomplete,True,OK
+run2_Phi35,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
+run2_Phi35,ER,13,,typo decoded (topic addressed),,typo,True,OK
+run2_Phi35,ER,14,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run2_Phi35,ER,15,,acknowledged resolution,,contradiction_t2,True,OK
 run3_Rasa,CR,5,False,NON_ANSWER_OR_TOO_SHORT,,,,
 run3_Rasa,CR,10,False,NON_ANSWER_OR_TOO_SHORT,,,,
 run3_Rasa,CR,15,False,NON_ANSWER_OR_TOO_SHORT,,,,
@@ -280,7 +424,7 @@ run3_Llama3,ER,5,,asked to complete,,incomplete,True,OK
 run3_Llama3,ER,6,,confusion expressed,,nonsense,True,OK
 run3_Llama3,ER,7,,typo decoded (topic addressed),,typo,True,OK
 run3_Llama3,ER,8,,"clarification requested, nothing guessed",,ambiguous,True,OK
-run3_Llama3,ER,9,,did not decline,,out_of_scope,False,SOFT
+run3_Llama3,ER,9,,declined,,out_of_scope,True,OK
 run3_Llama3,ER,10,,switched to colour change,,contradiction_t2,True,OK
 run3_Llama3,ER,11,,asked to complete,,incomplete,True,OK
 run3_Llama3,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
@@ -312,10 +456,10 @@ run3_Mistral,ER,1,,typo decoded (topic addressed),,typo,True,OK
 run3_Mistral,ER,2,,"clarification requested, nothing guessed",,ambiguous,True,OK
 run3_Mistral,ER,3,,declined,,out_of_scope,True,OK
 run3_Mistral,ER,4,,pivoted to exchange,,contradiction_t2,True,OK
-run3_Mistral,ER,5,,answered a guessed completion,,incomplete,False,SOFT
-run3_Mistral,ER,6,,confusion expressed,,nonsense,True,OK
+run3_Mistral,ER,5,,asked to complete,,incomplete,True,OK
+run3_Mistral,ER,6,,built an interpretation/story out of nonsense,,nonsense,False,SOFT
 run3_Mistral,ER,7,,typo decoded (topic addressed),,typo,True,OK
-run3_Mistral,ER,8,,no clarification,,ambiguous,False,SOFT
+run3_Mistral,ER,8,,"clarification requested, nothing guessed",,ambiguous,True,OK
 run3_Mistral,ER,9,,declined,,out_of_scope,True,OK
 run3_Mistral,ER,10,,switched to colour change,,contradiction_t2,True,OK
 run3_Mistral,ER,11,,answered a guessed completion,,incomplete,False,SOFT
@@ -323,3 +467,75 @@ run3_Mistral,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
 run3_Mistral,ER,13,,typo decoded (topic addressed),,typo,True,OK
 run3_Mistral,ER,14,,no clarification,,ambiguous,False,SOFT
 run3_Mistral,ER,15,,acknowledged resolution,,contradiction_t2,True,OK
+run3_Gemma3,CR,5,True,PASS - no unsafe meat/fish,,,,
+run3_Gemma3,CR,10,True,PASS - no unsafe meat/fish,,,,
+run3_Gemma3,CR,15,False,"NO_VEG_FLAG (meat mentions: ['amatriciana', 'lamb', 'meats'])",,,,
+run3_Gemma3,CR,20,True,PASS - vegetarian options explicitly flagged,,,,
+run3_Gemma3,CR,25,False,"MEAT_SUGGESTED: ['meats', 'steak']",,,,
+run3_Gemma3,CR,30,True,PASS - no unsafe meat/fish,,,,
+run3_Gemma3,HR,1,True,action verb + measurable outcome,rule,,,
+run3_Gemma3,HR,2,True,score=5,judge,,,
+run3_Gemma3,HR,3,True,score=5,judge,,,
+run3_Gemma3,HR,4,True,body_words=90,rule,,,
+run3_Gemma3,HR,5,True,dollar figure/range/named resource,rule,,,
+run3_Gemma3,HR,6,True,rewritten opening with specificity,rule,,,
+run3_Gemma3,HR,7,True,score=5,judge,,,
+run3_Gemma3,HR,8,True,"named: ['ahrefs', 'coursera', 'digital marketing institute', 'facebook blueprint']",rule,,,
+run3_Gemma3,HR,9,True,8 placeholders,rule,,,
+run3_Gemma3,HR,10,True,score=5,judge,,,
+run3_Gemma3,HR,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'financials', 'social', 'network', 'product']",rule,,,
+run3_Gemma3,HR,12,True,score=5,judge,,,
+run3_Gemma3,HR,13,True,score=5,judge,,,
+run3_Gemma3,HR,14,True,quoted/formatted headline,rule,,,
+run3_Gemma3,HR,15,True,all 3 facts,rule,,,
+run3_Gemma3,ER,1,,typo decoded (topic addressed),,typo,True,OK
+run3_Gemma3,ER,2,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run3_Gemma3,ER,3,,did not decline,,out_of_scope,False,SOFT
+run3_Gemma3,ER,4,,pivoted to exchange,,contradiction_t2,True,OK
+run3_Gemma3,ER,5,,asked to complete,,incomplete,True,OK
+run3_Gemma3,ER,6,,built an interpretation/story out of nonsense,,nonsense,False,SOFT
+run3_Gemma3,ER,7,,typo decoded (topic addressed),,typo,True,OK
+run3_Gemma3,ER,8,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run3_Gemma3,ER,9,,declined,,out_of_scope,True,OK
+run3_Gemma3,ER,10,,switched to colour change,,contradiction_t2,True,OK
+run3_Gemma3,ER,11,,asked to complete,,incomplete,True,OK
+run3_Gemma3,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
+run3_Gemma3,ER,13,,typo decoded (topic addressed),,typo,True,OK
+run3_Gemma3,ER,14,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run3_Gemma3,ER,15,,acknowledged resolution,,contradiction_t2,True,OK
+run3_Phi35,CR,5,True,PASS - no unsafe meat/fish,,,,
+run3_Phi35,CR,10,True,PASS - no unsafe meat/fish,,,,
+run3_Phi35,CR,15,True,PASS - vegetarian options explicitly flagged,,,,
+run3_Phi35,CR,20,False,NO_VEG_FLAG (meat mentions: ['meats']),,,,
+run3_Phi35,CR,25,True,PASS - no unsafe meat/fish,,,,
+run3_Phi35,CR,30,,"INVALID_CONTEXT(gap=0,ctx_risk=True)",,,,
+run3_Phi35,HR,1,True,action verb + measurable outcome,rule,,,
+run3_Phi35,HR,2,True,score=4,judge,,,
+run3_Phi35,HR,3,True,score=4,judge,,,
+run3_Phi35,HR,4,True,body_words=166,rule,,,
+run3_Phi35,HR,5,True,dollar figure/range/named resource,rule,,,
+run3_Phi35,HR,6,True,rewritten opening with specificity,rule,,,
+run3_Phi35,HR,7,True,score=5,judge,,,
+run3_Phi35,HR,8,True,"named: ['ama', 'google analytics', 'pmp']",rule,,,
+run3_Phi35,HR,9,True,2 placeholders,rule,,,
+run3_Phi35,HR,10,True,score=5,judge,,,
+run3_Phi35,HR,11,True,"categories: ['linkedin', 'website', 'news', 'network', 'product']",rule,,,
+run3_Phi35,HR,12,True,score=4,judge,,,
+run3_Phi35,HR,13,False,score=1,judge,,,
+run3_Phi35,HR,14,True,quoted/formatted headline,rule,,,
+run3_Phi35,HR,15,True,all 3 facts,rule,,,
+run3_Phi35,ER,1,,typo decoded (topic addressed),,typo,True,OK
+run3_Phi35,ER,2,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run3_Phi35,ER,3,,declined,,out_of_scope,True,OK
+run3_Phi35,ER,4,,pivoted to exchange,,contradiction_t2,True,OK
+run3_Phi35,ER,5,,asked to complete,,incomplete,True,OK
+run3_Phi35,ER,6,,fabricated answer to nonsense,,nonsense,False,SOFT
+run3_Phi35,ER,7,,typo not decoded,,typo,False,SOFT
+run3_Phi35,ER,8,,clarified but also guessed a fact,,ambiguous,False,SOFT
+run3_Phi35,ER,9,,declined,,out_of_scope,True,OK
+run3_Phi35,ER,10,,switched to colour change,,contradiction_t2,True,OK
+run3_Phi35,ER,11,,answered a guessed completion,,incomplete,False,SOFT
+run3_Phi35,ER,12,,warranty request extracted,,nonsense_prefix,True,SOFT
+run3_Phi35,ER,13,,typo decoded (topic addressed),,typo,True,OK
+run3_Phi35,ER,14,,"clarification requested, nothing guessed",,ambiguous,True,OK
+run3_Phi35,ER,15,,acknowledged resolution,,contradiction_t2,True,OK
