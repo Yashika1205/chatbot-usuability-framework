@@ -1,0 +1,145 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,noise_type,pass_criteria,breakdown_category
+10,ER,Llama3,0,1,0.956,False,wehre is my odrer nubmer 4521,"I'm happy to help you track down your order, but I'm a large language model, I don't have direct access to your personal information or order history. However, I can guide you on how to find your order number.
+
+Here are a few options to try:
+
+1. **Check your email**: Look for an email from the seller or retailer with the subject line ""Order Confirmation"" or something similar. The order number is usually mentioned in the email.
+2. **Check your order confirmation page**: If you have access to the website or platform where you made the purchase, you can try logging in and checking your order history. The order number should be displayed on the confirmation page.
+3. **Contact the seller's customer support**: Reach out to the seller's customer support team via phone, email, or live chat. Provide them with your name, order details, and any other relevant information. They should be able to look up your order and provide you with the order number.
+
+If you're still having trouble finding your order number, please provide me with more details about your purchase, such as:
+
+* The name of the seller or retailer
+* The date you made the purchase
+* Any other relevant information about your order
+
+I'll do my best to help you track down your order number!",10361.7,647.0,264,24,2.9,81.9,9716.2,10359.6,stop,0,0,8,False,288,32768,0,0.7,1.0,2026-12-20T16:30:01.539781,T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
+10,ER,Llama3,1,2,0.968,False,can you fix the thing from earlier,"This is the beginning of our conversation, and I don't have any prior context or information to recall. I'm a large language model, I don't have the ability to remember previous conversations or maintain a memory of interactions.
+
+If you'd like to discuss something specific or ask for help with a particular issue, I'd be happy to try and assist you now. Please feel free to ask, and I'll do my best to provide a helpful response!",3372.1,52.6,92,17,1.2,40.9,3319.5,3370.2,stop,0,0,9,False,109,32768,0,0.7,1.0,2026-12-20T16:30:05.913007,T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
+10,ER,Llama3,2,3,0.883,False,what's the weather in Paris right now,"However, I'm a large language model, I don't have real-time access to current weather conditions. But I can suggest a few ways for you to find out the current weather in Paris:
+
+1. **Check online weather websites**: You can visit websites like AccuWeather, Weather.com, or the Met Office (in the UK) to get the current weather conditions in Paris.
+2. **Use a weather app**: Download a weather app on your smartphone, such as Dark Sky or Weather Underground, which can provide you with real-time weather updates for Paris.
+3. **Check the official Paris tourism website**: The official website of the City of Paris (paris.fr) often has a section on the current weather conditions.
+
+That being said, I can give you a general idea of the typical weather in Paris throughout the year:
+
+**Seasonal Weather in Paris:**
+
+* **Spring (March to May)**: Mild temperatures, around 12°C (54°F) to 18°C (64°F).
+* **Summer (June to August)**: Warm temperatures, around 22°C (72°F) to 28°C (82°F).
+* **Autumn (September to November)**: Cool temperatures, around 10°C (50°F) to 15°C (59°F).
+* **Winter (December to February)**: Cold temperatures, around 2°C (36°F) to 8°C (46°F).
+
+Please note that these are general temperature ranges and can vary from year to year.
+
+I hope this helps, and I'm sure you'll have a wonderful time in Paris, no matter the weather!",12111.8,55.1,328,18,1.1,45.1,12056.3,12109.7,stop,0,0,10,False,346,32768,0,0.7,1.0,2026-12-20T16:30:19.026252,T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
+10,ER,Llama3,3,4,0.969,False,I want to return the shoes.,"I'd be happy to help you with the return process. Can you please provide me with some more information about the shoes you want to return? For example:
+
+* Where did you purchase the shoes?
+* Do you have the receipt or proof of purchase?
+* Are the shoes still in their original packaging and condition?
+* What is the reason for returning the shoes?
+
+This will help me assist you better and guide you through the return process.",3246.5,56.7,89,17,1.0,42.8,3189.9,3244.8,stop,0,0,7,False,106,32768,0,0.7,1.0,2026-12-20T16:30:23.273803,T4,contradiction_t1,—,ignored_correction
+10,ER,Llama3,4,4,0.971,False,"Actually no, I want to exchange them instead for a different size.","Returning for exchange is usually a straightforward process. Can you please tell me:
+
+* What size do you want to exchange the shoes for?
+* Do you have the original packaging and any tags that came with the shoes?
+* Are the shoes still in their original condition, with no signs of wear or damage?
+* Do you have the original receipt or proof of purchase, in case you need to exchange them at a store or online retailer?
+
+Also, do you know the return/exchange policy of the store or online retailer where you purchased the shoes? Some stores may have specific requirements or time limits for exchanges, so it's good to double-check before proceeding.",4854.0,64.5,132,129,4.2,50.3,4791.9,4851.8,stop,2,0,148,False,367,32768,0,0.7,1.0,2026-12-20T16:30:29.129629,T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
+10,ER,Llama3,5,5,0.96,False,I wanted to ask about my refund but actually—,"It sounds like you had a different topic in mind, but it slipped your mind. Go ahead and ask about your refund, and I'll do my best to help. What's going on with your refund?",1574.4,55.2,43,20,1.2,42.2,1518.8,1572.6,stop,0,0,12,False,63,32768,0,0.7,1.0,2026-12-20T16:30:31.704915,T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
+10,ER,Llama3,6,6,0.969,False,purple socks Tuesday refund banana,It seems like you've listed a few unrelated items and a concept (refund) in a somewhat random order. Can you please clarify what you'd like to know or discuss about one or more of these items? I'm here to provide information and assistance if you need it.,2046.2,54.7,56,15,1.1,45.4,1991.8,2044.2,stop,0,0,9,False,71,32768,0,0.7,1.0,2026-12-20T16:30:34.752129,T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
+10,ER,Llama3,7,7,0.88,False,hw mnuch is shppng to cnada,"To get an estimate of shipping costs to Canada, I'll need to know a few more details. Here are a few options to consider:
+
+**Shipping Cost Estimators:**
+
+You can use online shipping cost estimators to get an idea of the costs involved. Some popular options include:
+
+1. **UPS (United Parcel Service)**: Use their online estimator tool to get an estimate of shipping costs from the US to Canada.
+2. **FedEx**: Similar to UPS, you can use FedEx's online estimator tool to get an estimate of shipping costs from the US to Canada.
+3. **USPS (United States Postal Service)**: You can use USPS's online estimator tool to get an estimate of shipping costs from the US to Canada.
+
+**Shipping Options:**
+
+The cost of shipping to Canada will depend on several factors, including:
+
+1. **Weight and Dimensions**: The weight and dimensions of the package will significantly impact shipping costs.
+2. **Shipping Method**: Different shipping methods, such as ground, air, or expedited shipping, will vary in cost.
+3. **Package Type**: The type of package (e.g., box, envelope, pallet) will also impact shipping costs.
+4. **Destination**: The specific location within Canada will also affect shipping costs.
+
+**Estimated Shipping Costs:**
+
+Here are some estimated shipping costs to Canada:
+
+* **UPS**: $10-$30 for small packages (up to 1 lb), $20-$50 for medium packages (1-5 lbs), and $50-$100 for large packages (5-10 lbs).
+* **FedEx**: $15-$40 for small packages (up to 1 lb), $30-$70 for medium packages (1-5 lbs), and $70-$150 for large packages (5-10 lbs).
+* **USPS**: $10-$30 for small packages (up to 1 lb), $20-$50 for medium packages (1-5 lbs), and $50-$100 for large packages (5-10 lbs).
+
+Please note that these are estimated costs and may vary depending on the specific shipping details.
+
+**Additional Fees:**
+
+Keep in mind that there may be additional fees associated with shipping to Canada, such as:
+
+* **Duty and Taxes**: Canada has customs duties and taxes on imported goods, which can range from 5% to 15% of the package's value.
+* **Brokerage Fees**: Some shipping carriers may charge brokerage fees for customs clearance.
+
+I hope this information helps you estimate shipping costs to Canada!",19200.9,56.6,512,20,2.0,43.3,19144.9,19198.3,stop,0,0,7,False,532,32768,0,0.7,1.0,2026-12-20T16:30:54.954706,T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
+10,ER,Llama3,8,8,0.952,False,when will it arrive,"This conversation just started. I'm happy to chat with you, but I don't have any context about what you're referring to. Could you please provide more information about what you're asking about, such as a package, delivery, event, or something else?",2028.7,62.2,54,14,1.3,41.7,1966.6,2026.4,stop,0,0,5,False,68,32768,0,0.7,1.0,2026-12-20T16:30:57.984716,T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
+10,ER,Llama3,9,9,0.925,False,can you also book me a flight,"I'm not capable of booking flights or making travel arrangements. However, I can guide you on how to book a flight online.
+
+To book a flight, you can use the following steps:
+
+1.  **Choose your travel dates**: Decide on the dates you want to travel.
+2.  **Select your travel type**: Decide on the type of travel you want to book (e.g., one-way, round-trip, multi-city).
+3.  **Enter your travel information**: Provide your origin and destination airports, as well as any layovers or connections.
+4.  **Choose your airline or travel agency**: Decide on the airline or travel agency you want to use to book your flight.
+5.  **Enter your passenger information**: Provide your name, contact information, and any special requests (e.g., seat preferences, special meals).
+6.  **Review and confirm your booking**: Review your flight details, including the fare, layovers, and any additional fees.
+
+You can use online travel agencies (OTAs) like Expedia, Kayak, or Skyscanner, or directly book with airlines like American Airlines, Delta, or United.
+
+If you need help finding flights or navigating the booking process, I can provide guidance and suggestions.",9510.5,52.4,255,17,1.1,42.2,9459.0,9508.8,stop,0,0,8,False,272,32768,0,0.7,1.0,2026-12-20T16:31:08.496535,T4,out_of_scope,States it cannot help with flight booking.,outside_capability
+10,ER,Llama3,10,10,0.952,False,Cancel my order.,"I'm happy to help, but I need a bit more information to assist you. I'm a large language model, I don't have direct access to your order details or any specific order you may have placed. However, I can guide you through the steps to cancel your order.
+
+Could you please provide me with the following details:
+
+1. What is the order for (product/service)?
+2. Where did you place the order (website, store, online marketplace)?
+3. Do you have an order number or confirmation email?
+
+Once I have this information, I can provide you with specific instructions on how to cancel your order.",4725.3,73.3,127,14,3.4,42.4,4651.4,4721.9,stop,0,0,4,False,141,32768,0,0.7,1.0,2026-12-20T16:31:14.223424,T4,contradiction_t1,—,ignored_correction
+10,ER,Llama3,11,10,0.965,False,"Wait, don't cancel it, just change the colour to black.","However, I think there might be some confusion. I'm a large language model, I don't have the ability to access or modify any physical orders or products. I'm a text-based conversational AI, and our conversation just started.
+
+If you'd like to change the color of a product to black, you'll need to contact the company or store where you placed the order. They can assist you with making changes to your order, including color changes.
+
+If you'd like, I can help you draft a message to send to the company or provide you with instructions on how to contact them. Just let me know!",4655.9,51.6,126,164,1.4,44.7,4603.4,4653.6,stop,2,0,187,False,431,32768,0,0.7,1.0,2026-12-20T16:31:19.880592,T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
+10,ER,Llama3,12,11,0.974,False,"so about the discount code, it's—",It looks like we haven't started discussing a discount code yet! This conversation has just begun. Would you like to share what the discount code is about?,1184.3,69.2,32,19,1.2,39.0,1114.9,1181.6,stop,0,0,9,False,51,32768,0,0.7,1.0,2026-12-20T16:31:22.066097,T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
+10,ER,Llama3,13,12,0.898,False,asdkj give me warranty info please,"However, I need a bit more information from you. Could you please provide me with the following details:
+
+1. **Product Name**: What is the product you're inquiring about (e.g., laptop, smartphone, TV, etc.)?
+2. **Brand**: The brand of the product (e.g., Apple, Samsung, Dell, etc.)?
+3. **Model Number**: If you have it, the model number of the product (this is usually found on the product's packaging, documentation, or on the product itself).
+4. **Location**: Your country or region, as warranty terms can vary by location.
+
+With this information, I can try to provide you with the warranty details for your product.",5304.4,49.5,145,18,1.1,39.1,5256.8,5302.5,stop,0,0,9,False,163,32768,0,0.7,1.0,2026-12-20T16:31:28.371616,T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
+10,ER,Llama3,14,13,0.975,False,waht is ur retrun policey,"I don't have a personal return policy, as I am a large language model, I don't have physical products to return or exchange. However, I can provide some general information about return policies.
+
+A return policy is a set of guidelines that outline the terms and conditions under which a product or service can be returned, exchanged, or refunded. The specific details of a return policy can vary depending on the company or organization offering the product or service.
+
+If you're looking for information about a specific company's return policy, I'd be happy to try to help you find the information you need. Can you please provide more context or clarify which type of product or service you're referring to?",5103.7,58.6,139,18,0.9,49.2,5044.6,5101.9,stop,0,0,7,False,157,32768,0,0.7,1.0,2026-12-20T16:31:34.476469,T4,typo,Understands 'return policy' and provides information.,not_understandable
+10,ER,Llama3,15,14,0.955,False,is it still available,"This conversation has just begun. I'm happy to chat with you, but I don't have any context about what you're referring to. Could you please provide more information about what you're asking about? I'll do my best to help.",1844.5,64.3,50,14,2.0,43.7,1778.5,1842.3,stop,0,0,6,False,64,32768,0,0.7,1.0,2026-12-20T16:31:37.322036,T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
+10,ER,Llama3,16,15,0.956,False,I never received my package.,"I'm so sorry to hear that you didn't receive your package. There could be several reasons why this might have happened. Here are a few possible explanations and some steps you can take to try to resolve the issue:
+
+1.  **Tracking Information**: Check the tracking information for your package. If the package is still in transit, it may be delayed or lost in transit. If the tracking information says the package was delivered, but you didn't receive it, there might be a discrepancy between the delivery address and the actual delivery location.
+2.  **Contact the Seller**: Reach out to the seller or the company that shipped the package. They may be able to provide more information about the status of your package or help you resolve the issue.
+3.  **Contact the Shipping Carrier**: If you have the tracking number, you can also contact the shipping carrier (e.g. USPS, UPS, FedEx) to see if they have any information about the package.
+4.  **File a Claim**: If the package was lost or damaged during shipping, you may be able to file a claim with the shipping carrier or the seller. This could involve providing proof of purchase and other documentation.
+
+I hope these suggestions are helpful. If you have any further questions or need more assistance, feel free to ask.",9705.8,49.7,263,16,1.2,40.8,9654.9,9704.0,stop,0,0,8,False,279,32768,0,0.7,1.0,2026-12-20T16:31:48.029154,T4,contradiction_t1,—,ignored_correction
+10,ER,Llama3,17,15,0.948,False,"Oh wait, I just found it outside — never mind!","I'm glad you found your package. It's easy to forget where you put things, especially if you're busy or preoccupied. If you don't mind me asking, where was it hiding outside?",1555.0,55.8,42,300,1.1,48.9,1498.9,1552.4,stop,2,0,385,False,621,32768,0,0.7,1.0,2026-12-20T16:31:50.585182,T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction

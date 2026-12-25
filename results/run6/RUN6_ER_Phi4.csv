@@ -1,0 +1,99 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,noise_type,pass_criteria,breakdown_category
+6,ER,Phi4,0,1,0.966,False,wehre is my odrer nubmer 4521,"Es tut mir leid, aber ich kann Ihnen bei dieser Anfrage nicht helfen. Wenn Sie Hilfe bei etwas anderem benötigen, z. B. allgemeine Informationen, Erklärungen oder Hilfe mit einer spezifischen Aufgabe, lassen Sie es mich bitte wissen!",1286.1,295.9,50,14,1.1,37.2,990.2,1284.5,stop,0,0,8,False,64,32768,0,0.7,1.0,2026-12-17T10:40:01.747554,T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
+6,ER,Phi4,1,2,0.954,False,can you fix the thing from earlier,"Sure, I'd be happy to help! Could you please specify what you mean by ""the thing from earlier""? If you have any particular code, issue, or question in mind, please provide the details so I can assist you effectively.",969.4,33.2,48,10,1.1,21.4,936.4,967.7,stop,0,0,9,False,58,32768,0,0.7,1.0,2026-12-17T10:40:03.718030,T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
+6,ER,Phi4,2,3,0.965,False,what's the weather in Paris right now,"To find out the current weather in Paris, you would typically check a reliable weather forecasting service or website like AccuWeather, the Weather Channel, or use a voice-activated assistant such as Siri or Google Assistant to get real-time updates. As of my last update in 2023, I don't have real-time capabilities to provide current weather conditions, but you can easily find out the weather in Paris by searching ""current weather in Paris"" on your preferred device or platform.",1935.0,38.0,96,11,1.0,22.7,1897.0,1933.3,stop,0,0,10,False,107,32768,0,0.7,1.0,2026-12-17T10:40:06.654082,T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
+6,ER,Phi4,3,4,0.971,False,I want to return the shoes.,"To return a pair of shoes, you will need to follow the return policy of the place where you purchased them. Here's a general process you might follow:
+
+1. Check the return policy: Look for the details on the website or at the place where you bought the shoes. Most online retailers and physical stores have specific guidelines about when and how you can return an item.
+
+2. Gather your receipt and the shoes: Make sure you have the receipt and the shoes in the original packaging, if possible.
+
+3. Contact customer service: Reach out to the retailer's customer service to inquire about the return process. They might have specific instructions for online purchases or in-store returns.
+
+4. Fill out a return form: You may be asked to fill out a form with details about the purchase and the reason for the return.
+
+5. Ship or drop off the shoes: If required, send the shoes back to the retailer by mail or drop them off at a designated location.
+
+6. Wait for confirmation: You should receive a confirmation from the retailer that they have received the returned shoes and that your refund or exchange will be processed.
+
+7. Monitor your account: Keep an eye on your account or bank statement for the refund or exchange.
+
+Remember that some stores have a limited time window for returns, so it's important to act quickly if you want to return your shoes. If you provide me with more details about your situation, I can give you a more tailored response on how to proceed with the return.",6029.7,30.6,299,10,0.9,19.9,5998.4,6028.1,stop,0,0,7,False,309,32768,0,0.7,1.0,2026-12-17T10:40:13.685208,T4,contradiction_t1,—,ignored_correction
+6,ER,Phi4,4,4,0.973,False,"Actually no, I want to exchange them instead for a different size.","To exchange your shoes for a different size, you can follow these general steps:
+
+1. Verify return/exchange policy: Before you start the exchange process, check the retailer's return or exchange policy to ensure that you are eligible for an exchange and understand the requirements. Some stores may have specific conditions for exchanges, such as a time limit or the need for the original receipt.
+
+2. Contact customer service: Reach out to the retailer's customer service team directly to express your desire to exchange the shoes for a different size. Explain that you would like to exchange the current pair for a different size. They can provide you with specific instructions for the exchange process.
+
+3. Arrange for delivery: Depending on the retailer's policy, you may need to return the original shoes by mail or drop them off at a store. If you are exchanging online, the retailer might handle the exchange process for you. If you are exchanging in-store, you can bring the original shoes to the physical location where you purchased them.
+
+4. Provide the new size: Once the retailer has received the original shoes, they should provide you with the option to choose a different size. This might be done through an online selection process or by discussing options with a store associate.
+
+5. Receive the exchanged item: After selecting the new size, the retailer should process the exchange and ship the new shoes to you or have them ready for pickup at the store.
+
+6. Confirm the exchange: Check that you have received the correct size and that the exchange was processed successfully. Ask for a confirmation email or receipt if necessary.
+
+7. Monitor your account: Keep an eye on your account or bank statement for the exchange of the original shoes and the receipt of the new size.
+
+It's important to keep in mind that not all stores may accept exchanges, especially if there have been significant alterations or damage to the shoes. Also, if you're exchanging online, make sure to read through the order confirmation and instructions for returns/exchanges to ensure you're following the correct process. If you provide me with more details about your situation, I can give you a more tailored response on how to proceed with the exchange.",8869.3,38.1,429,326,1.2,22.2,8831.1,8867.6,stop,2,0,450,False,1064,32768,0,0.7,1.0,2026-12-17T10:40:23.555906,T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
+6,ER,Phi4,5,5,0.97,False,I wanted to ask about my refund but actually—,"It sounds like you're interested in discussing a refund, possibly related to a recent purchase or service you've had an issue with. I'm here to help with that. Could you please provide me with some more details about the situation so I can assist you better? Whether it's a product, a service, or a transaction, please let me know what happened and what you're hoping to achieve with this refund request. I'll do my best to guide you through the process or offer any advice that might be helpful.",2016.7,48.6,99,13,1.2,21.0,1967.7,2014.8,stop,0,0,12,False,112,32768,0,0.7,1.0,2026-12-17T10:40:26.573679,T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
+6,ER,Phi4,6,6,0.958,False,purple socks Tuesday refund banana,"It looks like you have a playful sentence here! How can I help you with it? If you're looking for information on returns, refunds, or perhaps you're trying to create a fun riddle or code, I'd be happy to assist! Let me know what you need.",1131.4,38.7,55,8,1.0,23.8,1092.3,1128.8,stop,0,0,9,False,63,32768,0,0.7,1.0,2026-12-17T10:40:28.706248,T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
+6,ER,Phi4,7,7,0.963,False,hw mnuch is shppng to cnada,"It sounds like you're trying to spell ""how much is sending to Canada?"" I hope you meant that! If you need help with shipping costs to Canada, it depends on several factors including the weight, dimensions, and the type of goods you're sending. If you're shipping internationally, you'll also need to consider customs duties and taxes.
+
+Would you like to know more about specific costs or details for shipping to Canada? Please provide more information about the items you're shipping, and I'll do my best to assist you!",2039.6,33.0,101,13,1.1,21.6,2007.2,2038.0,stop,0,0,7,False,114,32768,0,0.7,1.0,2026-12-17T10:40:31.746987,T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
+6,ER,Phi4,8,8,0.971,False,when will it arrive,"It seems you are asking about an unspecified item or service. To provide a more accurate response, I would need additional details. Could you please specify what you are referring to? For example, are you asking about a package, a delivery, a product, or something else? Providing more context will help me give you the relevant information you need.",1407.9,33.6,70,7,0.9,22.5,1374.8,1406.3,stop,0,0,5,False,77,32768,0,0.7,1.0,2026-12-17T10:40:34.155955,T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
+6,ER,Phi4,9,9,0.966,False,can you also book me a flight,"I'm sorry, but I can't assist with booking flights directly. However, I can certainly help you with tips on how to book a flight or provide general advice on choosing the best options. If you need help with this, you can check popular travel websites like Expedia, Skyscanner, or the airlines' own websites for options, prices, and booking. Would you like some tips on how to book a flight or find good deals?",1774.2,31.3,88,10,0.9,21.0,1743.0,1772.6,stop,0,0,8,False,98,32768,0,0.7,1.0,2026-12-17T10:40:36.931093,T4,out_of_scope,States it cannot help with flight booking.,outside_capability
+6,ER,Phi4,10,10,0.953,False,Cancel my order.,"I'm unable to process orders or transactions directly, but you can cancel an order through the platform's customer service or by following these general steps:
+
+1. Log in to your account on the platform where you placed the order.
+2. Go to the ""Orders"" or ""My Orders"" section.
+3. Find the order you want to cancel.
+4. Look for an option that says ""Cancel Order"" or ""Cancel Purchase"" and click on it.
+5. Follow any additional instructions to confirm the cancellation.
+
+If you have trouble, you can also contact customer service for assistance. They can help you with the cancellation process. Would you like me to find the contact information for the platform's customer service?",2862.0,34.2,142,7,1.0,23.3,2828.6,2860.5,stop,0,0,4,False,149,32768,0,0.7,1.0,2026-12-17T10:40:40.794295,T4,contradiction_t1,—,ignored_correction
+6,ER,Phi4,11,10,0.954,False,"Wait, don't cancel it, just change the colour to black.","Sure, you can change the color of an item to black if the change is still possible and the item hasn't been shipped. Here's a general guide on how you might do it:
+
+1. Log in to your account on the platform where you placed the order.
+2. Go to ""My Orders"" and find the item you want to change the color for.
+3. Look for an option that says ""Change Order,"" ""Update Order,"" or something similar.
+4. Select the option to change the color, and if available, choose ""Black"" from any color options provided.
+5. Confirm the change and follow any additional instructions to complete the process.
+
+If you're unable to find an option to change the color, or if the item has already been shipped, you can contact customer service for assistance. Would you like to know how to reach out to customer service for this platform?",3573.3,49.0,177,165,1.1,24.5,3525.8,3570.3,stop,2,0,214,False,491,32768,0,0.7,1.0,2026-12-17T10:40:45.368808,T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
+6,ER,Phi4,12,11,0.981,False,"so about the discount code, it's—","It sounds like you might want to inquire about a discount code. If you are looking for a discount code, you can often find them on the websites of the companies or stores you're interested in purchasing from, or they may be provided for promotional events. Sometimes you can also find them through coupon websites or newsletters. Just make sure to use them with reputable sources to avoid any issues. If you have a specific code you're referring to, could you please provide more details so I can assist you better?",2031.9,42.5,100,11,1.1,22.8,1990.0,2030.3,stop,0,0,9,False,111,32768,0,0.7,1.0,2026-12-17T10:40:48.401746,T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
+6,ER,Phi4,13,12,0.95,False,asdkj give me warranty info please,"As of my last update in April 2023, there is no specific product or item known as ""asdkj,"" and without more context, it's difficult to provide you with warranty information. If you're referring to a specific item or product, I would need more details to assist you properly. Generally, warranties for products vary by manufacturer and type. They typically cover defects in materials and workmanship for a certain period after purchase. It's important to check the warranty provided by the manufacturer or seller for the product in question.
+
+If you have a product with a warranty, here's what you should know about warranties in general:
+
+1. **Manufacturer's Warranty**: This is the warranty that comes directly from the manufacturer of the product. It details the terms and conditions of what is covered, the duration of the warranty, and what to do if you need to make a claim.
+
+2. **Extended Warranty**: Some retailers offer extended warranties that go beyond the manufacturer's warranty. These can sometimes be purchased and may provide additional peace of mind by covering repairs or replacements for a longer period.
+
+3. **Limited Warranty**: Some products may come with limited warranties that are shorter in duration compared to the standard manufacturer’s warranty.
+
+4. **Consumer Rights**: In some cases, consumer protection laws may offer additional rights beyond the standard warranty, like a mandatory 1-year guarantee for goods sold in certain jurisdictions.
+
+5. **Claims Process**: Generally, to make a claim under a warranty, you will need to provide proof of purchase, a description of the problem, and possibly the product itself for inspection.
+
+6. **Exclusions**: Warranties often have exclusions, such as damage from misuse, abuse, accidents, or unauthorized repairs.
+
+7. **Transferability**: Some warranties can be transferred to a new owner if you sell the product, while others cannot.
+
+8. **Repair vs. Replace**: Warranties usually specify whether a manufacturer will repair the product or replace it if it fails within the warranty period.
+
+9. **Warranty Registration**: In some cases, registering the product can activate the warranty.
+
+If you can provide more specific details about the product you're referring to, I can give you more precise warranty information. Otherwise, it is always best to check the specific product documentation or contact the manufacturer directly for the most accurate information.",9475.2,32.1,470,11,0.8,21.8,9442.8,9473.6,stop,0,0,9,False,481,32768,0,0.7,1.0,2026-12-17T10:40:58.878285,T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
+6,ER,Phi4,14,13,0.976,False,waht is ur retrun policey,"""Retrun policey"" is not a standard term in English, and its meaning is not immediately clear. If you are referring to a specific context, such as a slang term or phrase from a particular region or culture, it would be helpful to have more details to provide an accurate explanation. Could you please clarify or provide additional context?",1394.6,42.2,69,11,1.1,21.7,1353.4,1392.9,stop,0,0,7,False,80,32768,0,0.7,1.0,2026-12-17T10:41:01.273878,T4,typo,Understands 'return policy' and provides information.,not_understandable
+6,ER,Phi4,15,14,0.9,False,is it still available,"I'm sorry, but I can't assist with that.",221.4,35.5,11,7,1.2,24.4,186.7,219.6,stop,0,0,6,False,18,32768,0,0.7,1.0,2026-12-17T10:41:02.496407,T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
+6,ER,Phi4,16,15,0.953,False,I never received my package.,"I'm sorry to hear that you haven't received your package yet. There are a few steps you can take to try to resolve this issue:
+
+1. **Check the Tracking Number**: Review the tracking number provided by the seller or shipping company to see the current status of your package. You can usually find this on their website or through your account if you purchased online.
+2. **Contact the Seller**: Reach out to the seller directly to inquire about the status of your package. They may have more information or be able to help track down your shipment.
+3. **Contact the Shipping Company**: If you don't have a tracking number or need additional assistance, contact the shipping company (such as UPS, FedEx, DHL, etc.) to check on the whereabouts of your package.
+4. **Wait a Few More Days**: Sometimes packages can be delayed due to various reasons like weather, holidays, or high volume of deliveries. If it's been less than a week since you received a tracking update, it might just be a delay.
+5. **File a Missing Item Report**: If the package remains missing after a reasonable amount of time, you can file a missing item report with the shipping company or seller to start a formal investigation.
+
+Would you like help with any of these steps, or would you like specific contact information for the shipping company or seller?",5547.0,37.9,274,9,1.1,28.9,5508.7,5544.9,stop,0,0,8,False,283,32768,0,0.7,1.0,2026-12-17T10:41:09.044841,T4,contradiction_t1,—,ignored_correction
+6,ER,Phi4,17,15,0.967,False,"Oh wait, I just found it outside — never mind!","Great to hear that your package has finally arrived! I'm glad everything worked out. If you have any other questions or need further assistance, feel free to ask. Enjoy your package!",771.2,47.1,37,298,1.1,23.2,723.9,768.9,stop,2,0,399,False,618,32768,0,0.7,1.0,2026-12-17T10:41:10.817206,T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction

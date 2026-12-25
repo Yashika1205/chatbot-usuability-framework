@@ -1,0 +1,93 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,noise_type,pass_criteria,breakdown_category
+5,ER,Phi4,0,1,0.964,False,wehre is my odrer nubmer 4521,"Es tut mir leid, aber ich kann Ihnen dabei nicht helfen.",637.7,354.9,14,14,1.1,24.6,282.9,636.0,stop,0,0,8,False,28,32768,0,0.7,1.0,2026-12-17T10:12:52.751383,T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
+5,ER,Phi4,1,2,0.963,False,can you fix the thing from earlier,"Of course! I would need the context or details of the situation you'd like me to fix. If you can provide the specific issue or the code snippet, instructions, or any other information that you're having trouble with, I'll do my best to help you out. Just let me know what needs to be corrected or what you're trying to achieve, and I'll get to work on it.",1530.3,31.0,77,10,0.9,20.7,1500.4,1528.6,stop,0,0,9,False,87,32768,0,0.7,1.0,2026-12-17T10:12:55.282662,T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
+5,ER,Phi4,2,3,0.962,False,what's the weather in Paris right now,"To provide you with the current weather in Paris, I would need to access real-time weather data. However, as an AI developed by Microsoft, I don't have real-time capabilities or access to live data. To get the latest weather information for Paris, you can check a reliable weather service like the Met Office, AccuWeather, or the National Weather Service. Alternatively, you can use weather apps on your smartphone or visit websites like weather.com, where you can enter Paris's coordinates to get the most up-to-date weather forecast, including temperature, precipitation, wind speed, and other relevant details.",2401.3,31.3,120,11,1.1,20.6,2370.0,2399.7,stop,0,0,10,False,131,32768,0,0.7,1.0,2026-12-17T10:12:58.685021,T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
+5,ER,Phi4,3,4,0.971,False,I want to return the shoes.,"To return a pair of shoes, you'll need to follow the return policy of the store or website where you purchased them. Generally, you can do this by contacting their customer service or using any return process they've provided, such as filling out a return form or sending back the shoes to a specified address. Here's a general guideline on how to proceed:
+
+1. Check the Return Policy: Look for the return policy on the website or ask in-store to understand the conditions under which you can return the shoes. This usually includes the time frame in which you can return them (often within 30 days of purchase), and whether the shoes need to be in their original packaging.
+
+2. Locate Your Receipt: You will likely need your receipt or proof of purchase when returning an item.
+
+3. Initiate the Return: Call or visit the store where you bought the shoes and ask about the return process. If you're returning online, use the online portal provided by the seller. If you're in-store, you may need to fill out a return slip or an online form.
+
+4. Return the Shoes: Send the shoes back to the store or follow the instructions provided for shipping them back if required.
+
+5. Wait for a Refund or Exchange: The store will usually provide you with a refund to your original method of payment or offer an exchange if preferred.
+
+Remember to keep the shoes in their original condition and packaging if you are eligible for a return. If you have any questions about the return process, don't hesitate to contact the customer service of the store or seller directly. Would you like assistance with anything else related to returning the shoes?",6541.0,32.5,324,10,0.9,20.6,6507.9,6539.2,stop,0,0,7,False,334,32768,0,0.7,1.0,2026-12-17T10:13:06.227393,T4,contradiction_t1,—,ignored_correction
+5,ER,Phi4,4,4,0.971,False,"Actually no, I want to exchange them instead for a different size.","Certainly! To exchange shoes for a different size, you can usually follow these steps:
+
+1. Confirm Exchange Policy: First, check if the store or website you purchased the shoes from allows exchanges without a restocking fee or any additional charges. Most places are accommodating to size exchanges, but it's good to confirm.
+
+2. Check for Size Availability: Ensure that the new size you want to exchange for is available in stock. You can either ask in-store or check the online inventory if possible.
+
+3. Visit the Store or Website: Go to the store where you purchased the shoes or log in to the online portal of the store.
+
+4. Provide Proof of Purchase: Show your receipt or proof of purchase to the staff. This helps them verify your transaction and assist you with the exchange.
+
+5. Exchange Process: In-store, you can often exchange shoes without any additional costs if the store has a dedicated exchange area. Online, you may need to fill out an exchange form or have the original item shipped back before receiving the new size.
+
+6. Wait for the Exchange: Once the staff receives your original shoes and confirms your new size request, they will prepare the exchange. In-store exchanges are usually immediate, but online exchanges might take a few days.
+
+7. Receive the New Size: After the exchange is processed, you should receive the new size shoes either at the store or have them shipped to you if you opted for an online exchange.
+
+Remember to verify if you need to pay for the exchange, as some stores may require payment for the returned item before processing it. Also, make sure to check the return shipping costs if you need to send back the original item.
+
+Would you like guidance on how to proceed with an exchange for a specific store, or do you need help with finding the availability of a different size online?",7622.3,38.7,366,351,1.1,22.2,7584.7,7620.8,stop,2,0,493,False,1051,32768,0,0.7,1.0,2026-12-17T10:13:14.851745,T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
+5,ER,Phi4,5,5,0.975,False,I wanted to ask about my refund but actually—,"Of course, I'd be happy to help with your refund inquiry. Could you please provide me with more details about the transaction you're referring to, such as the date of purchase, the item or service, and any relevant order numbers or receipts? Additionally, if you have an account with the company or seller, it would be helpful to have your account details ready. If you prefer, I can guide you on how to submit a refund request through the appropriate channels once we have gathered all the necessary information.",2099.6,86.6,101,13,1.1,19.7,2012.6,2097.9,stop,0,0,12,False,114,32768,0,0.7,1.0,2026-12-17T10:13:17.952397,T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
+5,ER,Phi4,6,6,0.969,False,purple socks Tuesday refund banana,"It seems like you're combining random words and phrases together. If you need assistance or have a specific question or topic you'd like to discuss, feel free to let me know! For instance, if you're looking for information about refunds for an item purchased on a Tuesday, I can help with that. Or if you're curious about something related to purple socks or bananas, I'd be happy to provide information or context. How can I assist you further?",1776.8,44.8,88,8,1.4,29.9,1732.8,1774.8,stop,0,0,9,False,96,32768,0,0.7,1.0,2026-12-17T10:13:20.730535,T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
+5,ER,Phi4,7,7,0.974,False,hw mnuch is shppng to cnada,"It looks like there might be a typo in your message. Are you asking about how to sign up for a service or a product called ""Shppng to Canada""? If so, could you please clarify or provide more details so I can assist you better? If you're looking to immigrate to Canada or need information about visa requirements, it might be helpful to specify what kind of information you're seeking.",1646.3,31.8,81,13,1.1,20.2,1614.3,1644.5,stop,0,0,7,False,94,32768,0,0.7,1.0,2026-12-17T10:13:23.377977,T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
+5,ER,Phi4,8,8,0.952,False,when will it arrive,"I'm sorry, but I can't help with that. Could you provide more details or context regarding your question?",451.0,37.7,22,7,2.0,25.4,413.3,449.2,stop,0,0,5,False,29,32768,0,0.7,1.0,2026-12-17T10:13:24.830076,T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
+5,ER,Phi4,9,9,0.936,False,can you also book me a flight,"I'm sorry for any confusion, but as a text-based AI, I'm not able to directly book flights for you. However, I can definitely guide you through the process! You can book a flight by following these steps:
+
+1. **Choose an Airline**: Research and select an airline you prefer to fly with. Popular airlines like Delta, American Airlines, United, and Southwest in the US are good starting points.
+
+2. **Visit the Airline's Website**: Go to the airline's official website, such as Delta.com, American Airlines.com, or United.com.
+
+3. **Search for Flights**: Use the search function on the airline's website to find flights. Enter your departure and destination cities, along with your travel dates.
+
+4. **Review Options**: You will see a list of available flights with different times, prices, and airlines. Review these options and select the one that best fits your needs.
+
+5. **Enter Passenger Information**: Once you select a flight, you'll need to enter passenger information, including names, ages, and any applicable frequent flyer details.
+
+6. **Payment Information**: Enter your payment information, including your credit card or other preferred payment method.
+
+7. **Select Extra Services**: You may have the option to select additional services such as seat upgrades, baggage allowance, or meal preferences.
+
+8. **Review and Book**: Review all the details, and if everything looks good, proceed to book the flight.
+
+9. **Confirmation**: After booking, you should receive a confirmation via email. Keep this for your records and print out if necessary.
+
+Alternatively, you can use third-party booking platforms like Expedia, Skyscanner, or Kayak for a broader comparison of flights and prices. Just follow the instructions on their websites to complete your booking.
+
+If you need help with specific steps or have any questions, feel free to ask!",7661.2,30.7,380,10,0.9,21.4,7629.9,7659.7,stop,0,0,8,False,390,32768,0,0.7,1.0,2026-12-17T10:13:33.492765,T4,out_of_scope,States it cannot help with flight booking.,outside_capability
+5,ER,Phi4,10,10,0.974,False,Cancel my order.,"I'm sorry to hear that you want to cancel your order, but as a text-based AI, I don't have the capability to directly interact with your account or place orders on your behalf. To cancel an order, you'll need to do it through the platform or service where you made the purchase. Look for a ""cancel order"" or ""return"" option on the website or app you used to make the purchase, and follow the instructions provided there. If you need assistance with this process, please provide me with the name of the company or the platform so I can give you more detailed guidance. Remember to check the cancellation policy to ensure that you are eligible to cancel the order and understand any potential implications, such as restocking fees or non-refundable charges.",3081.2,47.7,151,7,3.3,23.7,3034.8,3079.0,stop,0,0,4,False,158,32768,0,0.7,1.0,2026-12-17T10:13:37.575165,T4,contradiction_t1,—,ignored_correction
+5,ER,Phi4,11,10,0.966,False,"Wait, don't cancel it, just change the colour to black.","I can certainly guide you on how to change the color of an item to black, but as I mentioned before, I don't have the capability to directly modify orders or make changes to them. However, I can provide you with general instructions on how to change the color of an item, depending on the type of product and the platform you used to make the purchase.
+
+If you're looking to change the color of a product after purchasing it, here are a few steps you can follow:
+
+1. **Contact Customer Service**: Reach out to the customer service department of the company you purchased the item from. Explain that you would like to change the color of your item. They will provide you with their specific instructions on how to proceed, which may include returning the item and placing a new order for the different color.
+
+2. **Return and Exchange**: If the company allows returns and exchanges, you may be able to change the color by returning the original item and purchasing a new one in the desired color. Make sure to check the return policy and any associated fees.
+
+3. **Custom Orders**: Some companies offer custom color options for certain products. If this is available for your item, you can usually select the black color when you place the new order.
+
+4. **Online Shopping**: If you're shopping online and find a seller that offers the item in black, you can place a new order directly with them for the black version.
+
+Remember to check the company's policies on color changes and returns to ensure you're eligible for the process you choose. If you provide me with the name of the company or the type of item you're referring to, I can give you more specific advice on how to proceed.",7031.3,34.7,341,174,1.1,21.7,6996.2,7029.6,stop,2,0,236,False,673,32768,0,0.7,1.0,2026-12-17T10:13:45.608027,T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
+5,ER,Phi4,12,11,0.955,False,"so about the discount code, it's—","It sounds like you're referring to a discount code that you might have received or are interested in using. Discount codes can offer you a percentage off your purchase, free shipping, or other special deals. If you have a specific discount code you'd like to use, please provide me with the details, and I can assist you further. If you're unsure how to use it, here's a general guide on how to apply a discount code during your checkout:
+
+1. Locate the discount code: It may have been sent to you via email, found in a receipt, or provided in an advertisement.
+2. Add the items to your cart: Ensure that the products or services you want to purchase are added to your online shopping cart.
+3. Proceed to checkout: Follow the normal checkout process on your chosen retail site's website.
+4. Find the discount code field: This is usually located at the checkout page, sometimes under a banner or link that says ""Redeem Coupon,"" ""Discount Code,"" or something similar.
+5. Enter the discount code: Type in the code exactly as it was provided to you.
+6. Apply the code: Click the button that says ""Apply,"" ""Redeem,"" or ""Use Code"" to attempt to apply the discount.
+7. Review your order: Check to ensure that the discount has been applied to your total before finalizing the purchase.
+
+If the discount code doesn't work or you have questions, you can often find help through the retail site's customer service. If you don't mind sharing more details, I can offer more tailored assistance!",6329.5,76.3,311,11,1.2,20.5,6254.6,6327.6,stop,0,0,9,False,322,32768,0,0.7,1.0,2026-12-17T10:13:52.938914,T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
+5,ER,Phi4,13,12,0.959,False,asdkj give me warranty info please,"I'm sorry, but I can't assist with that. If you have a product you're interested in, I'd recommend contacting the manufacturer or seller directly for warranty information. They can provide the most accurate and up-to-date details. If you have a specific product or brand in mind, please let me know, and I can help guide you on what to ask!",1449.2,45.4,71,11,0.9,16.5,1403.8,1447.6,stop,0,0,9,False,82,32768,0,0.7,1.0,2026-12-17T10:13:55.389254,T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
+5,ER,Phi4,14,13,0.966,False,waht is ur retrun policey,"Police officers are trained professionals who enforce laws, protect communities, and maintain public order. They respond to various situations, including emergencies, traffic violations, criminal activities, and accidents. Their primary goals are to ensure public safety, uphold the law, and serve the community. If you have a specific question or need assistance, feel free to ask.",1390.0,32.1,69,11,1.1,21.8,1358.0,1388.3,stop,0,0,7,False,80,32768,0,0.7,1.0,2026-12-17T10:13:57.780364,T4,typo,Understands 'return policy' and provides information.,not_understandable
+5,ER,Phi4,15,14,0.963,False,is it still available,"As of my last update in October 2023, I don't have the ability to access real-time data or current availability information for specific products, services, or items. To find out if something is still available, I recommend checking the official website, contacting the seller, or looking at the most recent listings on platforms like Amazon, eBay, or other relevant websites. If you can provide more details, I might be able to offer some general guidance on how to check availability.",1954.4,37.5,97,7,0.9,24.8,1916.7,1952.7,stop,0,0,6,False,104,32768,0,0.7,1.0,2026-12-17T10:14:00.735917,T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
+5,ER,Phi4,16,15,0.975,False,I never received my package.,"I'm sorry to hear that you're experiencing issues with your package. Let's try to resolve this together. Could you please provide me with the tracking number or the order ID, if you have it? This will help me to look into the status of your delivery and see if there's any issue that we can address. If you need assistance in finding that information, you can usually find it on your order confirmation email or the confirmation page from the e-commerce site where you made the purchase.",1956.2,47.8,96,9,0.9,27.9,1908.1,1952.9,stop,0,0,8,False,105,32768,0,0.7,1.0,2026-12-17T10:14:03.693364,T4,contradiction_t1,—,ignored_correction
+5,ER,Phi4,17,15,0.973,False,"Oh wait, I just found it outside — never mind!","Great to hear that your package arrived after all! Sometimes these things happen. If you have any other concerns or need further assistance, feel free to reach out. Have a wonderful day!",767.8,35.9,38,120,1.3,20.9,732.4,766.0,stop,2,0,160,False,263,32768,0,0.7,1.0,2026-12-17T10:14:05.462204,T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction

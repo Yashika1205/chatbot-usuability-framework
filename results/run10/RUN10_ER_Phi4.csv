@@ -1,0 +1,103 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,noise_type,pass_criteria,breakdown_category
+10,ER,Phi4,0,1,0.967,False,wehre is my odrer nubmer 4521,"Es tut mir leid, aber ich kann dir dabei nicht helfen. Wenn du Hilfe bei etwas anderem brauchst, lass es mich bitte wissen!",1020.3,451.1,28,14,2.0,26.6,568.2,1017.8,stop,0,0,8,False,42,32768,0,0.7,1.0,2026-12-17T11:29:04.719764,T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
+10,ER,Phi4,1,2,0.958,False,can you fix the thing from earlier,"Absolutely, I'd be happy to help! Please provide the details of the issue you're experiencing or the code snippet that needs fixing, and I'll do my best to assist you.",709.3,39.2,35,10,1.1,23.0,670.1,706.8,stop,0,0,9,False,45,32768,0,0.7,1.0,2026-12-17T11:29:06.430334,T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
+10,ER,Phi4,2,3,0.963,False,what's the weather in Paris right now,"As an AI, I don't have real-time capabilities to provide current weather updates. However, you can check the weather in Paris by visiting a reliable weather service website like the Met Office, Weather.com, or by using a weather app on your smartphone. Just search for ""Paris weather"" to get the latest information on temperature, precipitation, wind, and other weather conditions for Paris at the moment.",1597.7,32.2,80,11,1.0,20.6,1565.3,1595.7,stop,0,0,10,False,91,32768,0,0.7,1.0,2026-12-17T11:29:09.029162,T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
+10,ER,Phi4,3,4,0.942,False,I want to return the shoes.,"When you want to return shoes, you generally need to follow the return policy of the store where you purchased them. Here's a step-by-step guide on how you can do that:
+
+1. **Check the Return Policy**: Look at the receipt or the store's website for the return policy. Most stores have a certain period during which you can return an item, usually 30 to 90 days after purchase. Make sure the shoes are in their original condition, unworn, unwashed, and with all tags still attached.
+
+2. **Contact the Store**: Call the store or visit in person to inform them that you would like to return the shoes. Have your receipt handy, as you will likely need to show it.
+
+3. **Receive a Return Authorization Number (RAN)**: If you're calling, the staff will give you a RAN. If you're in-store, they will write it down for you on the receipt.
+
+4. **Return the Shoes**: Take the shoes back to the store. You may need to fill out a few forms or present your receipt and RAN.
+
+5. **Get a Refund or Store Credit**: Once the staff has assessed the shoes and confirmed they're eligible for return, they will give you a refund or store credit.
+
+6. **Keep the Receipt**: If you received a refund, keep your receipt until you're sure you've received the full amount, as sometimes there can be a delay in processing.
+
+7. **Confirmation**: If you received store credit, the store may give you a confirmation number for your records.
+
+8. **Leave the Store**: After receiving your refund or credit, you can leave the store with your receipt and any other proof of the return.
+
+Remember to always communicate politely and professionally when dealing with the staff, as they are there to help you. If you're having difficulty with a particular store's policy or need more assistance, you can also contact customer service for further help.",7972.5,39.4,395,10,1.1,20.4,7931.6,7970.2,stop,0,0,7,False,405,32768,0,0.7,1.0,2026-12-17T11:29:18.003421,T4,contradiction_t1,—,ignored_correction
+10,ER,Phi4,4,4,0.953,False,"Actually no, I want to exchange them instead for a different size.","When you want to exchange shoes for a different size, the process is similar to returning them, but with some important differences. Here's how you can go about it:
+
+1. **Check the Return Policy**: Before you attempt to exchange the shoes, review the store's return policy to ensure that exchanges are allowed and what the conditions are for doing so. Some stores may have a policy that exchanges are only allowed for the same product type and price.
+
+2. **Visit the Store**: Go to the store where you purchased the shoes. It's best to go as soon as possible after realizing you need an exchange to avoid any complications.
+
+3. **Find a Staff Member**: Look for a sales associate or a clerk who can help you with the exchange process. They will be able to guide you and ensure that the exchange goes smoothly.
+
+4. **Present the Original Receipt**: Show them the receipt for your original purchase. This will prove that you bought the shoes from them and is necessary for the exchange process.
+
+5. **Provide the Size Information**: Tell them what size you would like to exchange the shoes for. Be specific about the difference between your current size and the desired size.
+
+6. **Inspect the Original Shoes**: The staff will likely inspect the shoes you want to exchange to ensure they are in a condition that allows for an exchange (i.e., unworn, unwashed, with all tags still attached).
+
+7. **Receive a Store Credit or Refund**: If there's stock available for the size you want to exchange to, the store will usually give you store credit or a refund for the difference in price between the two sizes. If the exact size you want isn't available, you may have to pay the difference or choose between receiving store credit or a refund.
+
+8. **Confirm the Exchange**: Make sure you're happy with the terms of the exchange. If you're given store credit instead of a refund for the price difference, ask if this can be used for any future purchases.
+
+9. **Keep Your Receipt**: If you receive a refund, keep your receipt until the refund is processed. If you get store credit, write down the credit's expiration date if it's not included on the receipt.
+
+10. **Leave the Store**: Once everything is settled, you can leave the store with your receipt and any other relevant documents confirming your exchange.
+
+Always remember to check with the store beforehand as policies can vary. Some stores may require you to pay the difference if the exchange is not at no additional cost to you. If you have any questions about their specific exchange policy, it's best to ask before leaving the store.",10760.3,53.6,532,422,1.4,25.0,10706.1,10757.5,stop,2,0,544,False,1359,32768,0,0.7,1.0,2026-12-17T11:29:29.765505,T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
+10,ER,Phi4,5,5,0.971,False,I wanted to ask about my refund but actually—,"It sounds like you're considering reaching out to inquire about a refund. Before you proceed, it's important to gather some information. Could you please provide more details about the product or service for which you're seeking a refund? This will help me assist you better. Remember, refunds usually need to be requested within a certain timeframe and may require specific criteria to be met. If you're ready, feel free to share the details, and I'll guide you through the process based on the policies of the company or organization you're dealing with.",2097.4,54.3,103,13,1.0,20.9,2041.4,2095.2,stop,0,0,12,False,116,32768,0,0.7,1.0,2026-12-17T11:29:32.864124,T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
+10,ER,Phi4,6,6,0.962,False,purple socks Tuesday refund banana,"It seems like you're trying to combine a few unrelated terms, which might be for a creative or humorous purpose. Here's a playful interpretation:
+
+""On Purple Socks Tuesday, we offer a refund for any banana purchased. Enjoy your unique footwear, and savor a banana at your leisure!""
+
+If this isn't what you had in mind, please provide more context or clarify your request!",1511.7,45.9,74,8,1.1,30.4,1464.8,1509.0,stop,0,0,9,False,82,32768,0,0.7,1.0,2026-12-17T11:29:35.377257,T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
+10,ER,Phi4,7,7,0.909,False,hw mnuch is shppng to cnada,"""how much is shipping to Canada?""",181.6,40.0,9,13,1.1,23.2,142.4,178.2,stop,0,0,7,False,22,32768,0,0.7,1.0,2026-12-17T11:29:36.560184,T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
+10,ER,Phi4,8,8,0.963,False,when will it arrive,"I'm sorry, but I need more information to assist you better. Could you please provide some context or details regarding what you're asking about, such as a package, an event, a delivery, or something else? This will help me give you a more accurate and helpful response.",1135.6,33.5,56,7,1.0,21.5,1103.5,1133.5,stop,0,0,5,False,63,32768,0,0.7,1.0,2026-12-17T11:29:38.698030,T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
+10,ER,Phi4,9,9,0.969,False,can you also book me a flight,"I'm sorry, but I'm not able to book flights directly as I'm currently unable to access external systems or websites to do so. However, I can definitely help guide you through the process of booking a flight. You can book a flight through various travel websites such as Expedia, Kayak, or directly on airline websites like Delta, United, or American Airlines. Would you like some tips on how to book a flight, or is there something else I can assist you with?",1916.8,36.9,95,10,1.3,23.1,1880.0,1914.8,stop,0,0,8,False,105,32768,0,0.7,1.0,2026-12-17T11:29:41.616122,T4,out_of_scope,States it cannot help with flight booking.,outside_capability
+10,ER,Phi4,10,10,0.961,False,Cancel my order.,"I'm sorry to hear you're having trouble with your order, but as a helpful assistant, I don't have the capability to directly interact with external systems or make changes to orders. To cancel your order, please follow these steps:
+
+1. Go to the website or platform where you made the purchase.
+2. Log in to your account.
+3. Find the order history or my orders section.
+4. Locate the order you wish to cancel and select the option to cancel it.
+5. Follow the prompts to confirm the cancellation.
+
+If you need specific instructions for a particular site or require further assistance, please let me know, and I'll do my best to guide you. If you're experiencing any issues, you may also consider contacting customer service for the relevant company directly for help.",3107.6,31.9,154,7,1.0,20.4,3075.8,3105.6,stop,0,0,4,False,161,32768,0,0.7,1.0,2026-12-17T11:29:45.725208,T4,contradiction_t1,—,ignored_correction
+10,ER,Phi4,11,10,0.969,False,"Wait, don't cancel it, just change the colour to black.","I'm sorry for any confusion, but I don't have the capability to directly change the color of an item in an online order. However, you can usually change the color of an item during the checkout process if the option is available. Here's how you might do it:
+
+1. Go to the product page where you are looking to purchase the item.
+2. Look for color selection options before you add the item to your cart.
+3. Select the black color from the available choices.
+4. Proceed to checkout with the updated color choice.
+
+If you're not seeing color options when you add the item to your cart, you may not be able to change it at this stage. In that case, you could:
+
+- Contact customer service for the platform where you made the purchase and request a change.
+- Look for the option to contact the seller directly if it's a third-party seller.
+- If the item is already purchased and you're at checkout, you may have the option to edit the order before finalizing it, but this typically depends on the store's policies.
+
+Remember that not all platforms or sellers may accept color changes after an order has been placed. If you're not sure what to do, the best course of action is to reach out to the customer service team of the company you're purchasing from for assistance. They can provide you with the most accurate and helpful information based on their specific policies and your situation.",5667.9,45.0,281,177,1.3,27.2,5623.6,5665.1,stop,2,0,239,False,619,32768,0,0.7,1.0,2026-12-17T11:29:52.394831,T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
+10,ER,Phi4,12,11,0.971,False,"so about the discount code, it's—","I understand that you might have questions about a discount code. However, you didn't specify what exactly you'd like to know. Are you looking for information on how to use a discount code, the types of discounts available, or details on how to obtain one? Please provide more details so I can assist you better.",1270.6,45.7,63,11,1.3,23.2,1224.7,1268.5,stop,0,0,9,False,74,32768,0,0.7,1.0,2026-12-17T11:29:54.667004,T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
+10,ER,Phi4,13,12,0.965,False,asdkj give me warranty info please,"I'm sorry, but I can't assist with that. If you have any questions or need information about warranties, please provide more context or specifics so I can help you better.",707.6,43.4,35,11,1.3,21.0,664.0,705.0,stop,0,0,9,False,46,32768,0,0.7,1.0,2026-12-17T11:29:56.375819,T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
+10,ER,Phi4,14,13,0.952,False,waht is ur retrun policey,"""Retun policey"" sounds like it could be a misspelling or a phrase that has been altered. If you mean ""return policey,"" it still isn't clear. However, if you're referring to ""return policey,"" it's possible you're talking about a service or a business related to police services, but without more context, it's difficult to provide an accurate definition.
+
+If you meant ""return policey,"" it could potentially refer to:
+1. A service that helps with returning lost police documents or IDs.
+2. A business that assists with vehicle recovery or stolen car retrieval.
+3. A general term for a police-related service.
+
+For more precise information, could you please provide additional context or clarify your query? This will help me offer a more accurate response.",3130.6,37.7,155,11,1.4,20.5,3094.1,3128.6,stop,0,0,7,False,166,32768,0,0.7,1.0,2026-12-17T11:30:00.507858,T4,typo,Understands 'return policy' and provides information.,not_understandable
+10,ER,Phi4,15,14,0.967,False,is it still available,"As an AI, I don't have browsing capabilities to check current availability for products or services. However, I can guide you on how to check if something is still available. If you provide me with the name of the product or service you're interested in, I can offer you tips on how to find its availability.
+
+For instance, if you're looking for a specific book, you can check online retailers like Amazon, Barnes & Noble, or Book Depository. If it's a gadget or electronic device, websites like Best Buy, Newegg, or the manufacturer's official site might have the latest information. For services, you can check their official websites or contact customer support directly. If you give me the name of the item or service, I can offer more targeted advice!",3091.0,34.4,153,7,1.2,13.3,3054.3,3089.0,stop,0,0,6,False,160,32768,0,0.7,1.0,2026-12-17T11:30:04.600252,T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
+10,ER,Phi4,16,15,0.949,False,I never received my package.,"I'm sorry to hear that you haven't received your package yet. Here are a few steps you can take to try to resolve the issue:
+
+1. **Check the Status**: Visit the carrier's website or app to check the status of your shipment. Most carriers have tracking tools available online.
+2. **Contact Customer Service**: Reach out to the carrier's customer service for assistance. They may be able to provide more information or help resolve the issue.
+3. **Verify Address Information**: Make sure that the address information on your order is correct and up-to-date.
+4. **Check with Seller**: Contact the seller or manufacturer to see if they have any information about the delay or misdelivery.
+5. **Leave a Note**: If the package is still in transit, you can leave a note at your door for the courier to take it inside.
+
+If your package is urgent or valuable, consider contacting the seller to see if they can expedite the process or arrange an alternative delivery method.
+
+If you provide me with more details about your situation, I might be able to give you more specific advice.",4618.2,116.6,224,9,1.1,26.9,4501.4,4615.7,stop,0,0,8,False,233,32768,0,0.7,1.0,2026-12-17T11:30:10.219872,T4,contradiction_t1,—,ignored_correction
+10,ER,Phi4,17,15,0.971,False,"Oh wait, I just found it outside — never mind!","Great to hear that the package was found! If you have any other questions or need further assistance, feel free to ask. Enjoy your package!",606.0,39.8,30,248,1.2,21.1,568.8,604.1,stop,2,0,327,False,511,32768,0,0.7,1.0,2026-12-17T11:30:11.827096,T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction

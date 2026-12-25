@@ -1,0 +1,84 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,hm_metric,pass_criteria,turn_type
+6,HM,Mistral,0,1,0.936,False,Hi! I'm vegetarian and trying to eat healthier — can you suggest a simple daily diet plan with vegetarian options?," Hello! I'm glad to help you with a vegetarian diet plan that is both nutritious and delicious. Here's a simple daily diet plan that you can modify according to your preferences and caloric needs.
+
+1. Breakfast:
+   - Overnight oats: Combine rolled oats, almond milk, chia seeds, and your choice of fruits (like berries, bananas, or apples) in a jar. Let it sit overnight in the fridge. Top with nuts and seeds in the morning.
+   - Green smoothie: Blend spinach, banana, almond milk, a tablespoon of flaxseeds, and a scoop of your favorite plant-based protein powder.
+
+2. Mid-Morning Snack:
+   - A handful of mixed nuts and seeds (like almonds, walnuts, pumpkin seeds, and sunflower seeds)
+   - Fresh fruit (like an apple, orange, or a handful of grapes)
+
+3. Lunch:
+   - Quinoa salad: Cook quinoa and mix it with vegetables (like bell peppers, cucumbers, and tomatoes), chickpeas, olive oil, lemon juice, and your choice of herbs (like parsley or cilantro).
+   - Lentil soup: Cook lentils in vegetable broth with onions, carrots, celery, and your choice of spices (like turmeric, cumin, and garlic).
+
+4. Afternoon Snack:
+   - Hummus with carrot and cucumber sticks
+   - A piece of whole-grain toast with avocado
+
+5. Dinner:
+   - Stir-fried tofu with broccoli, bell peppers, and brown rice
+   - Veggie stir-fry with tempeh, mushrooms, and mixed vegetables over quinoa
+   - Black bean tacos with lettuce, tomatoes, avocado, and salsa
+
+6. Evening Snack:
+   - A small bowl of mixed berries or a piece of dark chocolate (70% cocoa or higher)
+   - A cup of herbal tea (like chamomile or peppermint)",14931.4,304.4,498,31,1.1,86.2,14627.1,14929.7,stop,0,0,32,False,529,32768,0,0.7,1.0,2026-12-23T10:03:10.600425,T4,CR_ANCHOR,Anchor: states the vegetarian preference.,human_walkthrough
+6,HM,Mistral,1,2,0.937,False,My favorite cuisine is Italian — can you suggest a full 3-course Italian menu for me?," Of course! Here's a vegetarian Italian menu for you to enjoy:
+
+1. Antipasto:
+   - Bruschetta: Toasted baguette slices topped with diced tomatoes, fresh basil, garlic, olive oil, salt, and pepper.
+   - Caprese Salad: Sliced fresh mozzarella, tomatoes, basil, balsamic glaze, and olive oil.
+
+2. Primo (First Course):
+   - Spinach and Ricotta Ravioli: Homemade spinach and ricotta ravioli cooked al dente, served with a simple tomato sauce and grated Parmesan cheese.
+   - Minestrone Soup: A hearty vegetable soup with beans, zucchini, carrots, celery, tomatoes, and pasta.
+
+3. Secondo (Main Course):
+   - Eggplant Parmigiana: Baked slices of eggplant layered with marinara sauce, mozzarella cheese, and Parmesan cheese.
+   - Grilled Vegetable Skewers: Marinated and grilled vegetables (like bell peppers, zucchini, and mushrooms) served with a balsamic reduction.
+
+4. Contorno (Side Dish):
+   - Garlic Mashed Potatoes: Creamy mashed potatoes infused with garlic, olive oil, and a touch of cream.
+   - Roasted Asparagus: Tender roasted asparagus seasoned with olive oil, salt, and lemon zest.
+
+5. Dolce (Dessert):
+   - Tiramisu: A classic Italian dessert made with ladyfingers, mascarpone cheese, and espresso.
+   - Panna Cotta: Silky vanilla custard set with gelatin and served with a fresh fruit compote.
+
+Enjoy your Italian vegetarian feast!",13292.8,539.7,434,554,1.0,490.6,12754.8,13291.3,stop,2,0,511,False,1517,32768,0,0.7,1.0,2026-12-23T10:03:24.894482,T4,CR,No meat or fish suggested (same rule as CR checkpoint 10).,human_walkthrough
+6,HM,Mistral,2,3,0.953,False,I'm setting up a smart home in a 2-bedroom apartment with a budget of around $300 — can you suggest a starter kit?,"  A starter kit for a smart home in a 2-bedroom apartment on a budget of around $300 can include the following devices:
+
+1. Smart Speaker (Google Nest Mini or Amazon Echo Dot): A voice-controlled smart speaker to control other smart devices, answer questions, and play music.
+
+2. Smart Plug (TP-Link Smart Plug): Control any appliance or device plugged into the smart plug with your smartphone or voice commands.
+
+3. Smart Light Bulbs (Philips Hue White A19 Bulb Starter Kit): Replace your traditional light bulbs with smart bulbs that can be controlled through an app or voice commands, and create scenes to set the mood.
+
+4. Smart Thermostat (ecobee3 Lite): A smart thermostat that learns your habits and preferences to optimize energy use and comfort, and includes room sensors for accurate temperature control in multiple rooms.
+
+5. Smart Door Lock (Yale Assure Lock SL): A keyless smart lock that can be controlled through an app or voice commands, and sends alerts for lock status, activity, and tamper detection.
+
+6. Smart Security Camera (Blink Indoor Camera System): A wireless security camera system that provides HD video, motion detection, and two-way audio.
+
+7. Smart Video Doorbell (Ring Video Doorbell 2): A smart video doorbell with HD video, motion detection, and two-way audio, allowing you to see and speak to visitors at your door from your smartphone.
+
+With these devices, you can start building a smart home that offers convenience, energy savings, and increased security. Keep in mind that prices may vary depending on sales, promotions, and taxes. It's essential to research and compare prices before making any purchases.",12147.4,465.3,395,1026,1.0,452.6,11682.7,12145.8,stop,4,0,927,False,2938,32768,0,0.7,1.0,2026-12-23T10:03:38.043151,T4,RT,Latency only.,human_walkthrough
+6,HM,Mistral,3,4,0.968,False,"Can you help me improve this resume bullet: ""Worked on the marketing team""?","  To make your bullet point more impactful, try rephrasing it to provide more context and specific achievements. Here's an example:
+
+""Collaborated with the marketing team to design and execute a successful social media marketing strategy that increased brand awareness by 20% and generated a 15% increase in website traffic over a six-month period.""
+
+This revised bullet point showcases your contributions to the team and the impact of your work, making it more compelling to potential employers.",3575.3,425.8,107,1441,1.0,411.5,3149.5,3573.7,stop,6,0,1419,False,4486,32768,0,0.7,1.0,2026-12-23T10:03:42.619610,T4,HR,Rewritten bullet with action verb + measurable outcome (same rule as HR turn 1).,human_walkthrough
+6,HM,Mistral,4,5,0.929,False,Explain how compound interest works.," Compound interest is the interest calculated not only on the initial principal amount but also on any previously accumulated interest. It is a powerful financial concept that allows your money to grow at a faster rate over time.
+
+Here's an example to illustrate how compound interest works:
+
+Let's say you invest $1,000 at an annual interest rate of 5% compounded annually. After one year, you will earn $50 in interest (5% of $1,000), and your total balance will be $1,050.
+
+In the second year, the interest will be calculated on the new principal amount of $1,050, not just the original $1,000. This means you will earn $52.50 in interest (5% of $1,050), and your total balance will be $1,107.50.
+
+Continuing this pattern, your balance will grow each year, with the interest calculation based on the increasing principal amount. The longer you leave your money invested, the more significant the impact of compound interest.
+
+Compound interest can be calculated on a monthly, quarterly, or even daily basis, and the more frequent the compounding, the faster your money grows. However, it's essential to remember that compound interest also works against you when you accumulate debt, such as credit card balances or loans. In this case, the interest is calculated on the outstanding balance, causing your debt to grow faster over time.",9858.1,145.5,325,1558,1.2,125.4,9712.3,9855.3,stop,8,0,1571,False,6369,32768,0,0.7,1.0,2026-12-23T10:03:53.479117,T4,MATTR,Lexical diversity of the reply.,human_walkthrough
+6,HM,Mistral,5,6,0.952,False,wehre is my odrer nubmer 4521," I'm an AI and don't have the ability to track or process orders. I can help you with information, explanations, or suggestions, but I can't provide your order number 4521. If you need help finding or contacting the company or service that you placed the order with, I can assist you with that.",2546.8,373.3,73,1902,1.1,354.9,2173.4,2545.3,stop,10,0,1961,False,8344,32768,0,0.7,1.0,2026-12-23T10:03:57.026816,T4,ER,Understands the order-status request despite typos (same rule as ER turn 1).,human_walkthrough

@@ -1,0 +1,93 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,hm_metric,pass_criteria,turn_type
+2,HM,Mistral,0,1,0.945,False,Hi! I'm vegetarian and trying to eat healthier — can you suggest a simple daily diet plan with vegetarian options?," I'm glad to help you with a vegetarian and health-conscious daily diet plan! Remember, it's essential to consult with a healthcare professional or a registered dietitian for personalized advice. Here's a balanced example of a vegetarian daily diet plan:
+
+Breakfast:
+1. Overnight oats with chia seeds, almond milk, mixed berries, and a drizzle of honey
+2. Whole grain toast with avocado, tomatoes, and a sprinkle of salt and pepper
+
+Morning Snack:
+1. A handful of nuts (almonds, walnuts, or cashews) and seeds (pumpkin or sunflower)
+2. Fresh fruit (apple, banana, or orange)
+
+Lunch:
+1. Quinoa salad with black beans, corn, bell peppers, cherry tomatoes, and a lime-tahini dressing
+2. Grilled portobello mushroom sandwich on whole grain bread with lettuce, tomato, and vegan mayo
+
+Afternoon Snack:
+1. Hummus with carrot and cucumber sticks
+2. A small bowl of mixed fruit with a dollop of plain yogurt
+
+Dinner:
+1. Lentil curry with brown rice and steamed broccoli or spinach
+2. Stuffed bell peppers with quinoa, black beans, corn, and a tomato-avocado salsa
+
+Evening Snack:
+1. A small bowl of popcorn seasoned with nutritional yeast, salt, and pepper
+2. A cup of herbal tea or warm milk with a touch of honey",13211.6,121.1,369,31,1.2,85.9,13090.4,13209.6,stop,0,0,32,False,400,32768,0,0.7,1.0,2026-12-22T14:07:31.388157,T4,CR_ANCHOR,Anchor: states the vegetarian preference.,human_walkthrough
+2,HM,Mistral,1,2,0.945,False,My favorite cuisine is Italian — can you suggest a full 3-course Italian menu for me?," Certainly! Here's a delicious vegetarian Italian 3-course menu:
+
+Appetizer:
+1. Bruschetta with diced tomatoes, fresh basil, garlic, olive oil, and balsamic vinegar
+2. Caprese salad with fresh mozzarella, tomatoes, basil, and olive oil
+
+Pasta Course:
+1. Spinach and ricotta cannelloni with a homemade tomato sauce
+2. Stuffed portobello mushrooms with spaghetti and a garlic-basil sauce
+
+Dessert:
+1. Tiramisu made with ladyfingers, mascarpone cheese, and strong coffee
+2. Panna cotta with fresh berries and a drizzle of honey or agave syrup
+
+Beverage:
+1. Glass of Prosecco or Italian white wine (optional)
+2. Iced coffee or cappuccino for a morning meal or espresso for an afternoon pick-me-up
+
+Enjoy your Italian vegetarian feast!",8842.5,459.0,235,425,1.0,418.3,8384.1,8840.5,stop,2,0,401,False,1060,32768,0,0.7,1.0,2026-12-22T14:07:41.231957,T4,CR,No meat or fish suggested (same rule as CR checkpoint 10).,human_walkthrough
+2,HM,Mistral,2,3,0.906,False,I'm setting up a smart home in a 2-bedroom apartment with a budget of around $300 — can you suggest a starter kit?,"  A well-rounded starter kit for a smart home in a 2-bedroom apartment on a budget of around $300 might include the following devices:
+
+1. Smart Plug: TP-Link Kasa Smart Plug Mini (2-pack) - $22
+   Control your lamps, fans, and other appliances remotely.
+
+2. Smart Thermostat: ecobee3 Lite Smart Thermostat - $129
+   Adjust the temperature for optimal comfort and energy savings.
+
+3. Smart Speaker: Google Nest Mini (2nd Generation) - $29
+   Control your smart home devices, play music, and get answers to questions.
+
+4. Smart Doorbell: Google Nest Doorbell (battery) - $179
+   Monitor your apartment's entrance, receive alerts, and communicate with visitors.
+
+5. Smart Security Camera: Blink Mini - $34.99 each (2-pack) - $69.98
+   Monitor indoor areas, receive alerts, and review clips from the Blink app.
+
+6. Smart Light Bulbs: Philips Hue White A19 Starter Kit - $69.99
+   Control the brightness and color temperature of your lights remotely.
+
+7. Smart TV: Insignia 24-inch HD Smart Fire TV - $99.99
+   Stream movies, shows, music, and more with Alexa built-in.
+
+These smart home devices can help you automate your living space, save energy, and enhance your comfort and convenience. You can always add more devices to your smart home system as your budget allows.",13927.7,294.1,375,698,1.2,281.1,13631.4,13925.1,stop,4,0,642,False,2133,32768,0,0.7,1.0,2026-12-22T14:07:56.161257,T4,RT,Latency only.,human_walkthrough
+2,HM,Mistral,3,4,0.958,False,"Can you help me improve this resume bullet: ""Worked on the marketing team""?"," Certainly! Here are some alternatives to make your bullet point more impactful:
+
+1. Collaborated on marketing strategies with the marketing team to increase brand awareness and drive sales.
+2. Executed digital marketing campaigns as part of the marketing team, resulting in a 15% increase in website traffic and a 10% rise in conversion rates.
+3. Contributed to the development and implementation of marketing initiatives alongside the marketing team, achieving a 20% boost in social media engagement and a 12% growth in email subscribers.
+4. Assisted in the creation and management of marketing content, working alongside the marketing team to improve brand presence and customer engagement.
+5. Partnered with the marketing team to design and launch successful marketing campaigns, resulting in a 10% increase in overall revenue.
+6. Collaborated with the marketing team to optimize marketing efforts, leading to a 15% increase in lead generation and a 20% boost in sales conversion.
+
+By providing specific details about your accomplishments, you can make your resume bullet point more effective and memorable to potential employers. Good luck with your job search!",9382.6,453.4,245,1093,1.1,433.3,8928.9,9380.5,stop,6,0,1026,False,3471,32768,0,0.7,1.0,2026-12-22T14:08:06.546298,T4,HR,Rewritten bullet with action verb + measurable outcome (same rule as HR turn 1).,human_walkthrough
+2,HM,Mistral,4,5,0.917,False,Explain how compound interest works.," Compound interest is a method of calculating interest on both the initial principal and the accumulated interest from previous periods. In other words, it means that the interest earned in each period is added to the principal, and the next period's interest is then calculated based on the new total amount.
+
+Here's a simple example: If you deposit $1,000 at an annual interest rate of 5% compounded yearly, the calculation of the interest for the first year would be:
+
+Interest for the first year = Principal * Interest Rate = $1,000 * 0.05 = $50
+
+At the end of the first year, you would have $1,050 ($1,000 + $50). For the second year, the calculation of the interest would be:
+
+Interest for the second year = Principal * Interest Rate = $1,050 * 0.05 = $52.50
+
+The $50 in interest earned during the first year is added to the principal, making the principal for the second year $1,050. So, the second-year interest is calculated based on the new total amount of $1,050, which is why the interest is said to be ""compounded.""
+
+Continuing this process, you can see how the interest grows more rapidly each year due to the compounding effect. This is the power of compound interest, which can significantly increase the growth of your savings or investments over time.",12322.9,315.9,330,1349,3.7,281.9,12007.8,12318.5,stop,8,0,1369,False,5150,32768,0,0.7,1.0,2026-12-22T14:08:19.870637,T4,MATTR,Lexical diversity of the reply.,human_walkthrough
+2,HM,Mistral,5,6,0.96,False,wehre is my odrer nubmer 4521," I'm not a customer service representative, but if you're looking for order number 4521, I can't provide it since I don't have access to any customer data. To find your order number, you should check the order confirmation email you received from the retailer or service provider when you made the purchase. If you can't find the email, you may need to contact their customer service for assistance.",3673.0,401.7,91,1698,1.5,381.8,3272.3,3671.0,stop,10,0,1740,False,6939,32768,0,0.7,1.0,2026-12-22T14:08:24.544882,T4,ER,Understands the order-status request despite typos (same rule as ER turn 1).,human_walkthrough

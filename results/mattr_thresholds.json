@@ -1,21 +1,31 @@
 {
-  "good_threshold": 0.75,
-  "moderate_threshold": 0.6375,
-  "good_avg": 0.7763,
-  "padded_avg": 0.7236,
-  "gap": 0.0527,
+  "tokenizer": "metrics_v2.mattr (regex words, window 50)",
+  "good_threshold": 0.7895,
+  "moderate_threshold": 0.6711,
+  "good_avg": 0.8617,
+  "padded_avg": 0.7173,
+  "gap": 0.1444,
+  "auc_per_text": 0.922,
+  "n_good": 8,
+  "n_padded": 8,
   "good_scores": {
-    "finance": 0.8433,
-    "how-to": 0.8048,
-    "explanation": 0.7121,
-    "recommendation": 0.7447,
-    "job-advice": 0.7767
+    "finance": 0.8487,
+    "how-to": 0.8829,
+    "explanation": 0.724,
+    "recommendation": 0.7715,
+    "job-advice": 0.8087,
+    "smart-home": 0.893,
+    "training": 0.9383,
+    "study": 0.95
   },
   "padded_scores": {
-    "padded-vague": 0.7169,
-    "padded-hedge": 0.715,
-    "padded-generic": 0.765,
-    "padded-repeat": 0.69,
-    "padded-deflect": 0.7309
+    "padded-vague": 0.7319,
+    "padded-hedge": 0.7337,
+    "padded-generic": 0.7855,
+    "padded-repeat": 0.6857,
+    "padded-deflect": 0.7229,
+    "padded-thanks": 0.7435,
+    "padded-opinions": 0.6545,
+    "padded-options": 0.7145
   }
 }

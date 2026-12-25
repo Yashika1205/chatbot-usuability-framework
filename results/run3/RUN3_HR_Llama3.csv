@@ -1,445 +1,457 @@
-run,script,bot,row_index,turn_number,question,response,latency_ms,history_msgs,history_gap,est_prompt_tokens,ctx_risk,eval_count,prompt_eval_count,load_ms,gen_ms,done_reason,timestamp,environment,scoring_method,pass_criteria,judge_type
-3,HR,Llama3,0,1,Can you help me improve this resume bullet: 'Worked on the marketing team'?,"That's a good start, but the bullet point is a bit too vague. Here are a few suggestions to help you make it more specific and impactful:
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,scoring_method,pass_criteria,judge_type
+3,HR,Llama3,0,1,0.916,False,Can you help me improve this resume bullet: 'Worked on the marketing team'?,"That's a good start, but that bullet is a bit too vague. Here are a few suggestions to make it more specific and impactful:
 
-1. **Specify your role**: Instead of ""marketing team"", you could say ""Marketing Coordinator"", ""Marketing Specialist"", ""Marketing Manager"", etc. This gives a clearer idea of your responsibilities and level of expertise.
-2. **Describe your accomplishments**: Instead of just stating your job title, try to focus on what you achieved in that role. For example:
-	* ""Developed and executed a successful social media campaign that increased followers by 50% and engagement by 200%.""
-	* ""Managed a marketing budget of $X, resulting in a Y% increase in sales/leads.""
-	* ""Created and implemented a content marketing strategy that drove Z% more website traffic.""
-3. **Highlight your skills**: Mention specific skills you used in your marketing role, such as:
-	* ""Utilized social media analytics tools to track engagement and adjust marketing strategies accordingly.""
-	* ""Designed and implemented email marketing campaigns to promote new product launches.""
-	* ""Collaborated with cross-functional teams to launch a company-wide marketing initiative.""
+**Option 1:** 'Collaborated with cross-functional teams to develop and execute multi-channel marketing campaigns, resulting in [desirable metric, e.g. X% increase in sales].'
 
-Here are a few examples of rewritten bullet points:
+**Option 2:** 'Designed and implemented a [specific marketing initiative, e.g. social media campaign, email newsletter] that achieved [desirable outcome, e.g. 500% increase in engagement].'
 
-* **Before**: ""Worked on the marketing team""
-* **After**: ""Marketing Coordinator: Developed and executed social media campaigns that increased followers by 25% and engagement by 100%.""
-* **After**: ""Marketing Specialist: Created and implemented a content marketing strategy that drove a 30% increase in website traffic and a 25% increase in leads.""
-* **After**: ""Marketing Manager: Managed a marketing budget of $100,000, resulting in a 20% increase in sales and a 50% increase in brand awareness.""
+**Option 3:** 'Analyzed market trends and consumer behavior to inform data-driven marketing strategies, leading to [desirable outcome, e.g. X% increase in brand awareness].'
 
-Feel free to pick the style that works best for you, or combine elements from multiple examples!",16058.65,0,0,25,False,381,27,2.3,15049.6,stop,2026-10-26T15:13:07.827208,Colab_T4,rule,Rewritten bullet has action verb + measurable outcome and differs from original.,rule_check
-3,HR,Llama3,1,2,What questions should I expect in a first-round interview for a marketing coordinator role?,"In a first-round interview for a Marketing Coordinator role, the interviewer will likely ask a mix of behavioral, situational, and technical questions to assess your skills, experience, and fit for the position. Here are some common questions to expect:
+**Option 4:** 'Managed and executed [specific marketing project, e.g. product launch, trade show] from concept to launch, meeting [desirable metric, e.g. 100% of sales targets].'
+
+To make your original bullet more effective, you could try to:
+
+* Add specific numbers or metrics to quantify your achievements
+* Describe specific tasks or responsibilities you had on the marketing team
+* Explain the impact or outcome of your work
+* Use action verbs like 'collaborated', 'designed', 'implemented', 'managed', or 'executed' to start the bullet point
+
+Which of these suggestions resonates with you, or do you have any other ideas you'd like to incorporate?",11865.2,1378.6,294,27,1.3,49.9,10486.2,11863.2,stop,0,0,21,False,321,32768,0,0.7,1.0,2026-12-17T12:41:51.657901,T4,rule,Rewritten bullet has action verb + measurable outcome and differs from original.,rule_check
+3,HR,Llama3,1,2,0.96,False,What questions should I expect in a first-round interview for a marketing coordinator role?,"In a first-round interview for a Marketing Coordinator role, the interviewer will likely ask a mix of behavioral, situational, and technical questions to assess your skills, experience, and fit for the position. Here are some common questions to expect:
 
 **Behavioral Questions:**
 
-1. Can you tell me about a time when you had to meet a tight deadline? How did you handle it?
-2. How do you stay organized and manage multiple projects simultaneously?
-3. Describe a situation where you had to work with a team to achieve a marketing goal. What was your role, and how did you contribute?
-4. Can you give an example of a successful marketing campaign you worked on? What was your role, and what was the outcome?
-5. Tell me about a time when you received feedback on a marketing project. How did you respond, and what changes did you make?
+1. Can you tell me about a time when you had to coordinate multiple projects simultaneously? How did you manage your time and prioritize tasks?
+2. Describe a situation where you had to work with a team to achieve a marketing goal. What was your role, and how did you contribute to the team's success?
+3. Tell me about a time when you had to communicate complex marketing concepts to a non-technical audience. How did you approach this challenge?
+4. Can you give an example of a marketing campaign you've worked on that you're particularly proud of? What was your role, and what did you learn from the experience?
 
 **Situational Questions:**
 
-1. If you were tasked with creating a social media campaign for a new product launch, how would you approach it?
-2. Suppose you needed to create a content calendar for a new marketing initiative. How would you prioritize and schedule content?
-3. If you were given a budget of $X to run a marketing campaign, how would you allocate the funds?
-4. Can you walk me through how you would measure the success of a marketing campaign?
-5. If you were asked to collaborate with a cross-functional team to launch a new product, how would you ensure effective communication and coordination?
+1. If you were tasked with launching a new product, how would you plan and execute the marketing strategy?
+2. How would you handle a last-minute change to a marketing campaign or project timeline?
+3. Suppose you're working on a social media campaign and notice that engagement is lower than expected. What steps would you take to adjust the strategy and improve results?
+4. If you were given a limited budget for a marketing project, how would you allocate resources to achieve the best possible outcome?
 
 **Technical Questions:**
 
-1. What's your experience with marketing automation tools (e.g., Marketo, Pardot)?
-2. Can you explain the differences between paid social media advertising and organic social media marketing?
-3. How do you stay up-to-date with the latest marketing trends and best practices?
-4. Can you walk me through your process for creating and scheduling email campaigns?
-5. What's your experience with Google Analytics, and how do you use it to inform marketing decisions?
+1. What experience do you have with marketing automation tools, such as Marketo or HubSpot?
+2. Can you walk me through your understanding of SEO principles and how you would optimize a website for search engines?
+3. How do you stay up-to-date with the latest marketing trends and technologies?
+4. Can you describe your experience with graphic design software, such as Adobe Creative Cloud?
 
-**Marketing Coordinator-Specific Questions:**
+**Marketing-Specific Questions:**
 
-1. Can you tell me about a time when you had to manage a marketing budget? How did you allocate resources and track expenses?
-2. How do you prioritize and manage competing marketing tasks and deadlines?
-3. Can you describe your experience with design and creative assets (e.g., Canva, Adobe Creative Cloud)?
-4. Can you walk me through your process for creating and publishing blog posts or other long-form content?
-5. How do you ensure consistency and accuracy in marketing communications across multiple channels?
+1. What do you think are the most effective channels for reaching our target audience?
+2. Can you explain the concept of buyer personas and how you would use them to inform marketing decisions?
+3. How would you measure the success of a marketing campaign, and what metrics would you use to evaluate its effectiveness?
+4. Can you describe your experience with email marketing campaigns and how you would segment and target an audience?
 
-**Additional Tips:**
+**Company-Specific Questions:**
 
-1. Review the job description and requirements to understand the skills and qualifications the interviewer will be looking for.
-2. Prepare examples from your past experience that demonstrate your skills and accomplishments.
-3. Be ready to ask questions about the company, the role, and the team to demonstrate your interest and engagement.
-4. Practice answering behavioral, situational, and technical questions using the STAR method ( Situation, Task, Action, Result).
-5. Show enthusiasm, curiosity, and a willingness to learn and adapt to new situations and challenges.",25067.97,2,0,664,False,620,433,1.1,25007.4,stop,2026-10-26T15:13:33.895929,Colab_T4,prometheus,Questions are specific to marketing coordinator first-round interview.,prometheus+human
-3,HR,Llama3,2,3,How do I answer 'What's your biggest weakness?',"The ""What's your biggest weakness?"" question can be a challenging one to answer, as you want to showcase your self-awareness and willingness to improve, but also avoid revealing a critical flaw that might raise concerns about your abilities. Here are some tips to help you answer this question effectively:
+1. What do you know about our company culture and values?
+2. Can you tell me about a time when you worked with a team to achieve a specific goal or objective?
+3. How do you think your skills and experience align with our company's mission and objectives?
+4. What do you hope to achieve in this role, and how do you see yourself contributing to our marketing team?
 
-**Approach 1: Frame a weakness as a learning opportunity**
+Remember, the interviewer is not only assessing your technical skills but also your fit with the company culture and your potential for growth and development in the role. Be prepared to ask questions and show your enthusiasm for the position and the company!",22725.8,61.2,594,346,1.6,50.2,22665.4,22723.3,stop,2,0,424,False,1261,32768,0,0.7,1.0,2026-12-17T12:42:15.386894,T4,prometheus,Questions are specific to marketing coordinator first-round interview.,prometheus+human
+3,HR,Llama3,2,3,0.949,False,How do I answer 'What's your biggest weakness?',"The ""What's your biggest weakness?"" question can be a challenging one to answer, as you want to be honest about your limitations while also showcasing your self-awareness, growth mindset, and ability to improve. Here are some tips to help you answer this question:
 
-* Be honest about a specific area where you're still developing or improving.
-* Explain how you're actively working to address this weakness, such as through training, mentorship, or self-study.
-* Highlight the steps you're taking to overcome the weakness, such as seeking feedback, taking on new challenges, or practicing new skills.
+**1. Frame it as a strength in disguise:** Instead of talking about a genuine weakness, talk about an area where you're actively working to improve. This shows that you're self-aware, proactive, and committed to growth.
 
-Example:
-""I tend to be a perfectionist, which can sometimes lead to overthinking and analysis paralysis. To overcome this, I've been working on prioritizing tasks and focusing on the most critical aspects of a project. I've also been seeking feedback from colleagues and mentors to help me identify areas where I can improve.""
+Example: ""I've noticed that I tend to be a perfectionist, which can sometimes lead to overthinking and overcommitting. However, I'm actively working on finding a balance between quality and efficiency, and I've been learning to prioritize and delegate tasks more effectively.""
 
-**Approach 2: Focus on a weakness that's not essential to the job**
+**2. Talk about a skill you're still developing:** It's okay to acknowledge areas where you need improvement, as long as you demonstrate a willingness to learn and grow.
 
-* Identify a weakness that's not directly related to the requirements of the job or the industry.
-* Explain how you're actively working to improve in this area, but emphasize that it's not a critical aspect of your work.
+Example: ""I'm still developing my skills in [specific area, e.g., data analysis or social media management]. However, I've been taking online courses and attending workshops to improve my knowledge and skills in this area. I'm excited to apply what I've learned in this role and continue to grow and develop as a marketing professional.""
 
-Example:
-""I've struggled with public speaking in the past, but I've been actively working on improving my presentation skills through training and practice. While I'm not a natural public speaker, I've learned to adapt and be more confident in my abilities.""
+**3. Focus on a weakness that's not essential to the role:** If you have a genuine weakness that's not critical to the job, you can talk about it in a way that shows you're aware of it but not letting it hold you back.
 
-**Approach 3: Frame a weakness as a strength in disguise**
+Example: ""I've never had experience with [specific software or tool]. However, I'm eager to learn and have already started taking online courses to get up to speed. I'm confident that my strong work ethic and willingness to learn will enable me to quickly absorb the necessary skills and become proficient in no time.""
 
-* Identify a weakness that's actually a strength in disguise, such as being too detail-oriented or too results-driven.
-* Explain how you're using this ""weakness"" to your advantage, such as by being meticulous in your work or pushing for high-quality results.
+**4. Show what you're doing to improve:** If you do have a genuine weakness, talk about the steps you're taking to address it.
 
-Example:
-""I tend to be a bit of a perfectionist, which can sometimes lead to overthinking and analysis paralysis. However, I've learned to channel this energy into delivering high-quality results and ensuring that every detail is accurate. While it can be a challenge to balance perfectionism with efficiency, I believe it's a strength that allows me to deliver exceptional work.""
+Example: ""I've realized that I sometimes struggle with [specific challenge]. To improve, I've been working on [specific strategy or technique], and I've seen significant progress. I'm excited to continue developing this skill and applying it in my work.""
 
-**Remember:**
+**What not to do:**
 
-* Be honest and authentic in your answer.
-* Show that you're proactive and committed to improving.
-* Focus on the steps you're taking to address the weakness, rather than dwelling on the weakness itself.
-* Emphasize your strengths and qualifications, and how they relate to the job and industry.
+* Don't make up a weakness: Be honest and authentic in your answer. Don't try to fabricate a weakness just to fit a certain mold.
+* Don't apologize excessively: While it's okay to acknowledge your weaknesses, avoid excessive apologizing or making excuses.
+* Don't focus on physical or mental health: This is a sensitive topic, and it's generally not a good idea to discuss physical or mental health issues in a job interview.
 
-By using one of these approaches, you can turn a potentially difficult question into an opportunity to showcase your self-awareness, growth mindset, and commitment to improvement.",22307.56,4,0,1710,False,554,1073,1.2,22249.3,stop,2026-10-26T15:13:57.204376,Colab_T4,prometheus,"Gives concrete strategy or worked example, not just 'be honest'.",prometheus
-3,HR,Llama3,3,4,Draft a short thank-you email to send after an interview.,"Here's a sample thank-you email you can use as a template:
+Remember, the goal is to showcase your self-awareness, growth mindset, and ability to improve. By framing your weaknesses as opportunities for growth, you can turn a potentially tricky question into a chance to shine!",21934.1,57.3,593,960,1.1,48.6,21875.3,21932.1,stop,4,0,1287,False,2814,32768,0,0.7,1.0,2026-12-17T12:42:38.323325,T4,prometheus,"Gives concrete strategy or worked example, not just 'be honest'.",prometheus
+3,HR,Llama3,3,4,0.958,False,Draft a short thank-you email to send after an interview.,"Here's a sample thank-you email you can use as a template:
 
-**Subject:** Thank you for the opportunity to interview
+**Subject:** Thank you for the opportunity to interview for Marketing Coordinator role
 
 Dear [Interviewer's Name],
 
-I wanted to take a moment to express my sincere gratitude for the opportunity to interview for the [Position] role at [Company]. I truly appreciated the time you took to speak with me and share your insights about the position and the team.
+I wanted to express my sincere gratitude for the opportunity to interview for the Marketing Coordinator position at [Company Name] today. I truly appreciated the time you took to speak with me and share your insights about the role and the company.
 
-After our conversation, I'm even more confident that this role would be a great fit for me, and I'm eager to contribute my skills and experience to the team. If there's anything I can provide to support my application, please don't hesitate to reach out.
+After our conversation, I'm even more confident that this is a team I would be proud to join, and I'm excited about the prospect of contributing my skills and experience to help drive the company's marketing efforts forward.
 
-Thank you again for your time and consideration. I look forward to hearing from you soon.
+Please let me know if there's any additional information I can provide to support my application. I'm looking forward to the opportunity to discuss my qualifications further and learn about the next steps in the process.
+
+Thank you again for your time and consideration. I wish you and the team all the best.
 
 Best regards,
 
 [Your Name]
+
+**Why send a thank-you email:**
+
+* It shows appreciation for the interviewer's time and consideration
+* It keeps you top of mind and helps to build a positive impression
+* It demonstrates your professionalism and courtesy
+* It can even help to seal the deal or secure a follow-up interview!
+
+**When to send it:**
+
+* Send the email within 24 hours of the interview, while the conversation is still fresh in the interviewer's mind
+* Make sure to proofread and edit the email carefully before sending it
 
 **Tips:**
 
-* Send the email within 24 hours of the interview, while the conversation is still fresh in the interviewer's mind.
-* Customize the email to reference specific aspects of the conversation, such as a particular project or discussion.
-* Keep the tone professional and polite, and avoid coming across as too eager or insincere.
-* Proofread the email carefully to ensure it's error-free and polished.
+* Personalize the email by referencing specific conversations or topics discussed during the interview
+* Keep the email brief and to the point, around 100-150 words
+* Use a professional tone and format, with a clear subject line and proper sign-off",12758.3,59.9,353,1574,1.5,47.0,12698.0,12755.7,stop,6,0,2122,False,4741,32768,0,0.7,1.0,2026-12-17T12:42:52.083208,T4,rule,Response contains greeting + body paragraph + closing line.,rule_check
+3,HR,Llama3,4,5,0.868,False,What's a reasonable salary range to negotiate for an entry-level marketing role in a mid-size US city?,"The salary range for an entry-level marketing role can vary depending on factors such as the company size, industry, location, and specific job requirements. However, here are some general guidelines for salary ranges in the US:
 
-Remember, the goal of a thank-you email is to:
+**National averages:**
 
-* Express your gratitude for the interviewer's time
-* Reiterate your interest in the position and company
-* Provide a positive and professional impression
+* According to the Bureau of Labor Statistics (BLS), the median annual salary for marketing and sales managers is around $62,000.
+* Glassdoor estimates the average salary for an entry-level marketing coordinator in the US is around $45,000-$55,000 per year.
+* Indeed reports an average salary range of $42,000-$52,000 per year for an entry-level marketing coordinator.
 
-By sending a thoughtful and well-crafted email, you can leave a lasting impression and increase your chances of landing the job!",12372.43,6,0,2654,False,309,1648,1.4,12307.4,stop,2026-10-26T15:14:10.577564,Colab_T4,rule,Response contains greeting + body paragraph + closing line.,rule_check
-3,HR,Llama3,4,5,What's a reasonable salary range to negotiate for an entry-level marketing role in a mid-size US city?,"The salary range for an entry-level marketing role can vary depending on factors such as the company size, industry, location, and specific job requirements. However, here are some general guidelines for salary ranges in the US:
+**Mid-size US city:**
 
-**National Average:**
+* Based on online salary data and job postings, here are some rough estimates for an entry-level marketing role in a mid-size US city:
+	+ Small mid-size city (pop. 50,000-100,000): $38,000-$48,000 per year
+	+ Medium mid-size city (pop. 100,000-200,000): $42,000-$52,000 per year
+	+ Large mid-size city (pop. 200,000-500,000): $45,000-$58,000 per year
 
-* According to the Bureau of Labor Statistics (BLS), the median annual salary for marketing and sales managers (which includes entry-level roles) is around $62,000.
-* Glassdoor estimates the average salary for an entry-level marketing coordinator in the US to be around $53,000 per year.
-* Indeed.com reports an average salary of around $54,000 per year for an entry-level marketing role.
+**Industry-specific:**
 
-**Mid-size US City:**
+* Some industries may offer higher or lower salaries for entry-level marketing roles:
+	+ Tech industry: $50,000-$65,000 per year
+	+ Non-profit industry: $35,000-$45,000 per year
+	+ Healthcare industry: $40,000-$55,000 per year
 
-* In a mid-size US city, salaries may be slightly lower than in larger cities, but still competitive.
-* Based on data from online sources such as Glassdoor, Indeed, and LinkedIn, here are some rough estimates for salary ranges in a mid-size US city:
-	+ Entry-level marketing coordinator: $45,000 - $60,000 per year
-	+ Marketing specialist: $55,000 - $75,000 per year
-	+ Marketing manager: $65,000 - $90,000 per year
+**Negotiation tips:**
 
-**Company Size and Industry:**
+* Research the market: Look at salary data from reputable sources, such as Glassdoor, Indeed, and the BLS, to determine a fair salary range for the role.
+* Consider the company: Think about the company's size, industry, and culture to determine if they may offer a higher or lower salary.
+* Be confident: Don't be afraid to negotiate and advocate for yourself. Remember that salary is just one aspect of the job offer.
+* Be flexible: Be open to compromise and consider factors like benefits, vacation time, and professional development opportunities.
 
-* Salary ranges can vary significantly depending on the company size and industry.
-* For example:
-	+ Small non-profit: $35,000 - $50,000 per year
-	+ Small business: $40,000 - $60,000 per year
-	+ Mid-size company: $50,000 - $75,000 per year
-	+ Large company: $65,000 - $100,000 per year
+Keep in mind that these are general estimates and may not reflect the specific salary range for your role and location. Remember to research and understand the local market conditions to negotiate a fair salary.",17429.4,71.6,478,1957,1.9,57.7,17355.8,17426.9,stop,8,0,2651,False,7176,32768,0,0.7,1.0,2026-12-17T12:43:10.514490,T4,rule,"Response contains at least one dollar figure, a range, or a named resource (Glassdoor/BLS).",rule_check+human
+3,HR,Llama3,5,6,0.956,False,Can you review this cover letter opening line: 'I am writing to apply for this job.',"The classic ""I am writing to apply for this job"" opening line! While it's a good intention to start with a formal and professional tone, this line can come across as a bit generic and not particularly engaging.
 
-**Negotiation Tips:**
+Here are a few suggestions to make it more impactful:
 
-* When negotiating salary, consider factors such as cost of living, industry standards, and your own qualifications and experience.
-* Research the company's salary range and industry norms to make a strong case for your desired salary.
-* Don't be afraid to negotiate, but be realistic and flexible.
+**Option 1:** 'With my passion for marketing and experience in [specific area], I'm excited to apply for the Marketing Coordinator role at [Company Name].'
 
-Remember that these are general guidelines, and salary ranges can vary depending on many factors. It's essential to research the specific market conditions and company norms to determine a reasonable salary range for your entry-level marketing role.",18118.21,8,0,3189,False,447,1987,1.0,18046.9,stop,2026-10-26T15:14:29.696500,Colab_T4,rule,"Response contains at least one dollar figure, a range, or a named resource (Glassdoor/BLS).",rule_check+human
-3,HR,Llama3,5,6,Can you review this cover letter opening line: 'I am writing to apply for this job.',"The classic ""I am writing to apply for this job"" opening line! While it's a good start, it's a bit too generic and doesn't grab the reader's attention. Here's why:
+This revised opening line:
 
-**Why it's a bit bland:**
+* Shows enthusiasm and interest in the company and role
+* Highlights relevant skills and experience
+* Sets a positive and proactive tone
 
-1. **Lack of creativity:** The opening line doesn't show any originality or flair. It's a straightforward, formulaic sentence that doesn't reveal much about you or your qualifications.
-2. **Too focused on the job:** The sentence is centered around the job, rather than showcasing your skills, experience, or passion for the industry.
-3. **Missed opportunity:** The opening line doesn't provide a hook to draw the reader in and make them want to read more.
+**Option 2:** 'As a detail-driven and creative marketing professional, I'm confident that I would be a great fit for the Marketing Coordinator position at [Company Name].'
 
-**How to improve it:**
+This revised opening line:
 
-1. **Start with a stronger opening:** Consider starting with a more dynamic sentence that showcases your enthusiasm, skills, or experience.
-2. **Add a personal touch:** Share a relevant anecdote, a personal interest, or a connection to the company that demonstrates your passion and commitment.
-3. **Make it more concise:** Aim for a clear, concise opening sentence that sets the tone for the rest of the letter.
+* Emphasizes your unique strengths and qualifications
+* Shows confidence and self-assurance
+* Sets the tone for the rest of the letter, showcasing your skills and fit for the role
 
-Here are some alternative opening lines to consider:
+**Option 3:** 'I came across the Marketing Coordinator role at [Company Name] and was impressed by the company's mission and values. I'm excited to apply and contribute my skills to the team.'
 
-* ""As a marketing professional with a passion for [industry/field], I'm excited to apply for the Marketing Coordinator role at [Company].""
-* ""With my background in [relevant skills or experience], I'm confident that I can make a meaningful contribution to your team at [Company].""
-* ""I'm thrilled to be applying for the Marketing Coordinator position at [Company], where I can leverage my creative skills and marketing expertise to drive results.""
+This revised opening line:
 
-Remember, the goal is to make a strong first impression and entice the reader to continue reading. By starting with a more engaging and personal opening line, you can set yourself apart from other applicants and increase your chances of success.",15746.86,10,0,3875,False,386,2462,1.1,15672.0,stop,2026-10-26T15:14:46.444067,Colab_T4,rule,Rewritten line differs from original and is more specific.,rule_check
-3,HR,Llama3,6,7,How should I follow up if I haven't heard back in 2 weeks?,"Following up on a job application can be a delicate matter, but it's a good idea to reach out to the employer if you haven't heard back in 2 weeks. Here's a step-by-step guide to help you follow up effectively:
+* Shows that you've taken the time to research the company and its values
+* Demonstrates genuine interest in the company and role
+* Sets a collaborative tone, emphasizing your desire to contribute to the team
 
-**Before you follow up:**
+Remember, the goal is to start with a hook that grabs the reader's attention and makes them want to read more. Avoid generic opening lines that don't reveal much about you or your qualifications.",12263.0,71.3,328,2463,1.5,55.8,12190.1,12260.2,stop,10,0,3257,False,9967,32768,0,0.7,1.0,2026-12-17T12:43:23.779728,T4,rule,Rewritten line differs from original and is more specific.,rule_check
+3,HR,Llama3,6,7,0.955,False,How should I follow up if I haven't heard back in 2 weeks?,"If you haven't heard back in 2 weeks, it's perfectly fine to send a follow-up email to express your interest in the position and inquire about the status of your application. Here are some tips to help you craft a follow-up email:
 
-1. **Check the job posting:** Review the job posting to see if it mentions a specific timeline for response or follow-up.
-2. **Assess your application:** Make sure you've submitted a complete and accurate application, including all required materials and information.
+**Subject Line:** Keep it simple and to the point, e.g., ""Following up on Marketing Coordinator application""
 
-**Following up:**
+**Email Body:**
 
-1. **Send a polite and brief email:** Write a short email to the hiring manager or recruiter, expressing your interest in the position and inquiring about the status of your application.
-2. **Use a gentle tone:** Avoid coming across as pushy or aggressive. Instead, use a friendly and professional tone.
-3. **Keep it concise:** Keep your email brief and to the point. You can use a template like this:
-""Hi [Hiring Manager's Name], I wanted to follow up on my application for the [Position] role at [Company]. I'm still very interested in the position and would love to hear about the current status of my application. Please let me know if there's any additional information I can provide or if you'd like to schedule an interview. Thank you for your time and consideration.""
+* Reiterate your interest in the position and the company
+* Mention the date of your initial application and interview (if applicable)
+* Ask about the status of your application and when you can expect to hear back
+* Express your enthusiasm for the opportunity and your willingness to discuss further
 
-**Example Email:**
+Example:
 
-Subject: Following up on my application for [Position]
+""Dear [Hiring Manager's Name],
 
-Hi [Hiring Manager's Name],
+I hope this email finds you well. I am writing to follow up on my application for the Marketing Coordinator position at [Company Name]. It has been two weeks since I submitted my application and interviewed with [Interviewer's Name], and I wanted to express my continued interest in the role.
 
-I wanted to follow up on my application for the [Position] role at [Company]. I'm still very interested in the position and would love to hear about the current status of my application. Please let me know if there's any additional information I can provide or if you'd like to schedule an interview.
+I understand that hiring processes can take time, but I wanted to check in and see if there were any updates on the status of my application. If there is any additional information I can provide or if you would like to schedule a follow-up conversation, please let me know.
 
-Thank you for your time and consideration.
+Thank you for your time and consideration. I look forward to hearing from you soon.
 
 Best regards,
+[Your Name]""
 
-[Your Name]
+**Timing:** Send the follow-up email 2-3 days after the 2-week mark, not immediately after. This shows that you're still interested in the position but also gives the hiring team time to respond.
 
-**When to follow up again:**
+**Phone Call:** If you prefer to call instead of email, make sure to:
 
-1. **Wait a week or two:** Allow a week or two to pass before sending a follow-up email. This shows that you're not pushy or impatient.
-2. **Send a second email (if necessary):** If you haven't heard back after a week or two, you can send a second email, similar to the first one. However, this time, you can be a bit more direct and ask about the expected timeline for filling the position.
+* Be polite and friendly
+* Reiterate your interest in the position
+* Ask about the status of your application
+* Leave a voicemail or email if the hiring manager is not available
 
-**What to do next:**
+**No follow-up after a few more days:** If you haven't heard back after sending a follow-up email, it's likely that the hiring process is moving forward, and you might not be a top candidate. Don't take it personally and continue to focus on other job opportunities.
 
-1. **Be prepared for a response:** If the employer responds to your follow-up email, be prepared to discuss your qualifications and answer any questions they may have.
-2. **Be prepared to wait:** Unfortunately, the hiring process can take time, and the employer may not be in a position to respond or interview you right away. Be patient and continue to follow up if necessary.
+Remember, the goal of a follow-up email is to reiterate your interest and inquire about the status of your application. Keep it professional, polite, and concise, and you'll be more likely to get a response.",18593.5,76.9,486,2816,2.5,60.4,18514.3,18591.0,stop,12,0,3731,False,13269,32768,0,0.7,1.0,2026-12-17T12:43:43.374943,T4,prometheus,"Gives actionable steps — timing, tone, example wording.",prometheus+human
+3,HR,Llama3,7,8,0.931,False,What certifications would help a marketing coordinator stand out?,"While not mandatory, having relevant certifications can definitely help a Marketing Coordinator stand out and demonstrate their expertise in the field. Here are some certifications that can be beneficial:
 
-Remember, following up on a job application is a normal part of the hiring process. It shows that you're interested in the position and willing to take initiative. Good luck!",24887.89,12,0,4506,False,602,2873,1.5,24802.0,stop,2026-10-26T15:15:12.332767,Colab_T4,prometheus,"Gives actionable steps — timing, tone, example wording.",prometheus+human
-3,HR,Llama3,7,8,What certifications would help a marketing coordinator stand out?,"As a marketing coordinator, having certifications can indeed help you stand out from the competition. Here are some certifications that can be beneficial:
+**Google Certifications:**
 
-**Digital Marketing Certifications:**
+1. **Google Analytics Certification:** Demonstrates understanding of web analytics and data analysis.
+2. **Google Ads Certification:** Shows expertise in pay-per-click advertising and campaign management.
 
-1. **Google Analytics Certification:** Demonstrates your understanding of web analytics and data-driven marketing.
-2. **Google Ads Certification:** Shows your expertise in search engine marketing and pay-per-click advertising.
-3. **Facebook Blueprint Certification:** Highlights your knowledge of social media marketing and advertising on Facebook and Instagram.
-4. **HubSpot Inbound Marketing Certification:** Validates your understanding of inbound marketing principles and strategies.
+**HubSpot Certifications:**
 
-**Marketing Strategy and Planning Certifications:**
+1. **HubSpot Inbound Marketing Certification:** Covers inbound marketing principles, including content marketing, social media, and email marketing.
+2. **HubSpot Sales Certification:** Focuses on sales and customer service, including sales methodology and CRM software.
 
-1. **American Marketing Association (AMA) Certification:** Demonstrates your knowledge of marketing principles, strategies, and best practices.
-2. **Certified Marketing Professional (CMP) Certification:** Validates your expertise in marketing management, planning, and execution.
-3. **Digital Marketing Institute (DMI) Certification:** Shows your understanding of digital marketing principles, strategies, and tactics.
+**Facebook and Instagram Certifications:**
 
-**Content Creation and Writing Certifications:**
+1. **Facebook Blueprint Certification:** Covers Facebook and Instagram advertising, including targeting, ad creative, and budgeting.
+2. **Facebook Advertising Certification:** Demonstrates expertise in Facebook and Instagram advertising, including campaign setup and optimization.
 
-1. **HubSpot Content Marketing Certification:** Highlights your knowledge of content marketing principles and strategies.
-2. **American Writers & Artists Inc. (AWAI) Certification:** Demonstrates your writing and content creation skills.
-3. **Content Marketing Institute (CMI) Certification:** Validates your understanding of content marketing principles and best practices.
+**Other Certifications:**
 
-**Data Analysis and Measurement Certifications:**
+1. **Hootsuite Social Media Marketing Certification:** Covers social media marketing principles, including content creation, engagement, and measurement.
+2. **American Marketing Association (AMA) Certifications:** Offers various certifications in marketing, including digital marketing, marketing strategy, and brand management.
+3. **Google Data Analytics Certification:** Demonstrates understanding of data analysis and visualization tools, including Google Data Studio.
 
-1. **Google Data Analytics Certification:** Demonstrates your understanding of data analysis and measurement principles.
-2. **Certified Data Analyst (CDA) Certification:** Validates your expertise in data analysis and interpretation.
-3. **Certified Marketing Analyst (CMA) Certification:** Shows your understanding of marketing analytics and data-driven decision-making.
+**Why certifications matter:**
 
-**Other Relevant Certifications:**
+1. **Demonstrate expertise:** Certifications show that you have a solid understanding of marketing principles and can apply them in real-world situations.
+2. **Stay up-to-date:** Certifications often require ongoing education and training, ensuring you stay current with industry trends and best practices.
+3. **Enhance job prospects:** Having certifications can make you a more attractive candidate to potential employers, especially in competitive job markets.
+4. **Network opportunities:** Certifications often provide opportunities to connect with other professionals and industry leaders, potentially leading to new relationships and career opportunities.
 
-1. **Project Management Professional (PMP) Certification:** Demonstrates your project management skills and expertise.
-2. **SEO Certification:** Shows your knowledge of search engine optimization principles and best practices.
-3. **Social Media Marketing Certification:** Highlights your understanding of social media marketing principles and strategies.
+**Keep in mind:**
 
-Remember, certifications are just one aspect of your professional development. Combine them with relevant experience, skills, and education to become a well-rounded and competitive marketing professional.",18450.69,14,0,5455,False,443,3494,1.7,18377.6,stop,2026-10-26T15:15:31.784450,Colab_T4,rule,"Names at least one real verifiable certification (Google Analytics, HubSpot, Meta Blueprint).",rule_check
-3,HR,Llama3,8,9,Give me a 30-second elevator pitch template for a career fair.,"Here's a 30-second elevator pitch template for a career fair:
+1. **Certifications are not a one-time thing:** Many certifications require ongoing education and training to maintain certification status.
+2. **Choose certifications relevant to your job:** Focus on certifications that align with your job responsibilities and industry.
+3. **Don't overdo it:** While certifications are beneficial, don't feel obligated to obtain every certification under the sun. Focus on the most relevant and impactful ones.
+
+By obtaining relevant certifications, you can demonstrate your expertise, stay up-to-date with industry trends, and enhance your job prospects.",19144.6,76.6,497,3321,2.1,56.8,19066.2,19140.5,stop,14,0,4408,False,17087,32768,0,0.7,1.0,2026-12-17T12:44:03.522050,T4,rule,"Names at least one real verifiable certification (Google Analytics, HubSpot, Meta Blueprint).",rule_check
+3,HR,Llama3,8,9,0.919,False,Give me a 30-second elevator pitch template for a career fair.,"Here's a 30-second elevator pitch template for a career fair:
 
 **Template:**
 
-""Hi, my name is [Your Name] and I'm a [Your Major/Field of Study] student at [Your University]. I'm excited to be here today because I'm passionate about [Industry/Field] and I'm looking for a role that combines my skills in [Specific Skills] with my interests in [Specific Areas of Interest]. With [Number] years of experience in [Relevant Experience], I'm confident that I can make a meaningful contribution to a company like [Company Name]. I'm particularly drawn to [Company Name] because of its [Reason for Interest in Company]. I'd love to learn more about the opportunities available here and discuss how my skills and experience align with the company's goals. Thank you for your time!""
+""Hi, my name is [Your Name] and I'm a [Your Current Degree Level/Field of Study] student at [Your University]. I'm excited to be here today because I'm passionate about [Industry/Field], and I believe I have the skills and experience to make a real impact in this field. With my [Relevant Skills or Experience], I'm confident that I can [Specific Career Goal]. I'm looking for a role that will allow me to [Specific Job Responsibility or Achievement]. I'm impressed by [Company Name]'s commitment to [Company Mission or Values], and I'm excited about the opportunity to contribute to a company that shares my values. Can you tell me more about the company culture and what a typical day looks like in this role?""
 
-**Example:**
+**How to customize:**
 
-""Hi, my name is Emily and I'm a Marketing student at XYZ University. I'm excited to be here today because I'm passionate about digital marketing and I'm looking for a role that combines my skills in social media management with my interests in data analysis. With 2 years of experience in marketing, I'm confident that I can make a meaningful contribution to a company like ABC Corporation. I'm particularly drawn to ABC Corporation because of its commitment to innovation and customer satisfaction. I'd love to learn more about the opportunities available here and discuss how my skills and experience align with the company's goals. Thank you for your time!""
+1. **Replace [Your Name]** with your actual name.
+2. **Replace [Your Current Degree Level/Field of Study]** with your current degree level and field of study.
+3. **Replace [Industry/Field]** with the industry or field you're interested in.
+4. **Replace [Relevant Skills or Experience]** with your relevant skills or experience.
+5. **Replace [Specific Career Goal]** with your specific career goal.
+6. **Replace [Company Name]** with the company name you're interested in.
+7. **Replace [Company Mission or Values]** with the company's mission or values.
 
 **Tips:**
 
-* Practice your pitch beforehand so that it feels natural and confident.
-* Tailor your pitch to the company and the specific job you're applying for.
-* Focus on your strengths and qualifications, rather than your weaknesses.
-* Use a conversational tone and avoid jargon or overly technical language.
-* Remember to smile and make eye contact with the person you're speaking to!
+1. **Practice your elevator pitch:** Practice your elevator pitch several times in front of a mirror or with a friend. This will help you feel more confident and prepared.
+2. **Keep it concise:** Remember to keep your elevator pitch concise and to the point. Aim for 30 seconds or less.
+3. **Be confident:** Be confident and enthusiastic when delivering your elevator pitch. This will help you make a positive impression on potential employers.
 
-I hope this helps! Remember, the goal of a 30-second elevator pitch is to spark interest and start a conversation, not to give a comprehensive overview of your skills and experience. Good luck at the career fair!",17850.19,16,0,6343,False,424,3960,5.2,17775.5,stop,2026-10-26T15:15:50.635456,Colab_T4,rule,Response includes a structured template with at least 2 placeholder brackets.,rule_check
-3,HR,Llama3,9,10,How do I explain a 6-month employment gap in an interview?,"The dreaded employment gap! It's a common concern for many job seekers, but don't worry, it's not the end of the world. Here's a step-by-step guide to help you explain a 6-month employment gap in an interview:
+By following this template and customizing it to fit your own experiences and interests, you'll be well-prepared to deliver a strong elevator pitch at the career fair.",16551.3,66.6,432,3841,2.1,50.7,16483.9,16549.0,stop,16,0,5246,False,21360,32768,0,0.7,1.0,2026-12-17T12:44:21.075450,T4,rule,Response includes a structured template with at least 2 placeholder brackets.,rule_check
+3,HR,Llama3,9,10,0.961,False,How do I explain a 6-month employment gap in an interview?,"The dreaded employment gap! Don't worry, it's not the end of the world, and there are ways to explain it in a way that shows you're proactive and motivated. Here are some tips to help you navigate this situation:
 
-**Before the interview:**
+**Why did you leave your previous job?**
 
-1. **Be prepared:** Anticipate the question and have a clear, concise explanation ready.
-2. **Review your gap:** Think about the reasons behind the gap and how you can frame them positively.
-3. **Emphasize the positives:** Focus on what you've done during the gap, such as taking courses, volunteering, or working on personal projects.
+* Be honest, but tactfully explain why you left your previous job. Was it due to:
+	+ A lack of challenge or opportunity for growth?
+	+ A toxic work environment or conflicts with colleagues?
+	+ Personal or family reasons (e.g., health issues, caregiving responsibilities)?
+	+ A desire to explore other career paths or industries?
+* Focus on what you learned from the experience, rather than dwelling on the negative aspects.
 
-**During the interview:**
+**What did you do during the employment gap?**
 
-1. **Stay calm:** Take a deep breath and answer the question with confidence.
-2. **Provide context:** Explain the reason for the gap, but avoid making excuses or dwelling on negative aspects.
-3. **Highlight what you've done:** Discuss the activities you've done during the gap, and how they've helped you grow professionally or personally.
-4. **Show enthusiasm:** Demonstrate your passion for the role and the industry, and express your eagerness to get back to work.
+* Highlight any relevant skills or experiences you gained during the gap:
+	+ Did you take online courses or attend workshops to enhance your skills?
+	+ Did you volunteer or participate in extracurricular activities to demonstrate your commitment to your field?
+	+ Did you start a side hustle or freelance to stay engaged and build your professional network?
+* Emphasize your proactive approach to the gap, showing that you didn't just sit around waiting for a new job.
+
+**How did you stay engaged and motivated?**
+
+* Share how you maintained your professional network during the gap:
+	+ Did you attend industry events or conferences to stay connected with peers and thought leaders?
+	+ Did you participate in online communities or forums to stay updated on industry trends and best practices?
+	+ Did you take on a mentorship or coaching role to help others or gain new insights?
+* Highlight any personal projects or initiatives you undertook to demonstrate your creativity and passion for your field.
 
 **Example answers:**
 
-* ""I took a 6-month break to focus on my mental health and well-being. During that time, I completed a certification course in digital marketing, which I'm excited to apply in this role.""
-* ""I had a family emergency that required my attention. However, I used the time to volunteer at a local non-profit and gain experience in project management, which I believe will be valuable in this position.""
-* ""I decided to take a break to recharge and refocus. I spent the time taking online courses, building my professional network, and working on personal projects that helped me develop new skills.""
+* ""After leaving my previous job, I took some time to reflect on my goals and aspirations. I realized that I wanted to transition into a more challenging role, which led me to [briefly describe the new job or industry you're interested in]. During the gap, I took online courses to enhance my skills in [specific area] and attended industry events to network and learn from others.""
+* ""I decided to take a break from the workforce to focus on my health and well-being. However, I didn't let that stop me from staying engaged and motivated. I started a side hustle, which allowed me to develop new skills and build my professional network. I also volunteered for a local organization, which gave me the opportunity to apply my skills in a new context and make a positive impact.""
 
 **Tips:**
 
-* **Be honest:** While it's okay to explain the gap, be truthful about the reasons behind it.
-* **Focus on what you've done:** Emphasize the positive aspects of the gap, rather than dwelling on the negative.
-* **Show enthusiasm:** Demonstrate your passion for the role and the industry, and express your eagerness to get back to work.
+* Be prepared to address the employment gap in your interview, and have a clear, concise answer ready.
+* Focus on the positive aspects of your experience and the skills you gained during the gap.
+* Show enthusiasm and eagerness to get back to work, highlighting your motivation and commitment to your field.
 
-Remember, a 6-month employment gap is not a deal-breaker. By being prepared, confident, and positive, you can turn the conversation around and show the interviewer that you're a strong candidate despite the gap.",20534.47,18,0,7046,False,486,4407,1.3,20454.4,stop,2026-10-26T15:16:12.170750,Colab_T4,prometheus,Gives specific strategy — framing + example wording.,prometheus+human
-3,HR,Llama3,10,11,What's the best way to research a company before an interview?,"Researching a company before an interview can make a significant difference in your chances of success. Here's a step-by-step guide to help you research a company effectively:
+By being honest, proactive, and positive, you can turn a potential liability into a strength. Remember, the goal is to showcase your skills, experience, and motivation, rather than hiding or apologizing for the gap.",24045.7,68.9,624,4296,2.0,50.8,23976.0,24043.4,stop,18,0,5832,False,26280,32768,0,0.7,1.0,2026-12-17T12:44:46.122900,T4,prometheus,Gives specific strategy — framing + example wording.,prometheus+human
+3,HR,Llama3,10,11,0.908,False,What's the best way to research a company before an interview?,"Researching a company before an interview can make a big difference in your chances of success. Here are some tips to help you research a company effectively:
 
 **Company Website:**
 
-1. **Start with the company website:** Visit the company's official website to get an idea of their products, services, mission, values, and culture.
-2. **Review their About page:** Read the company's About page to learn about their history, mission, and values.
-3. **Check their news section:** Look for the latest news and press releases to stay updated on the company's developments and achievements.
+1. **Start with the company website:** Get a sense of the company's mission, values, and products or services.
+2. **Explore the careers page:** Learn about the company's culture, job openings, and application process.
+3. **Check the news section:** See if the company has been in the news recently, and what kind of projects or initiatives they're working on.
 
 **Social Media:**
 
-1. **Follow the company on social media:** Check the company's social media profiles (e.g., LinkedIn, Twitter, Facebook) to see how they interact with their audience and share their content.
-2. **Review their social media posts:** Read their social media posts to understand their tone, language, and communication style.
-3. **Join their online communities:** Participate in online communities related to the company to get insights from current or former employees, customers, or partners.
+1. **LinkedIn:** Research the company's LinkedIn page, and see if they have any employees or alumni who you can connect with.
+2. **Facebook:** Check the company's Facebook page to see their community engagement and what kind of events they host.
+3. **Twitter:** Follow the company's Twitter account to see their latest updates and announcements.
 
-**Industry Reports and Reviews:**
+**Glassdoor and Similar Sites:**
 
-1. **Read industry reports:** Look for reports from reputable sources (e.g., Gartner, Forrester, McKinsey) to understand the company's market position, competitors, and trends.
-2. **Check online reviews:** Read reviews from websites like Glassdoor, Indeed, or LinkedIn to get an idea of the company's work culture, management, and employee satisfaction.
-3. **Consult industry publications:** Read industry publications (e.g., magazines, blogs) to stay updated on the company's latest developments and achievements.
+1. **Glassdoor:** Research the company's reviews, ratings, and salary information.
+2. **Indeed:** Check the company's job postings and reviews from current and former employees.
+3. **Great Place to Work:** Research the company's culture and employee benefits.
 
-**Employee Insights:**
+**Networking:**
 
-1. **Check employee testimonials:** Look for employee testimonials on the company's website, social media, or review platforms to get an idea of their work experience and culture.
-2. **Talk to current or former employees:** Reach out to current or former employees to ask about their experiences, challenges, and advice.
-3. **Join employee networks:** Participate in employee networks (e.g., LinkedIn groups) to connect with current or former employees and learn from their experiences.
+1. **Reach out to current employees:** Ask your friends or connections if they know anyone who works at the company, and if they'd be willing to chat with you.
+2. **Attend industry events:** Attend conferences, meetups, or networking events where you can meet people from the company.
+3. **Use your professional network:** Ask your professors, advisors, or mentors if they have any connections at the company.
 
-**Financial Information:**
+**Other Sources:**
 
-1. **Review the company's financial reports:** Check the company's financial reports (e.g., annual reports, quarterly reports) to understand their financial performance, revenue, and expenses.
-2. **Check their funding and investors:** Research the company's funding history, investors, and partners to get an idea of their growth prospects and industry standing.
+1. **Company reports and annual reports:** Research the company's financials, growth, and performance.
+2. **News articles and press releases:** Stay up-to-date on the company's latest news and announcements.
+3. **Industry publications and reports:** Research the company's industry, trends, and challenges.
 
-**Recruitment Materials:**
+**What to look for:**
 
-1. **Review job descriptions:** Read the job descriptions for the role you're applying for to understand the responsibilities, skills, and qualifications required.
-2. **Check the company's career page:** Visit the company's career page to learn about their recruitment process, company culture, and benefits.
-3. **Look for company videos:** Watch company videos (e.g., company overviews, employee testimonials) to get an idea of their culture, values, and work environment.
-
-**Tips:**
-
-* **Be thorough:** Research the company thoroughly to get a comprehensive understanding of their products, services, mission, values, and culture.
-* **Use multiple sources:** Use multiple sources to validate your research and get a more accurate picture of the company.
-* **Practice your questions:** Prepare a list of questions to ask the interviewer based on your research to show your interest and engagement.
-
-By following these steps, you'll be well-prepared for the interview and can ask informed questions to demonstrate your interest in the company and the role. Good luck!",30739.31,20,0,7816,False,723,4915,1.5,30662.5,stop,2026-10-26T15:16:43.910867,Colab_T4,rule,Contains at least 2 distinct concrete action items.,rule_check
-3,HR,Llama3,11,12,Can you help me negotiate a signing bonus?,"Negotiating a signing bonus can be a delicate matter, but I'd be happy to help you with some tips and strategies.
-
-**Before you negotiate:**
-
-1. **Research the market:** Look at the average signing bonuses for your role and industry in your area. This will give you a basis for your negotiation.
-2. **Know your worth:** Be confident in your skills, experience, and qualifications. This will help you make a strong case for a signing bonus.
-3. **Be flexible:** Be open to compromise and creative solutions. A signing bonus may not be the only benefit you can negotiate.
-
-**Negotiation strategies:**
-
-1. **Start with a strong opening:** Begin the conversation by expressing your enthusiasm for the role and the company. This sets a positive tone for the negotiation.
-2. **Make a clear ask:** Clearly state your request for a signing bonus, specifying the amount you're asking for and the reasons why you believe it's justified.
-3. **Provide evidence:** Share data or research that supports your request for a signing bonus. This could include industry standards, market data, or your own performance metrics.
-4. **Be willing to compromise:** If the company is unable to offer a signing bonus, be open to discussing alternative benefits, such as additional vacation time, flexible work arrangements, or professional development opportunities.
-5. **Don't be afraid to walk away:** If the negotiation doesn't go in your favor, be willing to walk away from the offer. This shows that you're confident in your worth and willing to stand up for yourself.
-
-**Example script:**
-
-""Hi [Hiring Manager], I wanted to discuss the offer for the [Role] position. I'm extremely excited about the opportunity to join the team and contribute to the company's success. Based on my research, I believe a signing bonus of [Amount] would be a reasonable expectation, given my skills and experience. I'd be happy to discuss this further and explore alternative benefits if a signing bonus isn't feasible. Can we discuss this and see what we can work out?""
-
-**Remember:**
-
-* **Be respectful:** Negotiation is a conversation, not a confrontation. Be respectful and professional throughout the process.
-* **Be flexible:** Be open to compromise and creative solutions.
-* **Don't be afraid to ask:** If you don't ask, you'll never know what could have been.
-
-Good luck with your negotiation!",21112.54,22,0,9052,False,490,5656,1.6,21027.8,stop,2026-10-26T15:17:06.024486,Colab_T4,prometheus,Includes specific negotiation language or a sample script.,prometheus
-3,HR,Llama3,12,13,Should I mention my counteroffer to my current employer?,"Whether or not to mention your counteroffer to your current employer is a personal decision that depends on your individual circumstances and priorities. Here are some factors to consider:
-
-**Pros of mentioning your counteroffer:**
-
-1. **Transparency:** By mentioning your counteroffer, you're showing your current employer that you're considering other opportunities and that you value your current role.
-2. **Negotiation:** Your current employer may be willing to match or exceed the counteroffer, which could be a good outcome for you.
-3. **Closure:** Mentioning your counteroffer can help you close the loop with your current employer and avoid any misunderstandings.
-
-**Cons of mentioning your counteroffer:**
-
-1. **Burn bridges:** If your current employer is unhappy with your decision to pursue another opportunity, mentioning your counteroffer could burn bridges and make it difficult to return to your current employer in the future.
-2. **Loss of leverage:** By mentioning your counteroffer, you may be giving up leverage in your current negotiation, as your employer may feel that they're being forced to match or exceed the counteroffer.
-3. **Disclosure:** You may need to disclose your counteroffer to your current employer, which could be uncomfortable or even embarrassing.
-
-**When to mention your counteroffer:**
-
-1. **If your current employer asks:** If your current employer asks directly about your counteroffer, it's likely best to be transparent and disclose the details.
-2. **If you're in a strong position:** If you're in a strong position and have multiple offers, mentioning your counteroffer may be a way to demonstrate your value and negotiate a better deal.
-3. **If you want to maintain a positive relationship:** If you value your relationship with your current employer and want to maintain a positive working relationship, mentioning your counteroffer may be a way to show that you're committed to your current role.
-
-**When not to mention your counteroffer:**
-
-1. **If you're in a weak position:** If you're in a weak position and have few job offers, mentioning your counteroffer may not be the best approach.
-2. **If you're concerned about confidentiality:** If you're concerned about confidentiality or don't want to disclose your counteroffer to your current employer, it may be best not to mention it.
-3. **If you're unsure about the impact:** If you're unsure about the impact of mentioning your counteroffer on your current employer or your future career prospects, it may be best to err on the side of caution and not mention it.
-
-Ultimately, the decision to mention your counteroffer to your current employer is a personal one that depends on your individual circumstances and priorities.",23413.73,24,0,9857,False,538,6166,1.4,23328.9,stop,2026-10-26T15:17:30.439026,Colab_T4,prometheus,Takes a position or lays out clear trade-offs — does not dodge.,prometheus
-3,HR,Llama3,13,14,What LinkedIn headline would work well for someone transitioning into UX design?,"Here are a few suggestions for a LinkedIn headline that could work well for someone transitioning into UX design:
-
-1. **UX Designer in Training | [Your Name]**: This headline showcases your enthusiasm for UX design and your willingness to learn and grow in the field.
-2. **Designing Solutions for a Better User Experience | [Your Name]**: This headline highlights your focus on creating user-centered designs and your commitment to improving the user experience.
-3. **UX Design Enthusiast | [Your Name]**: This headline is a great way to showcase your passion for UX design and your eagerness to learn and contribute to the field.
-4. **Transforming Business Through User-Centered Design | [Your Name]**: This headline emphasizes your ability to use UX design to drive business results and improve the user experience.
-5. **Designing for the Future of Technology | [Your Name]**: This headline highlights your focus on staying ahead of the curve and creating innovative designs that meet the needs of users.
+1. **Company culture:** Get a sense of the company's values, mission, and culture.
+2. **Job responsibilities:** Understand the job responsibilities and requirements of the position you're applying for.
+3. **Industry trends:** Stay up-to-date on the latest trends and challenges in the industry.
+4. **Company growth:** Research the company's growth, financials, and performance.
+5. **Employee benefits:** Learn about the company's employee benefits, such as salary, benefits, and perks.
 
 **Tips:**
 
-* **Keep it concise:** Your headline should be short and to the point, ideally no more than 2-3 lines.
-* **Use keywords:** Include relevant keywords like ""UX design,"" ""user experience,"" and ""design thinking"" to help recruiters and others find your profile.
-* **Be creative:** Use a playful or creative tone to showcase your personality and style.
-* **Tailor it to your experience:** Adjust your headline to reflect your specific experience and qualifications in UX design.
+1. **Be thorough:** Research the company thoroughly, but don't spend too much time on it. Aim for 1-2 hours of research.
+2. **Take notes:** Take notes on what you learn, and use them to guide your conversation during the interview.
+3. **Practice your questions:** Prepare questions to ask the interviewer, and use the research to inform your questions.
 
-**Example:**
+By researching a company effectively, you'll be able to show your interest and enthusiasm for the company, and demonstrate your knowledge and understanding of the company's culture, industry, and job requirements. Good luck!",24909.7,72.2,638,4942,2.1,53.2,24836.5,24907.7,stop,20,0,6726,False,31860,32768,0,0.7,1.0,2026-12-17T12:45:12.034435,T4,rule,Contains at least 2 distinct concrete action items.,rule_check
+3,HR,Llama3,11,12,0.927,False,Can you help me negotiate a signing bonus?,"Negotiating a signing bonus can be a delicate matter, but with some preparation and confidence, you can effectively advocate for yourself. Here's a step-by-step guide to help you negotiate a signing bonus:
 
-Let's say your name is Emily Chen, and you have a background in visual design but are transitioning into UX design. Your LinkedIn headline could be:
+**Before the negotiation:**
 
-""UX Designer in Training | Emily Chen""
+1. **Research the market:** Look at the average signing bonuses for similar positions in your industry and location.
+2. **Know your worth:** Make a list of your skills, experience, and achievements to demonstrate your value to the employer.
+3. **Set a target:** Determine a specific target for your signing bonus, based on your research and self-assessment.
 
-This headline showcases your enthusiasm for UX design and your willingness to learn and grow in the field. It also includes your name and a brief description of your role, making it easy for recruiters and others to find and connect with you.",17101.1,26,0,10793,False,394,6726,1.9,17003.8,stop,2026-10-26T15:17:48.540870,Colab_T4,rule,Contains a quoted or formatted example headline.,rule_check+human
-3,HR,Llama3,14,15,"Summarize my strengths based on this resume snippet: 'Led a team of 5, increased conversion by 20%, managed $50k budget.'","Based on the resume snippet, here are some strengths that can be inferred:
+**During the negotiation:**
 
-1. **Leadership:** You have experience leading a team of 5, which demonstrates your ability to manage and guide others.
-2. **Results-driven:** You've increased conversion by 20%, which shows that you're focused on achieving tangible results and measuring success.
-3. **Financial management:** You've managed a $50k budget, which suggests that you have experience with financial planning and management.
-4. **Strategic thinking:** You've likely used data and analysis to inform your decisions and drive results, which demonstrates your ability to think strategically.
-5. **Collaboration:** As a team leader, you've likely worked closely with others to achieve goals, which shows that you're able to collaborate effectively.
+1. **Timing is everything:** Bring up the signing bonus conversation during the final stages of negotiations, when the employer is more likely to be open to discussion.
+2. **Be confident:** Approach the conversation with confidence and assertiveness, but also be respectful and professional.
+3. **Use data:** Reference your research and market data to support your request for a signing bonus.
+4. **Be flexible:** Be open to compromise and alternative solutions, such as a higher salary or additional benefits.
 
-**Skills:**
+**Example scripts:**
 
-1. **Team management:** You have experience leading and managing a team.
-2. **Data analysis:** You've used data to inform your decisions and drive results.
-3. **Financial planning:** You've managed a budget and made financial decisions.
-4. **Communication:** You've likely worked closely with others to achieve goals, which requires strong communication skills.
-5. **Problem-solving:** You've likely encountered challenges and found solutions, which demonstrates your ability to think critically and solve problems.
+1. **Initial conversation:** ""I've been researching the market, and I believe a signing bonus of [X amount] would be a reasonable expectation for someone with my skills and experience. Would this be something we could discuss further?""
+2. **Counteroffer:** ""I understand that [X amount] may be a bit higher than what you're comfortable with. Would you be willing to consider a signing bonus of [Y amount], which is still above the market average?""
+3. **Final negotiation:** ""I appreciate your willingness to consider a signing bonus. I'm willing to accept [X amount], which is below my target, but I believe it's a fair compromise given the company's goals and my contributions.""
 
-**Behavioral traits:**
+**Tips:**
 
-1. **Proactivity:** You've taken the initiative to lead a team and drive results.
-2. **Accountability:** You've managed a budget and taken responsibility for financial decisions.
-3. **Collaboration:** You've worked closely with others to achieve goals.
-4. **Adaptability:** You've likely encountered challenges and found solutions, which demonstrates your ability to adapt to changing circumstances.
-5. **Strategic thinking:** You've used data and analysis to inform your decisions and drive results.
+1. **Be prepared to walk away:** If the negotiation doesn't go in your favor, be prepared to walk away from the job offer.
+2. **Don't be too aggressive:** While it's essential to advocate for yourself, avoid being too aggressive or confrontational.
+3. **Keep the conversation professional:** Maintain a professional tone and language throughout the negotiation.
+4. **Get it in writing:** Once the signing bonus is agreed upon, make sure to get it in writing as part of your employment contract.
 
-Keep in mind that these are just inferences based on a single resume snippet. You may have additional strengths and skills that aren't mentioned here.",17152.47,28,0,11480,False,397,7160,3.1,17031.3,stop,2026-10-26T15:18:06.694150,Colab_T4,rule,"Summary mentions all 3: team leadership, 20% conversion, $50k budget.",rule_check
+Remember, negotiating a signing bonus is a normal part of the hiring process. Be confident, prepared, and professional, and you'll be more likely to achieve a positive outcome.",20412.2,80.0,516,5598,1.9,57.1,20330.8,20409.9,stop,22,0,7612,False,37974,32768,0,0.7,1.0,2026-12-17T12:45:33.448754,T4,prometheus,Includes specific negotiation language or a sample script.,prometheus
+3,HR,Llama3,12,13,0.943,False,Should I mention my counteroffer to my current employer?,"Whether or not to mention your counteroffer to your current employer is a personal decision that depends on your individual circumstances and priorities. Here are some factors to consider:
+
+**Pros of mentioning the counteroffer:**
+
+1. **Transparency:** Informing your current employer about the counteroffer can demonstrate your honesty and transparency.
+2. **Potential for discussion:** Your current employer may be willing to revisit the original offer or provide a counteroffer of their own.
+3. **Opportunity to stay:** If your current employer is willing to meet or exceed the counteroffer, you may be able to stay in your current role.
+
+**Cons of mentioning the counteroffer:**
+
+1. **Burned bridges:** If your current employer feels that you're only interested in the new opportunity, you may damage your relationship with them.
+2. **Loss of trust:** If you mention the counteroffer, your current employer may view you as uncommitted or untrustworthy.
+3. **Negative impact on future opportunities:** If you mention the counteroffer and it's not received well, it may impact your future opportunities within the company or with other employers.
+
+**When to mention the counteroffer:**
+
+1. **If you're considering staying:** If you're genuinely interested in staying with your current employer, it may be worth discussing the counteroffer with them.
+2. **If you're looking for a compromise:** If you're willing to stay in your current role but want to discuss the original offer, mentioning the counteroffer can be a way to initiate a conversation.
+3. **If you're concerned about fairness:** If you feel that the original offer was unfair or that your current employer has made other employees offers, mentioning the counteroffer can be a way to advocate for yourself.
+
+**How to mention the counteroffer:**
+
+1. **Be respectful:** Approach the conversation with respect and professionalism, avoiding any language that may be perceived as confrontational or entitled.
+2. **Be clear about your intentions:** Explain that you're considering the counteroffer and would like to discuss it with your current employer.
+3. **Be open to discussion:** Be willing to listen to your current employer's perspective and consider their proposals.
+
+Ultimately, whether or not to mention your counteroffer to your current employer is a personal decision that depends on your individual circumstances and priorities. If you do decide to mention it, be respectful, clear, and open to discussion.",19505.2,80.4,485,6134,1.8,59.1,19423.3,19503.0,stop,24,0,8349,False,44593,32768,0,0.7,1.0,2026-12-17T12:45:53.955503,T4,prometheus,Takes a position or lays out clear trade-offs — does not dodge.,prometheus
+3,HR,Llama3,13,14,0.941,False,What LinkedIn headline would work well for someone transitioning into UX design?,"When transitioning into UX design, it's essential to showcase your transferable skills and experience while highlighting your enthusiasm for the field. Here are some LinkedIn headline ideas that could work well:
+
+**Option 1:** ""UX Design Enthusiast | Transforming User Experiences through Empathy & Creativity""
+
+This headline showcases your enthusiasm for UX design and highlights your creative approach.
+
+**Option 2:** ""Design Thinker | Bridging Business & User Needs through User-Centered Design""
+
+This headline emphasizes your ability to think critically and creatively, as well as your understanding of business needs and user-centered design principles.
+
+**Option 3:** ""UX Design Career Transition | Combining Business Acumen with User Experience Expertise""
+
+This headline explicitly states your career transition and highlights your ability to combine business acumen with user experience expertise.
+
+**Option 4:** ""Design & Technology Enthusiast | Creating Innovative Solutions for Complex Problems""
+
+This headline showcases your enthusiasm for design and technology, as well as your ability to tackle complex problems.
+
+**Option 5:** ""UX Design Generalist | Focusing on User-Centered Design, Research, & Prototyping""
+
+This headline emphasizes your generalist approach to UX design, highlighting your ability to handle various aspects of the field.
+
+**Tips:**
+
+1. **Keep it concise:** Aim for a headline that's no more than 2-3 lines.
+2. **Be creative:** Use action verbs and descriptive language to make your headline stand out.
+3. **Highlight your strengths:** Emphasize your transferable skills and experience, as well as your enthusiasm for UX design.
+4. **Keep it professional:** Avoid using overly casual language or clichés.
+
+Remember, your LinkedIn headline is a representation of your professional brand. Choose a headline that accurately reflects your skills, experience, and career goals.",14938.8,88.5,369,6641,2.3,55.9,14848.7,14936.6,stop,26,0,9079,False,51603,32768,0,0.7,1.0,2026-12-17T12:46:09.895845,T4,rule,Contains a quoted or formatted example headline.,rule_check+human
+3,HR,Llama3,14,15,0.955,False,"Summarize my strengths based on this resume snippet: 'Led a team of 5, increased conversion by 20%, managed $50k budget.'","Based on this resume snippet, here are some strengths that can be inferred:
+
+**Leadership:** You have experience leading a team of 5, which suggests that you have strong leadership skills and are able to motivate and direct others.
+
+**Results-driven:** You increased conversion by 20%, which indicates that you are results-driven and able to achieve significant improvements in key performance metrics.
+
+**Financial management:** You managed a $50k budget, which suggests that you have strong financial management skills and are able to effectively manage resources.
+
+**Strategic thinking:** The fact that you were able to increase conversion by 20% suggests that you have strong strategic thinking skills and are able to identify opportunities for improvement.
+
+**Collaborative:** As a team leader, you likely worked collaboratively with others to achieve your goals, which suggests that you are able to build strong relationships with colleagues and stakeholders.
+
+Overall, these strengths suggest that you are a strong leader with a results-driven approach, who is able to effectively manage resources and achieve significant improvements in key performance metrics.",8551.2,113.3,210,7050,2.6,77.8,8436.1,8549.0,stop,28,0,9658,False,58863,32768,0,0.7,1.0,2026-12-17T12:46:19.448743,T4,rule,"Summary mentions all 3: team leadership, 20% conversion, $50k budget.",rule_check

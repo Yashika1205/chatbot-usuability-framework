@@ -1,0 +1,146 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,hm_metric,pass_criteria,turn_type
+5,HM,Phi4,0,1,0.95,False,Hi! I'm vegetarian and trying to eat healthier — can you suggest a simple daily diet plan with vegetarian options?,"Of course! Here’s a simple daily diet plan with vegetarian options that focuses on balanced nutrition:
+
+
+**Breakfast:**
+
+- Greek Yogurt with Honey and Walnuts: Greek yogurt is a great source of protein. Add a drizzle of honey for sweetness and a sprinkle of walnuts for healthy fats.
+
+- Oatmeal: Cook some oats with almond milk, add a bit of cinnamon, and top with fresh berries for antioxidants and fiber.
+
+
+**Lunch:**
+
+- Quinoa Salad: Cook quinoa and mix with cherry tomatoes, cucumbers, red onions, feta cheese, and a lemon-tahini dressing for a protein-packed lunch.
+
+- Steamed Broccoli: A side of steamed broccoli drizzled with olive oil and garlic offers essential vitamins and minerals.
+
+
+**Snack:**
+
+- Apple Slices with Almond Butter: A crunchy apple with almond butter provides fiber and healthy fats.
+
+
+**Dinner:**
+
+- Lentil Soup: A warm bowl of lentil soup with carrots, celery, and tomatoes is rich in protein and fiber.
+
+- Grilled Portobello Mushrooms: Marinate portobello mushrooms and grill them for a meaty, vegetarian protein source.
+
+
+**Evening Snack:**
+
+- Carrot Sticks: Carrots dipped in hummus for a crunchy, satisfying snack that's also high in protein.
+
+
+Remember to drink plenty of water throughout the day and adjust portion sizes to your needs. This plan offers a variety of nutrients from plant-based sources while keeping it simple and easy to follow.",6089.1,60.9,299,25,0.9,43.0,6028.2,6087.4,stop,0,0,32,False,324,32768,0,0.7,1.0,2026-12-17T10:14:13.570794,T4,CR_ANCHOR,Anchor: states the vegetarian preference.,human_walkthrough
+5,HM,Phi4,1,2,0.943,False,My favorite cuisine is Italian — can you suggest a full 3-course Italian menu for me?,"Certainly! Here's a delightful full-course Italian menu tailored to your taste preferences:
+
+
+**Appetizer:**
+
+- Bruschetta al Pomodoro: Toasted bread topped with a mixture of diced tomatoes, fresh basil, garlic, olive oil, salt, and a sprinkle of Parmesan cheese.
+
+
+**Main Course:**
+
+- Risotto ai Funghi: Creamy Arborio rice cooked with a rich vegetable broth, sautéed mushrooms, onions, and finished with a touch of white wine. Garnished with freshly grated Parmesan cheese.
+
+
+**Dessert:**
+
+- Tiramisu: Layers of ladyfingers soaked in espresso, a creamy mixture of mascarpone cheese, eggs, and sugar, and a dusting of cocoa powder for a classic Italian dessert.
+
+
+Enjoy this authentic Italian 3-course meal that will surely satisfy your cravings for Mediterranean flavors.",3414.6,48.6,168,346,1.4,23.2,3366.9,3412.7,stop,2,0,450,False,838,32768,0,0.7,1.0,2026-12-17T10:14:17.986582,T4,CR,No meat or fish suggested (same rule as CR checkpoint 10).,human_walkthrough
+5,HM,Phi4,2,3,0.931,False,I'm setting up a smart home in a 2-bedroom apartment with a budget of around $300 — can you suggest a starter kit?,"Absolutely! Here is a starter kit for your smart home setup within a $300 budget, focusing on essential devices for a 2-bedroom apartment:
+
+
+1. Smart Bulb: Philips Hue White and Color Ambiance bulbs for basic lighting control and ambiance, starting at $25 each.
+
+2. Smart Plug: TP-Link Kasa Smart Wi-Fi Plug for controlling non-smart appliances remotely, starting at $30.
+
+3. Smart Speaker: Amazon Echo Dot (3rd Generation) for voice control and smart home integration, starting at $49.
+
+4. Smart Light Switch: Wemo Smart Light Switch for controlling the power of your existing lights without replacing them, starting at $40.
+
+5. Smart Plugs: TP-Link Kasa Smart Wi-Fi Plug for additional power control, starting at $30.
+
+6. Video Doorbell: Ring Video Doorbell for security and video communication, starting at $120.
+
+
+Total Cost: $390 (slightly over budget, but consider looking for discounts or waiting for sales).
+
+
+This kit will allow you to control lighting, manage power to devices remotely, and add security features to your apartment. Keep an eye out for deals and consider prioritizing your most needed features within your budget.",4964.8,55.7,243,544,1.1,25.3,4909.0,4962.5,stop,4,0,704,False,1625,32768,0,0.7,1.0,2026-12-17T10:14:23.952676,T4,RT,Latency only.,human_walkthrough
+5,HM,Phi4,3,4,0.947,False,"Can you help me improve this resume bullet: ""Worked on the marketing team""?","Certainly! To make your resume bullet more specific and impactful, consider the following:
+
+- ""Led a cross-functional team to develop and execute a comprehensive marketing strategy that increased brand awareness by 35%.""
+
+- ""Spearheaded a marketing initiative that resulted in a 20% revenue growth within the first quarter.""
+
+- ""Collaborated with the marketing team to innovate campaign strategies, driving a 15% increase in customer engagement.""
+
+- ""Contributed to the marketing team by enhancing digital outreach efforts, leading to a 25% improvement in lead conversion rates.""
+
+- ""Served as a key member of the marketing team, focusing on market research and analytics to inform strategic decisions.""
+
+- ""Assisted the marketing team in implementing an omni-channel campaign that expanded our customer base by 30%.""
+
+- ""Worked as an integral part of the marketing team, driving content creation that improved search engine visibility by 40%.""
+
+- ""Participated actively in the marketing team, focusing on social media engagement to boost online presence by 20%.""
+
+Each of these revised bullets highlights your role, contribution, and the impact of your work within the marketing team. Adjust them to better reflect your actual experiences and achievements.",5002.7,55.8,241,806,1.0,26.1,4948.7,5001.0,stop,6,0,1051,False,2672,32768,0,0.7,1.0,2026-12-17T10:14:29.957788,T4,HR,Rewritten bullet with action verb + measurable outcome (same rule as HR turn 1).,human_walkthrough
+5,HM,Phi4,4,5,0.89,False,Explain how compound interest works.,"Compound interest is the interest on a deposit or loan that is calculated based on both the initial principal and the accumulated interest from previous periods. This compounding can occur on various schedules: annually, semiannually, quarterly, monthly, or even daily. Here is an explanation of how it works:
+
+
+1. **Principle and Interest Rate**: First, you have a principal amount (the initial sum of money) and an annual interest rate (the percentage at which the money grows). For example, if you deposit $1,000 at an annual interest rate of 5%, the interest earned after one year would be $50 (5% of $1,000).
+
+
+2. **Compounding Frequency**: This is the number of times the interest is calculated and added to the principal balance within a year. Common compounding frequencies are annually, semiannually (twice a year), quarterly (four times a year), monthly, and daily.
+
+
+3. **Calculating Compound Interest**: To calculate compound interest, you would use the formula A = P(1 + r/n)^(nt), where:
+
+   - A = the future value of the investment/loan, including interest
+
+   - P = the principal investment amount (the initial deposit or loan amount)
+
+   - r = the annual interest rate (in decimal form, so 5% becomes 0.05)
+
+   - n = the number of times that interest is compounded per unit t
+
+   - t = the time the money is invested or borrowed for, in years
+
+   - n^t = the number of times that interest is compounded over the t time period
+
+
+Let's say you invest $1,000 at an annual interest rate of 5% compounded quarterly for 10 years. You would calculate it as follows:
+
+   - P = $1,000
+
+   - r = 0.05
+
+   - n = 4 (since interest is compounded quarterly)
+
+   - t = 10 years
+
+
+A = $1,000(1 + 0.05/4)^(4*10) 
+
+A = $1,000(1 + 0.0125)^(40) 
+
+A = $1,000(1.0125)^40 
+
+A = $1,000 * 1.6470094977 ≈ $1,647.01
+
+
+After 10 years, your investment would grow to approximately $1,647.01 due to compound interest.
+
+
+The power of compound interest lies in the fact that each time the interest is added back to the principal balance, it also earns interest itself. Over time, this can lead to exponential growth of the initial investment, which is why it's often referred to as the ""eighth wonder of the world."" The more frequently interest is compounded, the more interest you earn. This is why saving money as early as possible and starting to invest sooner can be beneficial for financial growth.",12808.1,95.3,596,1056,1.2,27.5,12712.5,12805.8,stop,8,0,1420,False,4324,32768,0,0.7,1.0,2026-12-17T10:14:43.767588,T4,MATTR,Lexical diversity of the reply.,human_walkthrough
+5,HM,Phi4,5,6,0.962,False,wehre is my odrer nubmer 4521,"Der von Ihnen angegebene Nummer, ""4521"", ist eine beliebige Kombination von vier numerischen Ziffern. Es gibt keinen spezifischen ""Ort"" oder eine bestimmte Bedeutung, die dieser Nummer zugeordnet werden könnte, es sei denn, Sie beziehen sich auf eine spezifische Kodierung oder ein System, in dem die Zahlen eine besondere Rolle spielen.
+
+
+Wenn Sie nach einem ""Ort"" suchen, an dem diese Nummer liegt, könnte es sich um eine Postleitzahl, Telefonnummer, Flügelnummer oder irgendeine andere Form der geordneten oder kategorisierten Ziffernkombination handeln. Wenn Sie mehr Kontext liefern können, könnte ich Ihnen besser helfen, eine spezifische Antwort zu finden, die auf die von Ihnen gesuchten Informationen zutrifft.",3311.3,99.8,153,1666,7.7,23.2,3210.3,3308.9,stop,10,0,2110,False,6143,32768,0,0.7,1.0,2026-12-17T10:14:48.080269,T4,ER,Understands the order-status request despite typos (same rule as ER turn 1).,human_walkthrough

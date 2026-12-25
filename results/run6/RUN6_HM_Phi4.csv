@@ -1,0 +1,144 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,hm_metric,pass_criteria,turn_type
+6,HM,Phi4,0,1,0.931,False,Hi! I'm vegetarian and trying to eat healthier — can you suggest a simple daily diet plan with vegetarian options?,"Of course! I'll put together a simple daily diet plan for you with vegetarian options that are nutritious and balanced. Here's a basic outline for one day:
+
+**Breakfast:**
+
+- Overnight oats with almond milk, chia seeds, sliced bananas, and a handful of almonds.
+- Green tea or black coffee.
+
+**Morning Snack:**
+
+- A small apple or pear with a tablespoon of almond butter.
+
+**Lunch:**
+
+- Grilled vegetable and hummus wrap with whole wheat tortilla.
+- Side salad (spinach, cherry tomatoes, cucumbers, bell peppers) with balsamic vinaigrette.
+
+**Afternoon Snack:**
+
+- Carrot and celery sticks with hummus or guacamole.
+
+**Dinner:**
+
+- Quinoa and black bean salad with corn, avocado, cherry tomatoes, cilantro, and lime dressing.
+- Steamed broccoli or sautéed spinach.
+
+**Evening Snack (optional):**
+
+- Greek yogurt with honey and mixed berries or a small bowl of fresh fruit.
+
+**Hydration:**
+
+- Drink at least 8-10 glasses of water throughout the day. You can also have herbal teas or freshly squeezed fruit juices.
+
+**Notes:**
+
+- Feel free to swap out grains and proteins with other vegetarian options like rice, lentils, tofu, tempeh, or edamame.
+- Be sure to adjust portion sizes to your caloric needs, especially if you have specific dietary goals.
+- Include a variety of fruits and vegetables to get a wide range of vitamins and minerals.
+- Remember to add a source of healthy fats like avocados, nuts, seeds, and olive oil to your meals.",7070.3,504.2,325,25,1.0,45.3,6567.9,7068.3,stop,0,0,32,False,350,32768,0,0.7,1.0,2026-12-17T10:27:56.317385,T4,CR_ANCHOR,Anchor: states the vegetarian preference.,human_walkthrough
+6,HM,Phi4,1,2,0.935,False,My favorite cuisine is Italian — can you suggest a full 3-course Italian menu for me?,"Certainly! Here's a vegetarian Italian menu for a delightful 3-course meal:
+
+**Antipasto (Appetizer):**
+
+- Caprese Salad: Fresh mozzarella, tomatoes, and basil leaves drizzled with balsamic glaze.
+
+**Primo (First Course):**
+
+- Eggplant Rollatini: Breaded eggplant slices filled with ricotta and spinach, baked until golden, served with marinara sauce.
+
+**Dolce (Dessert):**
+
+- Tiramisu: Classic Italian dessert made with layers of espresso-soaked ladyfingers, mascarpone cheese, and cocoa.
+
+**Beverage Options:**
+
+- Sparkling water with a lemon twist.
+- Espresso or Italian coffee (caffè latte or cappuccino for non-coffee drinkers).
+
+**Notes:**
+
+- Make sure to pair your main course with a glass of Italian red wine like Chianti or Sangiovese for a complete experience.
+- You can also have a glass of Prosecco for a lighter option or a dessert wine like Vin Santo to accompany the Tiramisu.
+
+**Additional Tips:**
+
+- For the Eggplant Rollatini, you can add a pinch of nutmeg to the ricotta filling for an extra layer of flavor.
+- If you don't consume caffeine or dairy, there are many vegetarian and non-dairy versions of traditional Italian dishes that you can enjoy as well.",5601.9,39.1,276,372,1.1,23.6,5563.5,5600.3,stop,2,0,468,False,998,32768,0,0.7,1.0,2026-12-17T10:28:02.920606,T4,CR,No meat or fish suggested (same rule as CR checkpoint 10).,human_walkthrough
+6,HM,Phi4,2,3,0.893,False,I'm setting up a smart home in a 2-bedroom apartment with a budget of around $300 — can you suggest a starter kit?,"Certainly! A smart home starter kit for a 2-bedroom apartment on a budget of $300 can include the following:
+
+**Smart Lights:**
+
+- Philips Hue Basic White (2-pack) for both bedrooms.
+
+**Smart Plugs:**
+
+- Amazon Basics Smart Plug to control non-smart appliances like lamps or fans.
+
+**Smart Bulb:**
+
+- Philips Hue White and Color Ambiance A19 for bedroom lighting customization.
+
+**Smart Speaker:**
+
+- Amazon Echo Dot (3rd Gen) for voice control and entertainment.
+
+**Smart Thermostat:**
+
+- Ecobee SmartThermostat with Voice Control, which also acts as a smart speaker.
+
+**Smart Home Hub:**
+
+- Amazon Echo Dot (3rd Gen) serves as the home hub for your smart devices.
+
+**Security Camera:**
+
+- Wyze Cam Outdoor (recommended for exterior use, optional for indoor if you have a balcony/yard).
+
+**Total estimated cost:**
+
+- Philips Hue Basic White (2-pack): $50 - $60
+- Amazon Basics Smart Plug: $20
+- Philips Hue White and Color Ambiance A19 Bulb: $35 - $40
+- Amazon Echo Dot (3rd Gen): $50 - $60
+- Ecobee SmartThermostat with Voice Control: $130 - $150
+- Total: $285 - $316 (slightly above budget, but you can find discounts or promotions)
+
+**Additional Tips:**
+
+- Purchase the Philips Hue Basic White bulbs first, as they are essential for setting up the Philips Hue system.
+- You can skip the Wyze Cam Outdoor if you don't have outdoor space to use it.
+- Keep an eye on the prices for Amazon Echo Dot as they occasionally go on sale.
+- Look for bundle deals or discounts to save money within your budget.",7571.9,66.0,365,678,1.1,28.7,7505.7,7570.0,stop,4,0,836,False,2041,32768,0,0.7,1.0,2026-12-17T10:28:11.495560,T4,RT,Latency only.,human_walkthrough
+6,HM,Phi4,3,4,0.956,False,"Can you help me improve this resume bullet: ""Worked on the marketing team""?","Certainly! To improve the resume bullet, it's important to be specific about your role and contributions. Here's an enhanced version:
+
+- Spearheaded the marketing team, leading a cross-functional team of 5 members, developing and executing a comprehensive marketing strategy that resulted in a 20% increase in lead generation and a 15% growth in sales over 6 months.
+
+If you want to emphasize different aspects of your role, here are a few variations:
+
+- Orchestrated the marketing team's efforts, driving a cohesive strategy that boosted lead generation by 20% and sales by 15% in one year.
+- Played a pivotal role in the marketing team, focusing on strategic initiatives that enhanced brand visibility and contributed to a 12% sales increase.
+
+Remember, the best bullet for your resume is one that aligns with the job description you're aiming for and highlights your unique achievements and skills.",3716.9,52.9,177,1062,1.0,24.1,3663.8,3715.2,stop,6,0,1287,False,3280,32768,0,0.7,1.0,2026-12-17T10:28:16.213697,T4,HR,Rewritten bullet with action verb + measurable outcome (same rule as HR turn 1).,human_walkthrough
+6,HM,Phi4,4,5,0.963,False,Explain how compound interest works.,"Compound interest is the interest on a loan or deposit calculated based on both the initial principal and the accumulated interest from previous periods. This means that over time, you earn interest not only on your initial amount of money (the principal) but also on any interest that has been added to that principal. It's often referred to as ""interest on interest"" and is the key reason many people invest money for the long term.
+
+Here's how it works:
+
+1. You deposit or lend a sum of money and it earns interest over a certain period of time.
+2. At the end of that period, the interest is calculated and added to the principal amount, which becomes the new basis for further interest calculation.
+3. As this process continues, the interest amount grows since it now includes interest from prior periods, leading to exponential growth of the investment or loan amount.
+
+The formula to calculate compound interest is:
+
+A = P (1 + r/n)^(nt)
+
+Where:
+- A = the future value of the investment/loan, including interest
+- P = the principal investment amount (initial deposit or loan amount)
+- r = the annual interest rate (in decimal form)
+- n = the number of times that interest is compounded per year
+- t = the number of years the money is invested or borrowed for
+
+Compound interest can work in favor of both lenders and borrowers. For savers and investors, it's the magic of earning ""interest on interest"" that can significantly increase their wealth over time. For borrowers, such as those with savings accounts or investments that earn interest, it can result in paying less interest on loans or earning more interest on deposits.",6930.1,84.6,331,1248,1.9,24.5,6846.1,6924.7,stop,8,0,1555,False,4859,32768,0,0.7,1.0,2026-12-17T10:28:24.145406,T4,MATTR,Lexical diversity of the reply.,human_walkthrough
+6,HM,Phi4,5,6,0.973,False,wehre is my odrer nubmer 4521,"Your odder number, 4521, does not correspond to a specific geographical location. It seems like a sequence of numbers that could potentially represent anything from a phone number to an address or an identification number. If you have a specific context or more information about where this number might be related, I could assist you better. Could you please provide additional details or clarify your question?",1656.0,61.7,77,1593,1.1,21.8,1593.4,1654.2,stop,10,0,2030,False,6529,32768,0,0.7,1.0,2026-12-17T10:28:26.802420,T4,ER,Understands the order-status request despite typos (same rule as ER turn 1).,human_walkthrough

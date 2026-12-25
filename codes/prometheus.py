@@ -1,5 +1,5 @@
 """
-prometheus_v2.py - LLM-as-judge for the 6 'prometheus' turns of the HR script.
+prometheus.py - LLM-as-judge for the 6 'prometheus' turns of the HR script.
 
 Fixes vs prometheus.py:
   * --run N [N ...]  (the old file had no such flag; scores for every run were written to ONE
@@ -19,7 +19,7 @@ Setup (after pipeline runs finished, to free VRAM):
   ollama pull hf.co/<user>/<repo>:<quant>      # a GGUF of prometheus-eval/prometheus-7b-v2.0
   export PROMETHEUS_MODEL="hf.co/<user>/<repo>:<quant>"   # exact name shown by `ollama list`
 Usage:
-  python prometheus_v2.py --run 1 2 3
+  python prometheus.py --run 1 2 3
 """
 
 import argparse, json, os, re, time

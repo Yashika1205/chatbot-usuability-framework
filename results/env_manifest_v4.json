@@ -1,0 +1,669 @@
+[
+  {
+    "created": "2026-12-17T09:18:45.657234",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Phi4"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Phi4": {
+        "model": "phi4-mini:3.8b",
+        "load_s": 3.8,
+        "gpu_fraction": 1.0,
+        "size_gb": 7.0,
+        "vram_gb": 7.0,
+        "nvidia_smi": "6801 MiB, 15360 MiB, 56, 1065 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.23"
+    },
+    "ollama_models": {
+      "phi4-mini:3.8b": "78fad5d182a7c330"
+    },
+    "gpu": "6801 MiB, 15360 MiB, 56, 1455 MHz"
+  },
+  {
+    "created": "2026-12-17T11:44:41.281120",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Llama3"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Llama3": {
+        "model": "llama3.1",
+        "load_s": 10.9,
+        "gpu_fraction": 1.0,
+        "size_gb": 9.22,
+        "vram_gb": 9.22,
+        "nvidia_smi": "8931 MiB, 15360 MiB, 61, 990 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.23"
+    },
+    "ollama_models": {
+      "llama3.1:latest": "46e0c10c039e0191",
+      "phi4-mini:3.8b": "78fad5d182a7c330"
+    },
+    "gpu": "8931 MiB, 15360 MiB, 61, 1440 MHz"
+  },
+  {
+    "created": "2026-12-19T07:03:59.401377",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Llama3"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Llama3": {
+        "model": "llama3.1",
+        "load_s": 162.3,
+        "gpu_fraction": 1.0,
+        "size_gb": 9.21,
+        "vram_gb": 9.21,
+        "nvidia_smi": "8915 MiB, 15360 MiB, 67, 1005 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.24"
+    },
+    "ollama_models": {
+      "llama3.1:latest": "46e0c10c039e0191"
+    },
+    "gpu": "8915 MiB, 15360 MiB, 66, 1335 MHz"
+  },
+  {
+    "created": "2026-12-20T16:08:29.361861",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Llama3"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Llama3": {
+        "model": "llama3.1",
+        "load_s": 160.8,
+        "gpu_fraction": 1.0,
+        "size_gb": 9.21,
+        "vram_gb": 9.21,
+        "nvidia_smi": "8915 MiB, 15360 MiB, 61, 1050 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "llama3.1:latest": "46e0c10c039e0191"
+    },
+    "gpu": "8915 MiB, 15360 MiB, 61, 1380 MHz"
+  },
+  {
+    "created": "2026-12-20T16:59:23.749357",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Gemma3"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Gemma3": {
+        "model": "gemma3:4b",
+        "load_s": 65.4,
+        "gpu_fraction": 1.0,
+        "size_gb": 3.08,
+        "vram_gb": 3.08,
+        "nvidia_smi": "4521 MiB, 15360 MiB, 65, 1245 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "gemma3:4b": "68ceab7e468a31c9",
+      "llama3.1:latest": "46e0c10c039e0191"
+    },
+    "gpu": "4521 MiB, 15360 MiB, 65, 1575 MHz"
+  },
+  {
+    "created": "2026-12-22T04:11:15.029622",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Gemma3"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Gemma3": {
+        "model": "gemma3:4b",
+        "load_s": 115.2,
+        "gpu_fraction": 1.0,
+        "size_gb": 3.08,
+        "vram_gb": 3.08,
+        "nvidia_smi": "4521 MiB, 15360 MiB, 53, 1245 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "gemma3:4b": "68ceab7e468a31c9"
+    },
+    "gpu": "4521 MiB, 15360 MiB, 52, 1500 MHz"
+  },
+  {
+    "created": "2026-12-22T12:25:07.333110",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Gemma3"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Gemma3": {
+        "model": "gemma3:4b",
+        "load_s": 120.3,
+        "gpu_fraction": 1.0,
+        "size_gb": 3.08,
+        "vram_gb": 3.08,
+        "nvidia_smi": "4521 MiB, 15360 MiB, 62, 1350 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "gemma3:4b": "68ceab7e468a31c9"
+    },
+    "gpu": "4521 MiB, 15360 MiB, 61, 1530 MHz"
+  },
+  {
+    "created": "2026-12-22T12:30:13.683305",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Gemma3"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Gemma3": {
+        "model": "gemma3:4b",
+        "load_s": 4.4,
+        "gpu_fraction": 1.0,
+        "size_gb": 3.08,
+        "vram_gb": 3.08,
+        "nvidia_smi": "4521 MiB, 15360 MiB, 73, 1065 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "gemma3:4b": "68ceab7e468a31c9"
+    },
+    "gpu": "4521 MiB, 15360 MiB, 73, 1515 MHz"
+  },
+  {
+    "created": "2026-12-22T13:33:20.936939",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Mistral"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Mistral": {
+        "model": "mistral",
+        "load_s": 79.9,
+        "gpu_fraction": 1.0,
+        "size_gb": 8.89,
+        "vram_gb": 8.89,
+        "nvidia_smi": "8609 MiB, 15360 MiB, 74, 975 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "mistral:latest": "6577803aa9a03636",
+      "gemma3:4b": "68ceab7e468a31c9"
+    },
+    "gpu": "8609 MiB, 15360 MiB, 73, 1350 MHz"
+  },
+  {
+    "created": "2026-12-22T13:44:40.798759",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Mistral"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Mistral": {
+        "model": "mistral",
+        "load_s": 6.4,
+        "gpu_fraction": 1.0,
+        "size_gb": 8.89,
+        "vram_gb": 8.89,
+        "nvidia_smi": "8609 MiB, 15360 MiB, 74, 525 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "mistral:latest": "6577803aa9a03636",
+      "gemma3:4b": "68ceab7e468a31c9"
+    },
+    "gpu": "8609 MiB, 15360 MiB, 73, 1290 MHz"
+  },
+  {
+    "created": "2026-12-23T09:04:23.107078",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Mistral"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Mistral": {
+        "model": "mistral",
+        "load_s": 112.0,
+        "gpu_fraction": 1.0,
+        "size_gb": 8.89,
+        "vram_gb": 8.89,
+        "nvidia_smi": "8609 MiB, 15360 MiB, 53, 945 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "mistral:latest": "6577803aa9a03636"
+    },
+    "gpu": "8609 MiB, 15360 MiB, 53, 1425 MHz"
+  },
+  {
+    "created": "2026-12-24T15:12:36.936407",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Mistral"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Mistral": {
+        "model": "mistral",
+        "load_s": 114.3,
+        "gpu_fraction": 1.0,
+        "size_gb": 8.89,
+        "vram_gb": 8.89,
+        "nvidia_smi": "8609 MiB, 15360 MiB, 66, 675 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "mistral:latest": "6577803aa9a03636"
+    },
+    "gpu": "8609 MiB, 15360 MiB, 66, 1350 MHz"
+  },
+  {
+    "created": "2026-12-24T15:58:39.643934",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "num_ctx": 32768,
+    "num_predict": null,
+    "temperature": 0.7,
+    "seed_rule": "run*1000 + row_index",
+    "runs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bots": [
+      "Mistral"
+    ],
+    "script_order": "rotated by (run-1) mod 6, same for every bot",
+    "scripts_sha256_16": {
+      "CR": "0fe21e4f4ce442bf",
+      "RT": "8f6f1727c8cafbec",
+      "HR": "6f8bfafb7dc1db21",
+      "MATTR": "73aa7db68dc4b73b",
+      "ER": "2cbd3427ac118c6e",
+      "HM": "3583cda811525318"
+    },
+    "bot_prep": {
+      "Mistral": {
+        "model": "mistral",
+        "load_s": 113.4,
+        "gpu_fraction": 1.0,
+        "size_gb": 8.89,
+        "vram_gb": 8.89,
+        "nvidia_smi": "8609 MiB, 15360 MiB, 66, 1020 MHz"
+      }
+    },
+    "ollama_version": {
+      "version": "0.40.25"
+    },
+    "ollama_models": {
+      "mistral:latest": "6577803aa9a03636"
+    },
+    "gpu": "8609 MiB, 15360 MiB, 65, 1440 MHz"
+  }
+]

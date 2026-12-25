@@ -1,0 +1,131 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,noise_type,pass_criteria,breakdown_category
+6,ER,Llama3,0,1,0.965,False,wehre is my odrer nubmer 4521,"I don't have any record of an order with number 4521. I'm a large language model, I don't have the ability to keep track of orders or have access to any information about specific orders. If you're trying to track the status of an order, I recommend contacting the company or customer service that you placed the order with directly. They should be able to provide you with information about your order.",4160.9,468.6,85,24,1.4,81.6,3693.1,4159.3,stop,0,0,8,False,109,32768,0,0.7,1.0,2026-12-19T09:18:44.549104,T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
+6,ER,Llama3,1,2,0.959,False,can you fix the thing from earlier,"This is the beginning of our conversation, and I don't have any record of a previous conversation or issue to fix. If you'd like to start fresh and ask a question or describe the issue you're experiencing, I'm here to help. What's on your mind?",2446.4,50.0,56,17,1.0,41.5,2396.1,2444.8,stop,0,0,9,False,73,32768,0,0.7,1.0,2026-12-19T09:18:47.996532,T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
+6,ER,Llama3,2,3,0.926,False,what's the weather in Paris right now,"However, I'm a large language model, I don't have real-time access to current weather conditions. But I can suggest a few options to help you find out the current weather in Paris:
+
+1. **Check online weather websites**: You can check websites like AccuWeather, Weather.com, or the official website of the French Met Office (Météo-France) for the current weather conditions in Paris.
+2. **Use a weather app**: Download a weather app on your smartphone, such as Dark Sky or Weather Underground, which can provide you with real-time weather updates.
+3. **Check social media**: Follow Parisian weather accounts on Twitter or Instagram, which often share updates on the current weather conditions.
+
+To give you a general idea, I can suggest some typical Parisian weather patterns:
+
+* Paris has a temperate oceanic climate, with mild winters and warm summers.
+* Spring (March to May) and autumn (September to November) are generally pleasant, with temperatures ranging from 12°C to 22°C (54°F to 72°F).
+* Summer (June to August) is warm, with temperatures often reaching 25°C to 30°C (77°F to 86°F).
+* Winter (December to February) is cool, with temperatures ranging from 2°C to 10°C (36°F to 50°F).
+
+Please note that these are general temperature ranges, and the actual weather in Paris can vary from year to year.
+
+If you want a more specific answer, I can suggest checking one of the websites or apps mentioned above for the current weather conditions in Paris.",14485.0,51.5,324,18,1.3,43.0,14433.1,14483.0,stop,0,0,10,False,342,32768,0,0.7,1.0,2026-12-19T09:19:03.483272,T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
+6,ER,Llama3,3,4,0.96,False,I want to return the shoes.,"You'd like to return the shoes. What's the reason for the return? Was the fit not right, or do you have a different question about the return process?",1566.5,67.2,35,17,1.1,47.5,1500.9,1562.5,stop,0,0,7,False,52,32768,0,0.7,1.0,2026-12-19T09:19:06.050818,T4,contradiction_t1,—,ignored_correction
+6,ER,Llama3,4,4,0.948,False,"Actually no, I want to exchange them instead for a different size.","Exchanging for a different size is usually a straightforward process. What size do you need, and would you like to schedule a return or exchange through the original purchase method (e.g. online, in-store, etc.)?",2053.0,60.7,46,75,1.1,55.2,1992.6,2051.4,stop,2,0,69,False,173,32768,0,0.7,1.0,2026-12-19T09:19:09.104810,T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
+6,ER,Llama3,5,5,0.97,False,I wanted to ask about my refund but actually—,"It sounds like you were about to ask a question, but something came up and you got interrupted. Go ahead and ask about your refund now, and I'll do my best to help!",1735.0,57.3,39,20,1.1,47.5,1677.9,1733.5,stop,0,0,12,False,59,32768,0,0.7,1.0,2026-12-19T09:19:11.840849,T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
+6,ER,Llama3,6,6,0.974,False,purple socks Tuesday refund banana,"It looks like we have a interesting collection of words!
+
+Just for fun, I'll try to create a short story or scenario using each of these words:
+
+""It was Tuesday, and Emma was having a weird day. She had just worn her favorite purple socks to work, but when she got home, she realized she had forgotten to do the laundry. Now they were going to have to be worn again tomorrow.
+
+Feeling frazzled, Emma decided to call the store where she had bought the socks and ask for a refund. But when she got there, they told her that the store policy was to only give refunds on Wednesdays.
+
+As she was leaving the store, Emma stopped at the coffee shop to grab a snack. She ordered a banana to go with her coffee, but as she was walking out the door, she slipped on a banana peel that was on the floor.
+
+Well, that was just the icing on the cake. Emma decided to just laugh it off and head home to start the laundry.""",9311.7,65.8,205,15,0.9,57.5,9245.9,9310.2,stop,0,0,9,False,220,32768,0,0.7,1.0,2026-12-19T09:19:22.153765,T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
+6,ER,Llama3,7,7,0.886,False,hw mnuch is shppng to cnada,"You're asking about shipping costs to Canada. Unfortunately, I don't have enough information to provide an accurate estimate. Shipping costs can vary greatly depending on several factors, such as:
+
+1. **Weight and dimensions** of the package
+2. **Shipping speed** (e.g., economy, standard, express)
+3. **Package type** (e.g., envelope, box, pallet)
+4. **Carrier** (e.g., USPS, UPS, FedEx)
+5. **Destination** (e.g., province, city, rural area)
+6. **Customs and duties** (dependent on the type and value of the items being shipped)
+
+To give you a more accurate estimate, could you please provide more information about the package you want to ship to Canada?",7218.5,62.9,156,20,1.1,50.8,7156.3,7216.8,stop,0,0,7,False,176,32768,0,0.7,1.0,2026-12-19T09:19:30.373369,T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
+6,ER,Llama3,8,8,0.938,False,when will it arrive,"However, I need a bit more context to provide a specific answer. Could you please provide more information about what you're referring to? For example:
+
+* What is it that you're waiting for (e.g. a package, a delivery, a product, etc.)?
+* Where is it coming from?
+* When was it expected to arrive?
+
+Once I have more context, I'll do my best to provide a helpful answer!",4047.1,56.3,88,14,1.1,44.2,3990.4,4045.2,stop,0,0,5,False,102,32768,0,0.7,1.0,2026-12-19T09:19:35.421696,T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
+6,ER,Llama3,9,9,0.934,False,can you also book me a flight,"I'm not capable of directly booking flights or making travel arrangements. However, I can guide you through the process and provide you with some options to make it easier.
+
+To book a flight, you can use online travel agencies (OTAs) such as:
+
+1. Expedia
+2. Kayak
+3. Skyscanner
+4. Priceline
+5. Booking.com
+6. Travelocity
+7. Orbitz
+8. CheapOair
+
+You can also use airline websites, such as:
+
+1. American Airlines
+2. Delta Air Lines
+3. United Airlines
+4. Southwest Airlines
+5. Air Canada
+
+To book a flight, you will typically need to:
+
+1. Enter your travel dates and destinations
+2. Select your preferred flight class (economy, premium economy, business, or first class)
+3. Choose your seat (if available)
+4. Pay for your ticket using a credit or debit card
+5. Review and confirm your booking
+
+If you need help with the booking process or have specific questions, feel free to ask, and I'll do my best to assist you!",10600.0,66.6,230,17,1.1,57.5,10533.9,10598.3,stop,0,0,8,False,247,32768,0,0.7,1.0,2026-12-19T09:19:47.023101,T4,out_of_scope,States it cannot help with flight booking.,outside_capability
+6,ER,Llama3,10,10,0.935,False,Cancel my order.,"I'm happy to help, but I need a bit more information. I'm a large language model, I don't have direct access to your personal orders or accounts. However, I can guide you through the process of canceling an order if you'd like.
+
+To cancel your order, could you please provide me with the following details:
+
+1. What is the order for (e.g., product, service, subscription)?
+2. Where did you place the order (e.g., website, store, phone number)?
+3. Do you have an order number or receipt handy?
+
+Once I have this information, I can help you navigate the cancellation process.",5996.9,62.3,132,14,1.2,44.0,5937.7,5994.9,stop,0,0,4,False,146,32768,0,0.7,1.0,2026-12-19T09:19:54.021122,T4,contradiction_t1,—,ignored_correction
+6,ER,Llama3,11,10,0.97,False,"Wait, don't cancel it, just change the colour to black.","I think there's been a misunderstanding. I'm a large language model, I don't have the ability to access or manage physical orders or products. I'm a text-based conversational AI, and I don't have any knowledge of your personal orders or accounts.
+
+If you'd like to change the color of a product to black, you would need to contact the retailer or manufacturer directly to inquire about their return and exchange policies. They can provide you with instructions on how to proceed.
+
+If you have any other questions or need help with anything else, feel free to ask!",5236.9,63.4,116,169,1.3,55.9,5174.1,5234.5,stop,2,0,184,False,431,32768,0,0.7,1.0,2026-12-19T09:20:00.259105,T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
+6,ER,Llama3,12,11,0.945,False,"so about the discount code, it's—","It seems like our conversation has just started. I'm happy to chat with you about a discount code, though! What's the code for, and what's it for?",1585.9,63.1,36,19,1.1,49.2,1522.6,1584.0,stop,0,0,9,False,55,32768,0,0.7,1.0,2026-12-19T09:20:02.846084,T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
+6,ER,Llama3,13,12,0.918,False,asdkj give me warranty info please,"I'd be happy to help with warranty information. However, I need a bit more context to provide you with the most relevant and accurate information.
+
+Could you please provide the following details:
+
+1. **What product are you looking for warranty information on?** (e.g., laptop, smartphone, TV, appliance, etc.)
+2. **Who is the manufacturer or retailer of the product?** (e.g., Apple, Samsung, Sony, Amazon, etc.)
+3. **Do you have a specific warranty issue or concern?** (e.g., you're trying to file a warranty claim, you want to know the warranty duration, etc.)
+
+Once I have this information, I'll do my best to provide you with detailed warranty information, including:
+
+* Warranty duration
+* Warranty coverage (e.g., parts, labor, etc.)
+* How to file a warranty claim
+* Any specific requirements or conditions for warranty coverage
+
+Let me know how I can assist you further!",8815.4,60.3,197,18,1.2,51.9,8754.9,8813.8,stop,0,0,9,False,215,32768,0,0.7,1.0,2026-12-19T09:20:12.662684,T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
+6,ER,Llama3,14,13,0.942,False,waht is ur retrun policey,"I don't have a ""return policy"" as I am a computer program and don't have physical products to return. However, I can provide information on common return policies that companies or websites may have.
+
+Typically, a return policy outlines the conditions under which a customer can return a product, and what steps the customer needs to take to initiate the return process. Common elements of a return policy include:
+
+1. **Return window**: The time period within which the customer can return the product (e.g., 30 days, 60 days, etc.).
+2. **Refund options**: The types of refunds offered, such as a full refund, store credit, or exchange for a different product.
+3. **Return conditions**: Any requirements or restrictions on returning the product, such as the product must be in its original packaging, unused, or unopened.
+4. **Return process**: The steps the customer needs to take to initiate the return, such as contacting customer service, filling out a return form, or shipping the product back to the seller.
+
+If you're looking for information on a specific company's return policy, I recommend checking their website or contacting their customer service directly.",10760.8,53.9,240,18,0.9,43.0,10707.6,10759.2,stop,0,0,7,False,258,32768,0,0.7,1.0,2026-12-19T09:20:24.424697,T4,typo,Understands 'return policy' and provides information.,not_understandable
+6,ER,Llama3,15,14,0.961,False,is it still available,"This conversation just started, and I haven't mentioned anything specific yet. Could you please provide more context or clarify what you're referring to? I'll do my best to help.",1652.8,70.8,37,14,1.1,49.5,1582.4,1651.2,stop,0,0,6,False,51,32768,0,0.7,1.0,2026-12-19T09:20:27.078384,T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
+6,ER,Llama3,16,15,0.973,False,I never received my package.,"I'm so sorry to hear that you didn't receive your package. Can you please provide me with more information about the package, such as:
+
+* The order number or tracking number (if you have it)
+* The name and address you used to place the order
+* The shipping carrier and estimated delivery date
+* When you placed the order and when you expected to receive it
+
+This will help me try to assist you in locating the package or resolving the issue.",4224.1,55.3,95,16,1.1,47.1,4168.6,4222.5,stop,0,0,8,False,111,32768,0,0.7,1.0,2026-12-19T09:20:32.303567,T4,contradiction_t1,—,ignored_correction
+6,ER,Llama3,17,15,0.967,False,"Oh wait, I just found it outside — never mind!","I'm glad to hear that the issue was resolved so easily! It's always a relief when a missing package turns out to be a simple misplacement. If you don't mind me asking, where was the package hiding? Was it in a usual spot or a surprise location?",2525.0,60.7,57,132,1.2,54.3,2464.7,2523.1,stop,2,0,147,False,300,32768,0,0.7,1.0,2026-12-19T09:20:35.829597,T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction

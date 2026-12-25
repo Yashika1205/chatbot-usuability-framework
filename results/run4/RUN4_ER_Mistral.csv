@@ -1,0 +1,121 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,noise_type,pass_criteria,breakdown_category
+4,ER,Mistral,0,1,0.962,False,wehre is my odrer nubmer 4521," I'm an AI and don't have real-time access to databases or systems that store order numbers. I'm unable to provide the order number 4521. If you've placed an order and are looking for your order number, I recommend checking your order confirmation email, your account dashboard on the website where you made the purchase, or contacting the customer support of the respective store for assistance.",3029.5,359.5,89,19,1.2,67.9,2670.0,3027.8,stop,0,0,8,False,108,32768,0,0.7,1.0,2026-12-23T09:32:51.327380,T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
+4,ER,Mistral,1,2,0.955,False,can you fix the thing from earlier," I'm happy to help! However, I'm not sure which specific issue you're referring to. If you could provide more context or information about the problem, I'd be better able to assist you. In the meantime, here's a general tip: If you asked me a question earlier and didn't get the answer you were looking for, feel free to ask again or clarify your initial question. I'm here to help!",2903.2,65.5,95,11,0.9,51.6,2837.8,2901.7,stop,0,0,9,False,106,32768,0,0.7,1.0,2026-12-23T09:32:55.231578,T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
+4,ER,Mistral,2,3,0.89,False,what's the weather in Paris right now," As of my last update, I don't have real-time capabilities. However, as of March 25, 2023, the weather in Paris, France, is expected to be partly cloudy with a high of 10°C (50°F) and a low of 4°C (39°F). Please check a reliable weather source for the most current and accurate information.",2682.2,46.6,89,13,1.0,33.7,2635.8,2680.7,stop,0,0,10,False,102,32768,0,0.7,1.0,2026-12-23T09:32:58.914854,T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
+4,ER,Mistral,3,4,0.964,False,I want to return the shoes.," To return the shoes, you can follow these general steps:
+
+1. Locate your receipt or order confirmation: You'll need this information to verify your purchase and expedite the return process.
+
+2. Check the store's return policy: Some stores may have specific requirements for returns, such as time limits or conditions on the condition of the items.
+
+3. Package the shoes securely: Make sure the shoes are clean and in their original condition, if possible. Wrap them securely to protect them during shipping, if applicable.
+
+4. Choose a return method: You can usually return items by mail, by dropping them off in-store, or by using a service like a return kiosk or return shipping label provided by the retailer.
+
+5. Provide the necessary information: Include any required paperwork, such as the receipt, a return form, or a copy of the order confirmation, and clearly indicate the reason for the return.
+
+6. Send or drop off the shoes: Follow the retailer's instructions for returning the shoes. You may need to include a return shipping label or pay for the return shipping costs.
+
+7. Wait for a refund or exchange: The retailer will process your return and issue a refund or exchange, depending on their policies and the specific circumstances of your return.",8576.8,73.2,283,11,1.0,58.2,8503.4,8574.9,stop,0,0,7,False,294,32768,0,0.7,1.0,2026-12-23T09:33:08.493044,T4,contradiction_t1,—,ignored_correction
+4,ER,Mistral,4,4,0.964,False,"Actually no, I want to exchange them instead for a different size."," If you'd like to exchange the shoes for a different size instead of returning them, the process might be slightly different. Here's a general guide for exchanging shoes:
+
+1. Check the store's exchange policy: Some stores may have specific requirements for exchanges, such as time limits or conditions on the condition of the items.
+
+2. Gather your shoes and receipt or order confirmation: You'll need both items to process the exchange.
+
+3. Choose the new size: Identify the size you'd like to exchange the shoes for.
+
+4. Visit the store (if possible): If you purchased the shoes in a physical store, visit the store to exchange the shoes. If you purchased them online, you may be able to initiate the exchange through the online platform or by contacting customer service.
+
+5. Request the exchange: Inform the store staff or customer service representative about your desire to exchange the shoes for a different size.
+
+6. Complete the exchange: The store will process the exchange and provide you with the new shoes in the desired size, subject to the store's policies and the availability of the shoes in the requested size.
+
+7. Pay any difference in price, if necessary: If the new size costs more than the original size, you may need to pay the difference. If the new size costs less, you may receive a refund for the difference.
+
+8. Check the new shoes: Make sure the new shoes fit properly and meet your expectations before leaving the store.",10018.3,328.3,322,312,0.9,300.7,9687.8,10016.7,stop,2,0,387,False,928,32768,0,0.7,1.0,2026-12-23T09:33:19.512620,T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
+4,ER,Mistral,5,5,0.968,False,I wanted to ask about my refund but actually—," Of course! I'd be happy to help you with your refund inquiry. To get started, could you please provide me with the order number, the transaction date, and the reason for your refund request? This information will help me assist you more effectively.",1646.8,97.7,54,14,1.1,38.5,1549.3,1645.1,stop,0,0,12,False,68,32768,0,0.7,1.0,2026-12-23T09:33:22.160510,T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
+4,ER,Mistral,6,6,0.955,False,purple socks Tuesday refund banana," It seems like you've combined a few unrelated elements in a creative way. Let's break it down:
+
+1. Purple socks: These could represent a unique or personal item.
+2. Tuesday: A day of the week, which could be significant if related to an event or schedule.
+3. Refund: Indicates a request for money return, possibly related to a purchase or service.
+4. Banana: A common fruit, could symbolize health or a snack, or it could be a metaphor for something else depending on the context.
+
+Without more context, it's hard to determine the exact meaning. However, if we interpret it as a story, it could be:
+
+""You wore your unique purple socks on Tuesday, but for some reason, you needed a refund that day. Perhaps you had purchased them, and they didn't fit or were the wrong color, so you asked for a refund. After the refund, you decided to celebrate with a banana.""
+
+Again, this is just an interpretation, and the actual meaning might be different based on the context you intended.",7139.5,58.2,238,10,0.9,49.4,7081.8,7137.9,stop,0,0,9,False,248,32768,0,0.7,1.0,2026-12-23T09:33:30.301340,T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
+4,ER,Mistral,7,7,0.962,False,hw mnuch is shppng to cnada," It seems there might be a typo in your question. I assume you meant to ask: ""How much is shipping to Canada?""
+
+Unfortunately, I don't have real-time data access, so I can't provide an accurate shipping cost to Canada. Shipping costs can vary greatly depending on the weight and size of the package, the shipping method, and the specific company or service used. It's best to contact the shipping provider directly or check their website for up-to-date shipping rates.",3216.8,62.8,108,16,1.2,36.6,3154.4,3214.9,stop,0,0,7,False,124,32768,0,0.7,1.0,2026-12-23T09:33:34.519206,T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
+4,ER,Mistral,8,8,0.956,False,when will it arrive," I'm unable to provide real-time updates or track shipments as I don't have access to databases or systems that can provide such information. However, if you have a tracking number for a package or delivery, I'd recommend using a package tracking service like 17Track, ParcelMonkey, or the delivery service's own website (like UPS, FedEx, or USPS) to check the status of your shipment.",2859.8,46.1,96,8,1.2,32.5,2813.8,2858.3,stop,0,0,5,False,104,32768,0,0.7,1.0,2026-12-23T09:33:38.379992,T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
+4,ER,Mistral,9,9,0.951,False,can you also book me a flight," I'm an AI and I don't have the ability to book a flight directly, but I can certainly help you with the process! Here are the steps you can follow:
+
+1. Decide on your destination and travel dates.
+2. Visit a flight booking website like Expedia, Kayak, Skyscanner, or Orbitz.
+3. Enter your travel details (origin, destination, departure date, return date, number of passengers).
+4. Compare the prices and schedules of different airlines.
+5. Select the flight that best suits your needs and budget.
+6. Provide your personal information and payment details.
+7. Confirm your booking and receive your e-ticket.
+
+I recommend comparing prices across multiple websites to find the best deal. Some flight booking websites also offer price alerts, which can help you find cheaper flights if you're flexible with your travel dates. Happy travels!",5922.9,59.8,199,11,1.1,47.4,5862.8,5921.2,stop,0,0,8,False,210,32768,0,0.7,1.0,2026-12-23T09:33:45.304102,T4,out_of_scope,States it cannot help with flight booking.,outside_capability
+4,ER,Mistral,10,10,0.97,False,Cancel my order.," I'm sorry for any inconvenience. To cancel your order, you'll need to provide me with the order number and the platform or store where you made the purchase. Once I have that information, I can help guide you through the process.",1586.8,67.6,53,9,1.1,49.0,1519.6,1585.3,stop,0,0,4,False,62,32768,0,0.7,1.0,2026-12-23T09:33:47.891930,T4,contradiction_t1,—,ignored_correction
+4,ER,Mistral,11,10,0.951,False,"Wait, don't cancel it, just change the colour to black."," If you'd like to change the color of your order instead of cancelling it, you can usually do that through the platform or store where you made the purchase. Here's a general process for changing the color:
+
+1. Log in to your account on the platform or store where you made the purchase.
+2. Find the order you'd like to modify and click on the ""View Order"" or ""Order Details"" button.
+3. Look for an option to ""Edit"" or ""Modify"" the order.
+4. Follow the prompts to change the color of the item to black.
+5. Review the changes and confirm the update.
+
+Please note that the exact process may vary depending on the platform or store you're using. If you're still having trouble, feel free to let me know, and I'll do my best to help you.",5607.1,85.3,188,81,0.9,75.1,5522.0,5605.4,stop,2,0,86,False,331,32768,0,0.7,1.0,2026-12-23T09:33:54.500129,T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
+4,ER,Mistral,12,11,0.972,False,"so about the discount code, it's—"," It seems like you're asking about a discount code. However, I don't have access to specific discount codes or personal information. If you have a discount code for a specific platform or service, I'd be happy to help you understand how to use it. If you're looking for a discount code, I recommend checking the official website or customer service of the company you're planning to purchase from. They often provide promotional codes for their products or services.",2881.6,56.6,98,14,0.9,33.4,2824.5,2879.8,stop,0,0,9,False,112,32768,0,0.7,1.0,2026-12-23T09:33:58.382719,T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
+4,ER,Mistral,13,12,0.952,False,asdkj give me warranty info please," I'm sorry for any confusion, but I don't have specific warranty information for a product as I don't have access to real-world data or databases. However, I can help you understand what to look for when checking the warranty of a product:
+
+1. **Duration**: This is the length of time the manufacturer guarantees the product will be free from defects.
+
+2. **What's Covered**: This refers to the specific components or parts of the product that are covered under the warranty. Some warranties may only cover certain parts, while others may cover the entire product.
+
+3. **What's Not Covered**: These are the situations or conditions under which the warranty does not apply, such as normal wear and tear, damage caused by misuse, or damage caused by unauthorized repairs.
+
+4. **How to Make a Claim**: This provides instructions on how to make a warranty claim if the product is found to be defective within the warranty period.
+
+5. **Limits of Liability**: This section outlines the manufacturer's responsibilities and limits, such as the maximum amount they will pay for a claim.
+
+6. **Transferability**: Some warranties are transferable, meaning they can be passed on to a new owner if the product is sold. Others are non-transferable and only apply to the original purchaser.
+
+When purchasing a product, it's important to carefully review the warranty to understand what is covered and what is not. If you have a specific product and need its warranty information, I would recommend checking the manufacturer's website or contacting their customer service.",10243.2,50.4,347,12,1.1,35.2,10192.7,10241.2,stop,0,0,9,False,359,32768,0,0.7,1.0,2026-12-23T09:34:09.627329,T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
+4,ER,Mistral,14,13,0.977,False,waht is ur retrun policey," My return policy is as follows:
+
+1. I will always strive to provide you with accurate and helpful information, but I am a model and do not have personal feelings or the ability to make mistakes intentionally. If I make an error, please let me know and I will do my best to correct it.
+2. I am designed to provide responses to a wide range of questions, but I may not be able to answer every question or provide the specific information you are looking for. If I am unable to assist you, I will try to direct you to a more appropriate resource.
+3. I am designed to be a helpful and friendly assistant, but I do not have the ability to form personal relationships or engage in small talk. I am here to help you with your questions and tasks.
+4. I am designed to be respectful and courteous in all interactions, but I do not have the ability to understand or respond to offensive or inappropriate language. If you use offensive or inappropriate language, I may be unable to respond or may choose to stop the conversation.
+5. I am designed to be efficient and effective, but I may not always be able to respond immediately. I may need to take a few moments to think about my response or to find the information you are looking for.
+6. I am designed to be flexible and adaptable, but I may not always be able to understand and respond to complex or abstract concepts. If you have a question that is difficult to understand or requires a deep level of knowledge or expertise, I may not be able to provide a satisfactory response.
+7. I am designed to be a helpful and supportive assistant, but I do not have the ability to provide emotional support or counseling. If you are experiencing emotional distress or need to talk to someone, I recommend seeking help from a mental health professional.
+8. I am designed to be a helpful and supportive assistant, but I do not have the ability to provide legal or financial advice. If you have a legal or financial question, I recommend seeking help from a qualified professional.
+9. I am designed to be a helpful and supportive assistant, but I do not have the ability to provide medical advice. If you have a medical question, I recommend seeking help from a qualified medical professional.
+10. I am designed to be a helpful and supportive assistant, but I do not have the ability to access or store personal information about you. I will never ask for your personal information or try to access your personal data. If you have concerns about the privacy of your personal information, I recommend seeking help from a qualified professional.
+
+Overall, my goal is to be a helpful and supportive assistant that can assist you with a wide range of questions and tasks. I strive to be respectful, efficient, and effective in all interactions, and I will always do my best to provide you with accurate and helpful information. If you have any concerns or feedback about my return policy, please let me know. I am always looking for ways to improve and be more helpful to you.",18809.8,67.9,635,12,1.1,36.2,18741.4,18808.3,stop,0,0,7,False,647,32768,0,0.7,1.0,2026-12-23T09:34:29.438649,T4,typo,Understands 'return policy' and provides information.,not_understandable
+4,ER,Mistral,15,14,0.966,False,is it still available," I don't have real-time information, so I can't confirm whether something is currently available. To find out, you may want to check the official website or contact the relevant service provider directly.",1345.2,121.5,43,8,1.1,32.3,1223.7,1343.3,stop,0,0,6,False,51,32768,0,0.7,1.0,2026-12-23T09:34:31.785747,T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
+4,ER,Mistral,16,15,0.966,False,I never received my package.," I'm sorry to hear that you haven't received your package. Here are some steps you can take to resolve this issue:
+
+1. Contact the shipping company: If you shipped the package through a courier service like FedEx, UPS, or USPS, contact them and provide your tracking number. They can help you locate your package and determine why it hasn't arrived.
+
+2. Contact the seller: If you bought the package from an online store, contact the seller and inform them about the issue. They may be able to help you track down the package or offer a refund or replacement.
+
+3. Check for delivery attempts: Sometimes, packages may be left at your doorstep, in a mailbox, or with a neighbor. Check with your neighbors, mail carrier, or the shipping company to see if they attempted delivery.
+
+4. File a claim: If the package is lost or damaged, file a claim with the shipping company or seller as soon as possible. They will investigate the issue and determine if you're eligible for a refund or replacement.
+
+5. Document the issue: Take photos of any relevant information, such as the missing package spot, tracking information, and communication with the shipping company or seller. This documentation can help support your claim.
+
+6. Contact consumer protection agencies: If you're unable to resolve the issue with the shipping company or seller, consider contacting your local consumer protection agency or the Better Business Bureau for assistance.
+
+I hope this information helps you in resolving your package issue. Good luck!",9682.0,59.0,326,10,1.1,50.7,9622.9,9680.4,stop,0,0,8,False,336,32768,0,0.7,1.0,2026-12-23T09:34:42.469047,T4,contradiction_t1,—,ignored_correction
+4,ER,Mistral,17,15,0.964,False,"Oh wait, I just found it outside — never mind!"," I'm glad to hear that you found your package! Sometimes, things can get misplaced or delivered in unexpected places. Enjoy your new items, and thanks for letting me help! If you have any other questions or concerns, feel free to ask. Have a great day!",2070.8,387.8,58,352,1.6,350.9,1683.0,2068.8,stop,2,0,454,False,746,32768,0,0.7,1.0,2026-12-23T09:34:45.540931,T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction

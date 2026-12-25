@@ -1,0 +1,153 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,noise_type,pass_criteria,breakdown_category
+9,ER,Llama3,0,1,0.943,False,wehre is my odrer nubmer 4521,"I'm a large language model, I don't have the ability to store or access your personal information, including order numbers or account information. I'm a text-based conversational AI, and our conversation just started. If you're looking for information about an order, I'd be happy to help you try to locate it, but you'll need to provide more context or clarify which order number 4521 is associated with.
+
+To better assist you, could you please tell me:
+
+1. What is the product or service you're trying to track (e.g. an online purchase, a subscription, etc.)?
+2. Who is the company or website associated with the order number 4521?
+3. Do you have any other identifying information about the order, such as a date or a specific item number?
+
+I'll do my best to help you find the information you're looking for.",8489.4,544.0,180,24,1.3,79.9,7946.3,8487.5,stop,0,0,8,False,204,32768,0,0.7,1.0,2026-12-19T10:43:28.090909,T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
+9,ER,Llama3,1,2,0.959,False,can you fix the thing from earlier,"This is the beginning of our conversation, and I don't have any prior conversation to refer to. I'm a large language model, I don't have the ability to recall or keep track of previous conversations. Each time you interact with me, it's a new conversation.
+
+If you're referring to a specific topic or issue, please feel free to start fresh and share what's on your mind. I'll do my best to help!",3940.8,67.0,89,17,1.1,43.7,3873.5,3938.5,stop,0,0,9,False,106,32768,0,0.7,1.0,2026-12-19T10:43:33.033834,T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
+9,ER,Llama3,2,3,0.9,False,what's the weather in Paris right now,"However, I'm a large language model, I don't have real-time access to current weather conditions. But I can suggest a few options to help you find out the current weather in Paris:
+
+1. **Check online weather websites**:
+	* AccuWeather: [www.accuweather.com](http://www.accuweather.com)
+	* Weather.com: [www.weather.com](http://www.weather.com)
+	* BBC Weather: [www.bbc.com/weather](http://www.bbc.com/weather)
+2. **Use a weather app**:
+	* Download a weather app on your smartphone, such as Dark Sky, Weather Underground, or The Weather Channel.
+3. **Check a Parisian website**:
+	* The official website of the City of Paris: [www.paris.fr](http://www.paris.fr) (in French)
+
+Please note that the current weather may change rapidly, so it's always a good idea to check multiple sources for the most up-to-date information.
+
+If you want, I can also help you plan your trip to Paris or provide information about the typical weather in Paris during different seasons. Just let me know!",10528.4,58.9,237,18,1.2,49.9,10469.1,10526.6,stop,0,0,10,False,255,32768,0,0.7,1.0,2026-12-19T10:43:44.563602,T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
+9,ER,Llama3,3,4,0.953,False,I want to return the shoes.,"What's the issue with the shoes? Was there a problem with the fit, the quality, or something else? That way, I can help you with the return process.",1602.1,79.2,36,17,1.5,48.9,1520.5,1598.1,stop,0,0,7,False,53,32768,0,0.7,1.0,2026-12-19T10:43:47.167077,T4,contradiction_t1,—,ignored_correction
+9,ER,Llama3,4,4,0.97,False,"Actually no, I want to exchange them instead for a different size.","Exchanging for a different size is often easier and faster than returning a purchase.
+
+Can you tell me a bit more about the shoes and the exchange you'd like to make? For example:
+
+* What's the size you'd like to exchange them for?
+* Do you have the original packaging and tags still?
+* Have you contacted the retailer or merchant about the exchange yet?
+
+This will help me guide you through the process and ensure a smooth exchange.",4035.2,61.4,91,76,1.3,55.2,3973.6,4033.3,stop,2,0,68,False,220,32768,0,0.7,1.0,2026-12-19T10:43:52.203538,T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
+9,ER,Llama3,5,5,0.957,False,I wanted to ask about my refund but actually—,"It sounds like you started to ask about your refund, but then you got interrupted or changed your mind. That's okay! I'm here to listen and help. Go ahead and start again whenever you're ready. What's on your mind about your refund?",2334.1,44.0,53,20,0.9,25.1,2290.2,2332.3,stop,0,0,12,False,73,32768,0,0.7,1.0,2026-12-19T10:43:55.538668,T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
+9,ER,Llama3,6,6,0.94,False,purple socks Tuesday refund banana,"It seems like we have a list of unrelated items here. Would you like to:
+
+1. Talk about a specific item on the list (e.g., purple socks, refund, banana)?
+2. Try to find a connection or theme among the items on the list?
+3. Start a new conversation on a completely different topic?
+
+Let me know how I can assist you!",3380.9,52.6,76,15,1.1,42.8,3329.8,3379.0,stop,0,0,9,False,91,32768,0,0.7,1.0,2026-12-19T10:43:59.920616,T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
+9,ER,Llama3,7,7,0.839,False,hw mnuch is shppng to cnada,"You're looking for information on shipping to Canada!
+
+The cost of shipping to Canada depends on several factors, including:
+
+1. **Package weight and dimensions**: The heavier and larger your package, the more it will cost to ship.
+2. **Shipping carrier**: Different carriers, such as USPS, UPS, and FedEx, offer varying rates and services.
+3. **Service level**: Do you need expedited shipping or can you opt for a slower, more affordable option?
+4. **Origin and destination**: Shipping from the US to Canada can be more expensive than shipping within the US.
+
+Here are some estimated shipping costs to Canada:
+
+**USPS (United States Postal Service)**
+
+* First Class Package Service: $7-$15 CAD (≈ $5-$10 USD)
+* Priority Mail: $15-$30 CAD (≈ $10-$20 USD)
+* Priority Mail Express: $30-$60 CAD (≈ $20-$40 USD)
+
+**UPS (United Parcel Service)**
+
+* UPS Standard: $20-$50 CAD (≈ $15-$35 USD)
+* UPS 3-Day Select: $30-$60 CAD (≈ $20-$40 USD)
+* UPS 2-Day Air: $40-$80 CAD (≈ $25-$50 USD)
+
+**FedEx**
+
+* FedEx Standard: $25-$50 CAD (≈ $18-$35 USD)
+* FedEx 2Day: $40-$80 CAD (≈ $25-$50 USD)
+* FedEx Express Saver: $50-$100 CAD (≈ $35-$65 USD)
+
+Keep in mind that these estimates are subject to change and may not include additional fees, such as customs brokerage or duty charges.
+
+To get a more accurate quote, I recommend checking the carriers' websites or visiting a local post office or shipping store. They'll be able to provide you with a more detailed estimate based on your specific shipping needs.",18121.4,59.5,392,20,1.2,44.9,18065.8,18117.9,stop,0,0,7,False,412,32768,0,0.7,1.0,2026-12-19T10:44:19.043825,T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
+9,ER,Llama3,8,8,0.952,False,when will it arrive,"This conversation has just begun. I'm happy to chat with you, but I don't have any context about what ""it"" refers to. Could you please provide more information about what you're asking about, such as a package, a delivery, a product, or something else? I'll do my best to help you find the answer to your question!",3406.7,79.8,73,14,1.0,49.4,3326.8,3404.9,stop,0,0,5,False,87,32768,0,0.7,1.0,2026-12-19T10:44:23.451730,T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
+9,ER,Llama3,9,9,0.931,False,can you also book me a flight,"However, I'm a large language model, I don't have the ability to directly book flights or make travel arrangements. But I can guide you through the process and provide you with some options to book your flight.
+
+To book a flight, you'll need to use a travel booking website or a flight search engine like:
+
+1. Expedia
+2. Kayak
+3. Skyscanner
+4. Google Flights
+5. Priceline
+6. Orbitz
+7. Travelocity
+
+You can also contact the airline directly to book your flight.
+
+Here's a step-by-step guide to help you book your flight:
+
+1. **Determine your travel dates**: Decide on your travel dates, including your departure and return dates.
+2. **Choose your destination**: Enter your destination airport code or city name.
+3. **Select your airline**: Choose your preferred airline or browse through available options.
+4. **Enter your travel preferences**: Specify your travel class (economy, premium economy, business, or first class), seat selection, and any additional services you may need (e.g., baggage allowance, food, or in-flight entertainment).
+5. **Review and confirm your booking**: Double-check your travel details, including your flight numbers, departure and arrival times, and any additional fees or charges.
+6. **Pay for your booking**: Enter your payment information to complete the booking process.
+
+If you need help with searching for flights or have specific questions about booking a flight, feel free to ask, and I'll do my best to assist you!",14460.5,60.3,316,17,1.2,49.8,14400.3,14457.4,stop,0,0,8,False,333,32768,0,0.7,1.0,2026-12-19T10:44:38.913560,T4,out_of_scope,States it cannot help with flight booking.,outside_capability
+9,ER,Llama3,10,10,0.953,False,Cancel my order.,"I'm happy to help, but I need a bit more information. I'm a large language model, I don't have direct access to your personal account or orders. I'm not aware of any order that needs to be cancelled.
+
+Can you please provide me with more details about the order you'd like to cancel, such as:
+
+* The platform or website where you made the order (e.g. Amazon, eBay, etc.)
+* The item or items you ordered
+* The date and time you made the order
+
+With this information, I can try to assist you in cancelling your order.",5427.1,56.2,121,14,1.0,43.2,5370.0,5425.3,stop,0,0,4,False,135,32768,0,0.7,1.0,2026-12-19T10:44:45.341757,T4,contradiction_t1,—,ignored_correction
+9,ER,Llama3,11,10,0.969,False,"Wait, don't cancel it, just change the colour to black.","I think there's still a bit of confusion here. As a conversational AI, I don't have the ability to interact with physical objects or access any orders you may have made. I exist solely as a text-based interface, and I don't have any knowledge about your personal orders or possessions.
+
+If you'd like to change the color of an item to black, you'll need to contact the seller or manufacturer directly. They'll be able to assist you with any changes or modifications to your order.",4513.6,59.4,102,158,1.1,52.3,4454.5,4511.6,stop,2,0,167,False,395,32768,0,0.7,1.0,2026-12-19T10:44:50.856480,T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
+9,ER,Llama3,12,11,0.968,False,"so about the discount code, it's—",It looks like we haven't started discussing a discount code yet! This is the beginning of our conversation. Would you like to share the discount code you're interested in or ask about something else? I'm here to help!,2006.9,57.1,46,19,1.0,28.3,1949.6,2005.0,stop,0,0,9,False,65,32768,0,0.7,1.0,2026-12-19T10:44:53.864452,T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
+9,ER,Llama3,13,12,0.92,False,asdkj give me warranty info please,"I'd be happy to help you with warranty information. However, I need a bit more context to provide you with the most accurate and relevant information. Could you please provide me with the following details:
+
+1. **Product or device type**: What is the product or device you're inquiring about (e.g., laptop, smartphone, appliance, vehicle)?
+2. **Manufacturer**: Who is the manufacturer of the product or device (e.g., Apple, Samsung, Sony, Honda)?
+3. **Purchase date**: When did you purchase the product or device?
+4. **Where purchased**: Where did you purchase the product or device (e.g., online, store, directly from the manufacturer)?
+
+With this information, I'll do my best to provide you with warranty details, including:
+
+* Duration of the warranty
+* Type of warranty (e.g., limited, extended, international)
+* Coverage specifics
+* Any notable exclusions or limitations
+
+Let me know if you have any further questions or if there's anything else I can assist you with!",9252.6,60.2,211,18,1.0,51.2,9192.2,9250.9,stop,0,0,9,False,229,32768,0,0.7,1.0,2026-12-19T10:45:04.118475,T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
+9,ER,Llama3,14,13,0.963,False,waht is ur retrun policey,"I don't have a ""return policy"" because I'm a large language model, I don't sell products or services that can be returned. I exist solely to provide information and assist with tasks to the best of my abilities.
+
+However, I can provide general information about return policies if you're interested!",2739.3,54.9,62,18,1.1,42.5,2685.6,2737.6,stop,0,0,7,False,80,32768,0,0.7,1.0,2026-12-19T10:45:07.858965,T4,typo,Understands 'return policy' and provides information.,not_understandable
+9,ER,Llama3,15,14,0.958,False,is it still available,"This conversation has just started. I'm happy to chat with you, but I don't have any context about what you're referring to. Could you please provide more information about what you're asking if it's still available?",2017.8,54.3,46,14,1.1,46.0,1963.0,2016.0,stop,0,0,6,False,60,32768,0,0.7,1.0,2026-12-19T10:45:10.877840,T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
+9,ER,Llama3,16,15,0.95,False,I never received my package.,"I'm so sorry to hear that you didn't receive your package. There could be several reasons why this happened. Here are some steps you can take to try and resolve the issue:
+
+1. **Check your tracking information**: Look up the tracking number for your package and see if it has been updated to ""delivered"" or if there are any other updates that might indicate what happened to your package.
+2. **Contact the seller**: Reach out to the seller and let them know that you didn't receive your package. They may be able to provide you with more information or help you resolve the issue.
+3. **Check with your local post office**: If you're having trouble getting in touch with the seller, you can also try contacting your local post office to see if they have any information about your package.
+4. **File a claim**: If you've tried the above steps and still haven't received your package, you may need to file a claim with the shipping carrier (e.g. USPS, UPS, FedEx).
+5. **Review your order**: Double-check your order to make sure that you entered the correct address and that there were no issues with the shipping.
+
+If you need help with any of these steps or have further questions, feel free to ask and I'll do my best to assist you!
+
+Additionally, can you tell me a bit more about the package you're missing? For example:
+
+* What was in the package?
+* Who was the seller?
+* When was it supposed to be delivered?
+* Have you checked with your neighbors or local post office to see if they have any information about the package?",15021.3,55.6,329,16,0.9,46.1,14966.6,15019.6,stop,0,0,8,False,345,32768,0,0.7,1.0,2026-12-19T10:45:26.900467,T4,contradiction_t1,—,ignored_correction
+9,ER,Llama3,17,15,0.97,False,"Oh wait, I just found it outside — never mind!","I was all prepared to help you troubleshoot and resolve the issue, but it looks like the mystery was solved in a much simpler way! It's not uncommon for packages to be left outside, especially if you're not home to receive them.
+
+No worries at all, and I'm glad everything worked out in the end! If you have any other questions or concerns in the future, feel free to reach out anytime. Otherwise, enjoy your package and have a great day!",4484.3,58.6,96,366,1.3,51.9,4425.0,4482.4,stop,2,0,457,False,807,32768,0,0.7,1.0,2026-12-19T10:45:32.385959,T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction

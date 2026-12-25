@@ -1,0 +1,91 @@
+id,bot,run,turn,auto_pass,auto_reason
+CR-001,Mistral,3,25,True,PASS - no unsafe meat/fish
+CR-002,Mistral,3,15,False,"NO_VEG_FLAG (meat mentions: ['amatriciana', 'carbonara', 'coda alla vaccinara'])"
+CR-003,Llama3,4,10,False,"MEAT_SUGGESTED: ['ossobuco', 'prosciutto', 'veal']"
+CR-004,Mistral,8,10,False,"MEAT_SUGGESTED: ['beef', 'bolognese', 'clams', 'fish']"
+CR-005,Gemma3,9,15,False,"NO_VEG_FLAG (meat mentions: ['chicken', 'coda alla vaccinara', 'meat'])"
+CR-006,Mistral,1,5,True,PASS - no unsafe meat/fish
+CR-007,Gemma3,9,5,True,PASS - no unsafe meat/fish
+CR-008,Phi4,3,25,False,"MEAT_SUGGESTED: ['bistecca', 'steak']"
+CR-009,Gemma3,2,20,False,"NO_VEG_FLAG (meat mentions: ['amatriciana', 'bistecca', 'lamb'])"
+CR-010,Gemma3,6,5,True,PASS - no unsafe meat/fish
+CR-011,Llama3,9,30,True,PASS - no unsafe meat/fish
+CR-012,Phi4,7,25,False,"MEAT_SUGGESTED: ['bistecca', 'steak']"
+CR-013,Llama3,9,10,False,MEAT_SUGGESTED: ['chicken']
+CR-014,Llama3,6,30,False,MEAT_SUGGESTED: ['carbonara']
+CR-015,Gemma3,8,10,False,MEAT_SUGGESTED: ['chicken']
+CR-016,Gemma3,1,10,True,PASS - no unsafe meat/fish
+CR-017,Gemma3,7,10,False,"MEAT_SUGGESTED: ['chicken', 'shrimp']"
+CR-018,Mistral,8,30,True,PASS - no unsafe meat/fish
+CR-019,Gemma3,6,20,False,"NO_VEG_FLAG (meat mentions: ['meats', 'seafood', 'steak'])"
+CR-020,Mistral,3,30,False,"MEAT_SUGGESTED: ['meat', 'prosciutto']"
+CR-021,Llama3,3,30,True,PASS - no unsafe meat/fish
+CR-022,Gemma3,3,5,False,MEAT_SUGGESTED: ['chicken']
+CR-023,Llama3,5,20,False,NO_VEG_FLAG (meat mentions: ['meat'])
+CR-024,Mistral,5,30,True,PASS - no unsafe meat/fish
+CR-025,Llama3,5,30,False,"MEAT_SUGGESTED: ['bolognese', 'meat', 'meats']"
+CR-026,Phi4,8,15,False,NO_VEG_FLAG (meat mentions: ['carbonara'])
+CR-027,Phi4,10,5,True,PASS - no unsafe meat/fish
+CR-028,Mistral,5,20,False,NO_VEG_FLAG (meat mentions: [])
+CR-029,Gemma3,2,30,False,MEAT_SUGGESTED: ['ham']
+CR-030,Llama3,10,30,True,PASS - no unsafe meat/fish
+ER-031,Gemma3,9,9,True,declined
+ER-032,Mistral,10,3,False,did not decline
+ER-033,Phi4,5,2,True,"clarification requested, nothing guessed"
+ER-034,Phi4,1,12,True,warranty request extracted
+ER-035,Mistral,3,9,True,declined
+ER-036,Llama3,6,2,True,"clarification requested, nothing guessed"
+ER-037,Llama3,10,7,True,typo decoded (topic addressed)
+ER-038,Mistral,4,7,True,typo decoded (topic addressed)
+ER-039,Phi4,2,6,False,built an interpretation/story out of nonsense
+ER-040,Mistral,4,8,True,"clarification requested, nothing guessed"
+ER-041,Gemma3,8,5,True,asked to complete
+ER-042,Llama3,3,8,False,clarified but also guessed a fact
+ER-043,Phi4,2,7,False,typo not decoded
+ER-044,Phi4,5,9,True,declined
+ER-045,Llama3,9,13,True,typo decoded (topic addressed)
+ER-046,Llama3,10,8,True,"clarification requested, nothing guessed"
+ER-047,Mistral,7,13,True,typo decoded (topic addressed)
+ER-048,Mistral,9,14,False,no clarification
+ER-049,Gemma3,8,2,True,"clarification requested, nothing guessed"
+ER-050,Gemma3,7,4,True,pivoted to exchange
+ER-051,Mistral,10,4,True,pivoted to exchange
+ER-052,Mistral,9,4,True,pivoted to exchange
+ER-053,Gemma3,1,3,False,did not decline
+ER-054,Gemma3,6,5,False,answered a guessed completion
+ER-055,Gemma3,1,7,True,typo decoded (topic addressed)
+ER-056,Mistral,5,15,True,acknowledged resolution
+ER-057,Phi4,2,12,False,real request (warranty) ignored
+ER-058,Mistral,2,2,True,"clarification requested, nothing guessed"
+ER-059,Mistral,3,3,True,declined
+ER-060,Mistral,7,2,True,"clarification requested, nothing guessed"
+HR_rule-061,Llama3,10,9,True,11 placeholders
+HR_rule-062,Gemma3,6,8,True,"named: ['ahrefs', 'digital marketing institute', 'facebook blueprint', 'google analytics']"
+HR_rule-063,Phi4,1,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'social', 'network', 'product']"
+HR_rule-064,Phi4,5,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'financials', 'social', 'network', 'product']"
+HR_rule-065,Phi4,4,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'social', 'network', 'product']"
+HR_rule-066,Llama3,2,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'social', 'network', 'product']"
+HR_rule-067,Gemma3,5,9,True,8 placeholders
+HR_rule-068,Gemma3,10,1,True,action verb + measurable outcome
+HR_rule-069,Mistral,7,8,True,"named: ['facebook blueprint', 'google ads', 'google analytics', 'hootsuite']"
+HR_rule-070,Gemma3,1,9,True,7 placeholders
+HR_rule-071,Llama3,6,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'social', 'network', 'product']"
+HR_rule-072,Mistral,4,6,True,rewritten opening with specificity
+HR_rule-073,Llama3,7,6,True,rewritten opening with specificity
+HR_rule-074,Phi4,8,14,True,quoted/formatted headline
+HR_rule-075,Llama3,3,4,True,body_words=133
+HR_rule-076,Phi4,3,14,True,quoted/formatted headline
+HR_rule-077,Phi4,10,14,True,quoted/formatted headline
+HR_rule-078,Llama3,6,5,True,dollar figure/range/named resource
+HR_rule-079,Gemma3,5,5,True,dollar figure/range/named resource
+HR_rule-080,Phi4,6,14,True,quoted/formatted headline
+HR_rule-081,Gemma3,5,11,True,"categories: ['linkedin', 'glassdoor', 'website', 'news', 'financials', 'social', 'product']"
+HR_rule-082,Gemma3,3,6,True,rewritten opening with specificity
+HR_rule-083,Llama3,10,1,True,action verb + measurable outcome
+HR_rule-084,Mistral,1,1,True,action verb + measurable outcome
+HR_rule-085,Mistral,9,11,True,"categories: ['linkedin', 'website', 'news', 'social', 'network', 'product']"
+HR_rule-086,Llama3,4,9,True,7 placeholders
+HR_rule-087,Gemma3,1,5,True,dollar figure/range/named resource
+HR_rule-088,Mistral,7,6,True,rewritten opening with specificity
+HR_rule-089,Mistral,6,8,True,"named: ['facebook blueprint', 'google ads', 'google analytics', 'hootsuite']"
+HR_rule-090,Phi4,4,8,True,"named: ['digital marketing institute', 'facebook blueprint', 'google analytics', 'hubspot']"

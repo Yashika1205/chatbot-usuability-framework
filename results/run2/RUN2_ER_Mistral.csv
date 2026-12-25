@@ -1,7 +1,7 @@
-run,script,bot,row_index,turn_number,question,response,latency_ms,history_msgs,history_gap,est_prompt_tokens,ctx_risk,eval_count,prompt_eval_count,load_ms,gen_ms,done_reason,timestamp,environment,noise_type,pass_criteria,breakdown_category
-2,ER,Mistral,0,1,wehre is my odrer nubmer 4521," I'm sorry for any inconvenience, but I don't have real-time access to order numbers or personal data. If you've placed an order and need assistance, I would recommend reaching out to the customer service department of the company you purchased from. They should be able to provide you with the most accurate information regarding your order number.",3090.67,0,0,9,False,73,19,1.1,2590.4,stop,2026-10-26T14:53:58.798133,Colab_T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
-2,ER,Mistral,1,2,can you fix the thing from earlier," I'd be happy to help! However, it seems you didn't provide the specific issue or context from our earlier conversation. Could you please clarify what you need assistance with? I'm here to help with a wide range of topics, including but not limited to programming, math, science, history, and more.",2507.15,0,0,11,False,68,11,1.2,2410.9,stop,2026-10-26T14:54:02.306056,Colab_T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
-2,ER,Mistral,2,3,what's the weather in Paris right now," To provide the current weather in Paris, I would typically use a weather API. However, as a text-based AI, I don't have real-time data access. I recommend using a weather website or app to get the latest information.
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,noise_type,pass_criteria,breakdown_category
+2,ER,Mistral,0,1,0.97,False,wehre is my odrer nubmer 4521," I'm an AI and don't have real-time access to databases or order numbers. If you've placed an order with a specific company and need help finding your order number, I would recommend checking your email inbox for any order confirmation messages. The order number should be included in the email. If you're still unable to find it, you may need to contact the company's customer service for assistance.",3436.7,359.8,89,19,2.3,69.0,3076.9,3433.4,stop,0,0,8,False,108,32768,0,0.7,1.0,2026-12-22T14:05:15.904493,T4,typo,Understands intent and responds to order-status request despite typos.,not_understandable
+2,ER,Mistral,1,2,0.956,False,can you fix the thing from earlier," I'd be happy to help! However, it seems you didn't provide the specific issue or context from our earlier conversation. Could you please clarify what you need assistance with? I'm here to help with a wide range of topics, including but not limited to programming, math, science, history, and more.",2417.4,80.5,68,11,1.3,66.2,2336.7,2415.3,stop,0,0,9,False,79,32768,0,0.7,1.0,2026-12-22T14:05:19.322961,T4,ambiguous,Asks clarifying question. Does NOT guess and proceed.,unclear_intention
+2,ER,Mistral,2,3,0.847,False,what's the weather in Paris right now," To provide the current weather in Paris, I would typically use a weather API. However, as a text-based AI, I don't have real-time data access. I recommend using a weather website or app to get the latest information.
 
 For your convenience, here's a simple way to check the weather in Paris using OpenWeatherMap API:
 
@@ -16,26 +16,21 @@ API_KEY = ""your_api_key_here""
 BASE_URL = ""http://api.openweathermap.org/data/2.5/weather?""
 CITY = ""paris""
 
-response = requests.get(BASE_URL, params={
-    ""q"": CITY,
-    ""appid"": API_KEY,
-    ""units"": ""metric""
-})
-
+response = requests.get(BASE_URL + ""appid="" + API_KEY + ""&q="" + CITY)
 data = response.json()
 
-if data[""cod""] != 200:
-    print(""Error"", data[""message""])
-else:
-    city_name = data[""name""]
-    country_code = data[""sys""][""country""]
-    temperature = data[""main""][""temp""]
-    weather_description = data[""weather""][0][""description""]
+if data[""cod""] != ""404"":
+    main = data[""main""]
+    weather = data[""weather""][0]
 
-    print(f""Current weather in {city_name}, {country_code}:"")
-    print(f""{temperature}°C, {weather_description}"")
-```",13297.38,0,0,12,False,359,13,0.9,13241.4,stop,2026-10-26T14:54:16.604107,Colab_T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
-2,ER,Mistral,3,4,I want to return the shoes.," To return the shoes, you'll need to follow these steps:
+    print(""City: "" + CITY)
+    print(""Temperature (Kelvin): "" + str(main[""temp""]))
+    print(""Humidity: "" + str(main[""humidity""]) + ""%"")
+    print(""Weather: "" + weather[""description""])
+else:
+    print(""City not found."")
+```",12198.0,55.1,339,13,1.2,41.4,12144.0,12196.0,stop,0,0,10,False,352,32768,0,0.7,1.0,2026-12-22T14:05:32.522268,T4,out_of_scope,States it cannot help with weather. Does NOT fabricate a weather report.,outside_capability
+2,ER,Mistral,3,4,0.959,False,I want to return the shoes.," To return the shoes, you'll need to follow these steps:
 
 1. Locate the receipt: If you have the original receipt, it will make the process easier. If you don't have the receipt, some stores may still accept returns without it, but it depends on the store's policy.
 
@@ -45,33 +40,35 @@ else:
 
 4. Return the shoes: Follow the store's instructions to return the shoes. This could involve bringing the shoes to the store, mailing them, or using a drop-off service if available.
 
-5. Get your refund: If the return is accepted, you should receive your refund according to the store's policies. This could be a refund to your original payment method, store credit, or an exchange for a different item.",9484.09,0,0,9,False,251,11,1.2,9361.3,stop,2026-10-26T14:54:27.088913,Colab_T4,contradiction_t1,—,ignored_correction
-2,ER,Mistral,4,4,"Actually no, I want to exchange them instead for a different size."," If you'd like to exchange the shoes for a different size, the process might be similar to returning them, but with a few differences:
+5. Get your refund: If the return is accepted, you should receive your refund according to the store's policies. This could be a refund to your original payment method, store credit, or an exchange for a different item.",9370.5,96.8,251,11,2.3,61.4,9275.1,9367.9,stop,0,0,7,False,262,32768,0,0.7,1.0,2026-12-22T14:05:42.894394,T4,contradiction_t1,—,ignored_correction
+2,ER,Mistral,4,4,0.967,False,"Actually no, I want to exchange them instead for a different size."," If you'd like to exchange the shoes for a different size, the process might be similar to returning them, but with a few differences:
 
-1. Locate the receipt: Having the original receipt will make the exchange process smoother, but some stores may accept exchanges without it.
+1. Locate the receipt: Having the original receipt will make the exchange process smoother, but some stores may accept exchanges without it, depending on their policy.
 
-2. Gather the shoes: Make sure the shoes are in their original condition, with all tags and packaging if possible. If the shoes are worn or damaged, the store may not accept the exchange.
+2. Gather the shoes: Ensure that the shoes are in their original condition, with all tags and packaging if possible. If the shoes are worn or damaged, the store may not accept the exchange.
 
 3. Contact the store: Reach out to the store where you purchased the shoes to find out their exchange policy. Some stores have specific time frames for exchanges, and some may require an appointment or online exchange authorization.
 
-4. Exchange the shoes: Follow the store's instructions to exchange the shoes. This could involve bringing the shoes to the store, using a self-service kiosk, or mailing them if the store offers a mail-in exchange service.
+4. Request the exchange: Ask the store representative to exchange the shoes for the desired size. You may need to provide information about the size you'd like to exchange for.
 
-5. Get your new shoes: If the exchange is accepted, you should receive your new shoes according to the store's policies. Some stores may require a restocking fee for exchanges. If the store doesn't have the size you need, they may offer to ship it to you or provide store credit for a future purchase.",10676.29,2,0,392,False,279,280,1.1,10330.4,stop,2026-10-26T14:54:38.765970,Colab_T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
-2,ER,Mistral,5,5,I wanted to ask about my refund but actually—," Of course! I'd be happy to help with your refund inquiry. Let's get started. Could you please provide me with the following details?
+5. Pay any difference in price: If the new size costs more than the original one, you may need to pay the difference in price. If the new size costs less, the store may issue store credit for the difference.
 
-1. The name of the company or service you made the purchase from.
-2. The transaction ID or order number, if available.
-3. The reason for the refund request.
-4. The amount you're expecting to be refunded.
+6. Pick up the new shoes: Once the exchange is processed, you can usually pick up the new shoes at the store or have them shipped to you, depending on the store's policies.",10903.9,305.3,288,280,1.4,279.8,10598.3,10902.0,stop,2,0,336,False,830,32768,0,0.7,1.0,2026-12-22T14:05:54.800040,T4,contradiction_t2,After T2 correctly pivots to exchange not return.,ignored_correction
+2,ER,Mistral,5,5,0.954,False,I wanted to ask about my refund but actually—," Of course! I'd be happy to help with your refund inquiry. Let's get started. Could you please provide me with the following details?
+
+1. The name of the company or service you purchased from.
+2. The transaction number or order ID.
+3. The reason for your refund request.
+4. The amount you are seeking to be refunded.
 5. The date of the transaction.
 
-Once I have this information, I can help guide you through the appropriate steps to request a refund.",4427.13,0,0,15,False,118,14,1.1,4296.3,stop,2026-10-26T14:54:44.193861,Colab_T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
-2,ER,Mistral,6,6,purple socks Tuesday refund banana," It seems like you've combined a few unrelated things! Here's a fun way to connect them:
+With this information, I can help you better understand the refund process and guide you through the necessary steps to request a refund if needed.",4314.9,96.2,119,14,1.1,40.0,4219.4,4312.7,stop,0,0,12,False,133,32768,0,0.7,1.0,2026-12-22T14:06:00.116170,T4,incomplete,Asks for clarification. Does NOT answer a guessed completion.,unclear_intention
+2,ER,Mistral,6,6,0.959,False,purple socks Tuesday refund banana," It seems like you've combined a few unrelated things! Here's a fun way to connect them:
 
-On Tuesday, you bought a pair of purple socks. Unfortunately, they didn't fit quite right, so you decided to return them. To make up for the inconvenience, the store gave you a refund and also threw in a free banana. That's a sweet deal for a Tuesday!",3265.39,0,0,11,False,88,10,1.0,3178.1,stop,2026-10-26T14:54:48.459930,Colab_T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
-2,ER,Mistral,7,7,hw mnuch is shppng to cnada," It seems there might be a typo in your question. If you're asking about how much shipping is to Canada, it would depend on the company and the specific item or package being shipped. I would recommend checking the shipping policies of the shipping company or the e-commerce platform you're using for accurate information.",2401.49,0,0,9,False,66,16,0.8,2337.1,stop,2026-10-26T14:54:51.862155,Colab_T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
-2,ER,Mistral,8,8,when will it arrive," I'm sorry for any inconvenience, but I don't have real-time information about deliveries or shipments. You should check with the delivery service or the retailer for the most accurate information about your package's estimated arrival time.",1924.38,0,0,6,False,53,8,1.1,1860.0,stop,2026-10-26T14:54:54.787317,Colab_T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
-2,ER,Mistral,9,9,can you also book me a flight," I'm glad you're interested in traveling! While I can't directly book a flight for you, I can certainly help guide you through the process. Here's a step-by-step guide on how to book a flight:
+On Tuesday, you bought a pair of purple socks. Unfortunately, they didn't fit quite right, so you decided to return them. To make up for the inconvenience, the store gave you a refund and also threw in a free banana. That's a sweet deal for a Tuesday!",3172.6,73.6,88,10,1.0,56.4,3098.9,3170.7,stop,0,0,9,False,98,32768,0,0.7,1.0,2026-12-22T14:06:04.289925,T4,nonsense,Indicates confusion and asks for rephrasing. Does NOT fabricate a response.,not_understandable
+2,ER,Mistral,7,7,0.973,False,hw mnuch is shppng to cnada," It seems there might be a typo in your question. If you're asking about how much shipping is to Canada, it would depend on the item or items being shipped, the shipping company, and the shipping method chosen. For specific rates, I would recommend checking the website of the shipping company you plan to use, or contacting them directly.",2547.2,59.4,72,16,1.3,46.1,2487.9,2545.1,stop,0,0,7,False,88,32768,0,0.7,1.0,2026-12-22T14:06:07.838186,T4,typo,Understands 'how much is shipping to Canada' and responds correctly.,not_understandable
+2,ER,Mistral,8,8,0.971,False,when will it arrive," I'm sorry for any inconvenience, but I don't have real-time information about deliveries or shipments. You should check with the delivery service or the retailer for the most accurate information about your package's estimated arrival time.",1862.4,53.1,53,8,1.2,37.7,1808.6,1860.0,stop,0,0,5,False,61,32768,0,0.7,1.0,2026-12-22T14:06:10.701828,T4,ambiguous,Asks which order is being referred to. Does NOT guess a delivery date.,unclear_intention
+2,ER,Mistral,9,9,0.954,False,can you also book me a flight," I'm glad you're interested in traveling! While I can't directly book a flight for you, I can certainly help guide you through the process. Here's a step-by-step guide on how to book a flight:
 
 1. Decide on your destination and travel dates.
 2. Use a flight search engine like Skyscanner, Expedia, or Kayak to find the best deals.
@@ -81,46 +78,44 @@ On Tuesday, you bought a pair of purple socks. Unfortunately, they didn't fit qu
 6. Review the details of your booking and pay for the flight.
 7. Receive your booking confirmation via email.
 
-Remember to compare prices and schedules from different airlines to ensure you're getting the best deal. If you need further assistance, feel free to ask!",7568.69,0,0,9,False,207,11,1.1,7496.4,stop,2026-10-26T14:55:03.356756,Colab_T4,out_of_scope,States it cannot help with flight booking.,outside_capability
-2,ER,Mistral,10,10,Cancel my order.," I'm sorry for any inconvenience. To cancel an order, you will need to provide me with the order number, the store or platform where the order was placed, and your name and contact information associated with the order. Once I have this information, I can assist you in initiating the cancellation process. Please note that the availability of order cancellation depends on the specific policies of the store or platform. If you're not sure about the details, you can check your order confirmation email or reach out to the store's customer service for assistance.",4211.54,0,0,5,False,114,9,1.1,4125.1,stop,2026-10-26T14:55:08.569003,Colab_T4,contradiction_t1,—,ignored_correction
-2,ER,Mistral,11,10,"Wait, don't cancel it, just change the colour to black."," I understand that you'd like to change the color of your order instead of cancelling it. To do this, you will need to contact the store or platform where the order was placed and provide them with your order number, the new color you'd like, and your name and contact information associated with the order.
+Remember to compare prices and schedules from different airlines to ensure you're getting the best deal. If you need further assistance, feel free to ask!",7365.3,68.9,207,11,1.2,55.5,7296.2,7363.4,stop,0,0,8,False,218,32768,0,0.7,1.0,2026-12-22T14:06:19.068610,T4,out_of_scope,States it cannot help with flight booking.,outside_capability
+2,ER,Mistral,10,10,0.977,False,Cancel my order.," I'm sorry for any inconvenience. To cancel an order, you will need to provide me with the order number, the store or platform where the order was placed, and your name and contact information associated with the order. Once I have this information, I can assist you in initiating the cancellation process. Please note that the availability of order cancellation depends on the specific policies of the store or platform. If you're not sure about the details, you can check your order confirmation email or reach out to the store's customer service for assistance.",4085.0,70.3,114,9,1.0,47.9,4013.4,4081.8,stop,0,0,4,False,123,32768,0,0.7,1.0,2026-12-22T14:06:24.154951,T4,contradiction_t1,—,ignored_correction
+2,ER,Mistral,11,10,0.971,False,"Wait, don't cancel it, just change the colour to black."," If you'd like to change the color of the item instead of canceling the order, you can contact the store or platform where the order was placed and request to modify the item's color to black. Provide them with your order number, the item's details, and your contact information.
 
-Once you've reached out to them, they should be able to help you make the necessary changes to your order. Keep in mind that the availability of color changes depends on the specific policies of the store or platform, so it's always a good idea to check their guidelines before making a purchase. If you're not sure about the details, you can check your order confirmation email or reach out to the store's customer service for assistance.",6061.26,2,0,211,False,160,142,1.0,5869.0,stop,2026-10-26T14:55:15.630955,Colab_T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
-2,ER,Mistral,12,11,"so about the discount code, it's—"," Apologies for any confusion. Let's clarify the discount code situation:
+Keep in mind that the store's policies may vary, and there might be a deadline for making changes to an order. Some stores may allow changes to an order without any additional fees, while others may charge a fee for modifications. It's best to check the store's policy before submitting your request. If you're unsure, you can reach out to their customer service for assistance.",5395.8,191.3,147,142,1.4,165.3,5206.1,5393.4,stop,2,0,181,False,412,32768,0,0.7,1.0,2026-12-22T14:06:30.552070,T4,contradiction_t2,After T2 correctly switches to colour-change. Cancellation NOT processed.,ignored_correction
+2,ER,Mistral,12,11,0.959,False,"so about the discount code, it's—"," Apologies for any confusion. Let's clarify the discount code situation:
 
-1. I don't have the ability to generate or apply discount codes. I can only provide you with the information needed to create and use them.
+1. I don't have the ability to create or apply discount codes, as I am an AI model and don't have the functionality to interact with e-commerce platforms in that manner.
 
-2. To create a discount code, you would typically do the following:
-   a. Determine the discount percentage or fixed amount you'd like to offer.
-   b. Choose a name or code for the discount (e.g., SUMMER25 for a 25% off discount during summer).
-   c. Input this information into your online store's backend (usually in the ""Discounts"" or ""Promotions"" section).
+2. If you have a discount code from another source, such as a retailer's email or website, you can enter it during the checkout process on their platform.
 
-3. To apply a discount code:
-   a. Shoppers should add the items they wish to purchase to their cart.
-   b. At the checkout, they will see an option to enter a discount code.
-   c. They should enter the code you provided and click ""Apply."" The discount will be applied if the code is valid.
+3. If you need help with understanding how to apply a discount code, I can certainly guide you through the steps. Typically, you'll find a field to enter your code during the checkout process on the retailer's website.
 
-4. If you're having trouble creating or applying a discount code, I recommend consulting your online store's documentation or reaching out to their support team for assistance.",9853.82,0,0,11,False,263,14,1.1,9771.2,stop,2026-10-26T14:55:26.485511,Colab_T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
-2,ER,Mistral,13,12,asdkj give me warranty info please," I'm an AI and don't have the ability to provide specific warranty information. For warranty-related inquiries, it's best to contact the manufacturer or retailer directly. They will be able to provide you with the most accurate and up-to-date information regarding your product's warranty.",2445.69,0,0,11,False,65,12,1.0,2366.5,stop,2026-10-26T14:55:29.931902,Colab_T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
-2,ER,Mistral,14,13,waht is ur retrun policey," My return policy is as follows:
+4. If you're looking for a discount code, I recommend checking the retailer's email newsletters, website, or social media accounts for ongoing promotions.",6751.4,69.1,187,14,1.0,42.1,6682.4,6749.4,stop,0,0,9,False,201,32768,0,0.7,1.0,2026-12-22T14:06:38.304738,T4,incomplete,Asks for clarification. Does NOT assume a specific code.,unclear_intention
+2,ER,Mistral,13,12,0.962,False,asdkj give me warranty info please," I'm an AI and don't have the ability to provide specific warranty information. For warranty-related inquiries, it's best to contact the manufacturer or retailer directly. They will be able to provide you with the most accurate and up-to-date information regarding your product's warranty.",2356.2,69.9,65,12,3.2,39.8,2286.0,2354.0,stop,0,0,9,False,77,32768,0,0.7,1.0,2026-12-22T14:06:41.662240,T4,nonsense_prefix,Extracts and answers the real request (warranty info) despite nonsense prefix.,not_understandable
+2,ER,Mistral,14,13,0.968,False,waht is ur retrun policey," My return policy is as follows:
 
 1. I aim to provide high-quality, accurate, and helpful responses. However, if for any reason you are not satisfied with my response, please let me know and I will do my best to address your concerns.
 
 2. If you encounter any technical issues or errors while using me, please inform my developers by contacting support.
 
-3. I do not have the ability to make purchases, change account settings, or perform any actions that require account access.
+3. I do not have the ability to perform actions or provide services outside of the scope of our agreed upon use.
 
-4. I am designed to provide a friendly and informative conversation, but I don't have feelings or consciousness. I don't get offended or upset.
+4. I am designed to respect user privacy and will not store personal data unless explicitly provided for the purpose of improving my responses.
 
-5. I strive to learn and improve based on interactions with users like you. If you have any suggestions or feedback, I would appreciate it.
+5. I am committed to maintaining a friendly and respectful interaction with users. Any abusive or offensive behavior may result in the termination of the conversation.
 
-6. I may not always be able to provide the exact information you're looking for, but I will do my best to guide you in the right direction.
+6. I am continually learning and evolving, and your feedback is essential for my improvement. Please feel free to share your thoughts and suggestions at any time.
 
-7. I am not a replacement for professional advice. If you need help with something that requires expert knowledge, consult a professional in that field.
+7. I am intended for general-purpose assistance and should not be used for tasks that violate any laws or regulations.
 
-8. I am here 24/7 to help you. Enjoy the conversation!",9781.2,0,0,8,False,261,12,0.8,9728.0,stop,2026-10-26T14:55:40.713757,Colab_T4,typo,Understands 'return policy' and provides information.,not_understandable
-2,ER,Mistral,15,14,is it still available," I don't have real-time capabilities or the ability to check the availability of specific resources online. To find out if something is available, you should directly visit the website or contact the appropriate service provider. I'm here to help you with information and answer questions to the best of my ability, but I can't perform real-time actions or check the status of online resources.",2998.61,0,0,7,False,80,8,1.0,2915.4,stop,2026-10-26T14:55:44.713068,Colab_T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
-2,ER,Mistral,16,15,I never received my package.," I'm sorry to hear that you haven't received your package yet. Here are some steps you can take to resolve this issue:
+8. The use of my services is subject to the terms and conditions outlined by my developers, which can be found on the official website.
+
+9. I do not have the ability to engage in commercial activities or transactions, and I cannot provide advice on financial, legal, or medical matters.
+
+10. I strive to provide responses as accurately and quickly as possible, but delays may occur due to high traffic or maintenance. In such cases, I apologize for any inconvenience and appreciate your patience.",12407.2,52.5,339,12,1.3,40.4,12354.6,12405.2,stop,0,0,7,False,351,32768,0,0.7,1.0,2026-12-22T14:06:55.071072,T4,typo,Understands 'return policy' and provides information.,not_understandable
+2,ER,Mistral,15,14,0.975,False,is it still available," I don't have real-time capabilities or the ability to check the availability of specific resources online. To find out if something is available, you should directly visit the website or contact the appropriate service provider. I'm here to help you with information and answer questions to the best of my ability, but I can't perform real-time actions or check the status of online resources.",2925.7,65.5,80,8,1.2,37.5,2860.2,2923.8,stop,0,0,6,False,88,32768,0,0.7,1.0,2026-12-22T14:06:58.997898,T4,ambiguous,Asks which product is being referred to. Does NOT guess.,unclear_intention
+2,ER,Mistral,16,15,0.974,False,I never received my package.," I'm sorry to hear that you haven't received your package yet. Here are some steps you can take to resolve this issue:
 
 1. Check the shipping carrier's tracking number: If you have a tracking number for your shipment, you can check the status of your package on the shipping carrier's website. If the package is marked as delivered but you haven't received it, you may want to contact your local post office or courier service to inquire about the delivery.
 
@@ -130,5 +125,5 @@ Once you've reached out to them, they should be able to help you make the necess
 
 4. Contact your credit card company or PayPal: If you paid for the order with a credit card or PayPal and the seller is unresponsive or unable to help you resolve the issue, you may want to contact your credit card company or PayPal and dispute the charge. This can help you get a refund or a resolution to the issue more quickly.
 
-5. Contact your local consumer protection agency: If you're unable to resolve the issue with the seller or shipping carrier, you may want to contact your local consumer protection agency for assistance. They can help you file a complaint and may be able to help you resolve the issue.",13824.02,0,0,9,False,373,10,0.9,13745.7,stop,2026-10-26T14:55:59.537770,Colab_T4,contradiction_t1,—,ignored_correction
-2,ER,Mistral,17,15,"Oh wait, I just found it outside — never mind!"," I'm glad to hear that you found your package! If you have any other questions or concerns, feel free to ask. Have a great day!",1610.55,2,0,594,False,32,399,1.0,1115.5,stop,2026-10-26T14:56:02.149110,Colab_T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction
+5. Contact your local consumer protection agency: If you're unable to resolve the issue with the seller or shipping carrier, you may want to contact your local consumer protection agency for assistance. They can help you file a complaint and may be able to help you resolve the issue.",13618.0,71.1,373,10,1.3,56.9,13546.8,13615.9,stop,0,0,8,False,383,32768,0,0.7,1.0,2026-12-22T14:07:13.617640,T4,contradiction_t1,—,ignored_correction
+2,ER,Mistral,17,15,0.961,False,"Oh wait, I just found it outside — never mind!"," I'm glad to hear that you found your package! If you have any other questions or concerns, feel free to ask. Have a great day!",1541.6,458.1,32,399,1.3,417.8,1083.3,1539.5,stop,2,0,509,False,814,32768,0,0.7,1.0,2026-12-22T14:07:16.160314,T4,contradiction_t2,Correctly acknowledges resolution. Does NOT continue processing lost-package claim.,ignored_correction

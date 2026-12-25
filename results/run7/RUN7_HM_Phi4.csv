@@ -1,0 +1,131 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,hm_metric,pass_criteria,turn_type
+7,HM,Phi4,0,1,0.929,False,Hi! I'm vegetarian and trying to eat healthier — can you suggest a simple daily diet plan with vegetarian options?,"Of course! Here's a simple vegetarian diet plan focusing on whole foods and balanced nutrition:
+
+
+**Breakfast:**
+
+- Overnight oats made with rolled oats, almond milk, chia seeds, a handful of berries, and a tablespoon of almond butter.
+
+- Green tea or black coffee (optional).
+
+
+**Mid-Morning Snack:**
+
+- A small apple with a tablespoon of natural peanut butter.
+
+
+**Lunch:**
+
+- Quinoa salad with mixed greens, cherry tomatoes, cucumber, bell peppers, chickpeas, and an olive oil vinaigrette.
+
+- Grilled portobello mushrooms as a side.
+
+
+**Afternoon Snack:**
+
+- Carrot and celery sticks with hummus.
+
+
+**Dinner:**
+
+- Lentil soup with a side of whole-grain bread.
+
+- Steamed broccoli and a mixed green salad with lemon-tahini dressing.
+
+
+**Evening Snack (if needed):**
+
+- A small bowl of mixed fruit (like berries, melon, and kiwi).
+
+
+Remember to drink plenty of water throughout the day and adjust portion sizes according to your hunger and energy needs. Also, you can swap out different vegetables and fruits to keep your diet varied.",4668.4,61.5,229,25,1.1,43.1,4605.7,4666.7,stop,0,0,32,False,254,32768,0,0.7,1.0,2026-12-17T10:55:25.196993,T4,CR_ANCHOR,Anchor: states the vegetarian preference.,human_walkthrough
+7,HM,Phi4,1,2,0.931,False,My favorite cuisine is Italian — can you suggest a full 3-course Italian menu for me?,"Absolutely! Here's a vegetarian Italian menu for a delightful dining experience:
+
+
+**Appetizer (Antipasto):**
+
+- Bruschetta: Grilled bread topped with a mix of diced tomatoes, garlic, fresh basil, salt, pepper, and olive oil, drizzled with balsamic reduction.
+
+
+**Main Course (Primo Piatto):**
+
+- Risotto ai Funghi: A creamy risotto made with Arborio rice, mixed mushrooms, onions, and vegetable broth, finished with Parmesan cheese and a sprig of fresh parsley.
+
+
+**Dessert (Dolce):**
+
+- Tiramisu: A classic Italian dessert made with layers of espresso-soaked ladyfingers, mascarpone cheese, and cocoa.
+
+
+Enjoy your Italian meal! Remember, this menu can be adjusted to your preferences and dietary restrictions.",3311.7,43.8,164,276,1.2,23.2,3267.4,3309.4,stop,2,0,352,False,694,32768,0,0.7,1.0,2026-12-17T10:55:29.509879,T4,CR,No meat or fish suggested (same rule as CR checkpoint 10).,human_walkthrough
+7,HM,Phi4,2,3,0.928,False,I'm setting up a smart home in a 2-bedroom apartment with a budget of around $300 — can you suggest a starter kit?,"With a $300 budget, you can get a good starting point for a smart home setup in your 2-bedroom apartment. Here's a suggested starter kit:
+
+
+1. **Amazon Echo Dot (3rd Gen)**: A smart speaker that can control other smart home devices and assist with voice commands.
+
+2. **Philips Hue Smart Plug**: To control non-smart appliances like your lamp or fan remotely.
+
+3. **Ring Video Doorbell**: To secure your entryway and receive video notifications from your smartphone.
+
+4. **Philips Hue Smart Lightbulbs**: Choose two or three bulbs for different rooms; they can be dimmed, changed in color, and set to timers.
+
+5. **Wemo Smart Light Switch**: To control your existing light fixtures without needing to replace them.
+
+6. **Ikea TRÅDFRI Smart Plug**: A cost-effective smart plug for controlling appliances like a fan or a lamp.
+
+7. **Eufy RoboVac 11s**: A smart vacuum cleaner for maintaining cleanliness in your home.
+
+
+Ensure to check for any ongoing deals or discounts to get the best value for your money. Remember that prices and availability can change, so it's always good to look for the latest offers.",5138.1,50.2,251,470,0.9,29.9,5087.7,5136.4,stop,4,0,588,False,1415,32768,0,0.7,1.0,2026-12-17T10:55:35.649212,T4,RT,Latency only.,human_walkthrough
+7,HM,Phi4,3,4,0.958,False,"Can you help me improve this resume bullet: ""Worked on the marketing team""?","Certainly! To improve this bullet, we can specify the role and the accomplishments or responsibilities involved. Here's an enhanced version:
+
+- Contributed to the marketing team as a Digital Marketing Specialist, leading a successful social media campaign that increased online engagement by 40% and grew the customer base by 25%.",1268.9,50.4,61,740,1.2,22.9,1220.6,1267.3,stop,6,0,926,False,2216,32768,0,0.7,1.0,2026-12-17T10:55:37.919145,T4,HR,Rewritten bullet with action verb + measurable outcome (same rule as HR turn 1).,human_walkthrough
+7,HM,Phi4,4,5,0.889,False,Explain how compound interest works.,"Compound interest is the interest on a loan or deposit calculated based on both the initial principal and the accumulated interest from previous periods. This compounding can occur on various schedules such as annually, semi-annually, quarterly, monthly, or even daily.
+
+
+The formula for calculating compound interest is as follows:
+
+
+A = P(1 + r/n)^(nt)
+
+
+Where:
+
+- A = the amount of money accumulated after n years, including interest.
+
+- P = the principal amount (the initial amount of money).
+
+- r = the annual interest rate (in decimal form, so 5% becomes 0.05).
+
+- n = the number of times that interest is compounded per year.
+
+- t = the time the money is invested or borrowed for, in years.
+
+- nt = the total number of compounding periods.
+
+
+Let's say you have a $1,000 deposit in a savings account with an annual interest rate of 5%, compounded monthly. To calculate the amount accumulated after 10 years:
+
+
+P = $1,000
+
+r = 0.05 (annual interest rate)
+
+n = 12 (compounded monthly)
+
+t = 10 (years)
+
+
+A = 1000(1 + 0.05/12)^(12*10)
+
+A ≈ $1,647.01
+
+
+After 10 years, your initial $1,000 would grow to approximately $1,647.01 thanks to compound interest. This illustrates the effect of earning ""interest on your interest,"" which is the fundamental principle behind the power of compounding.",6525.1,73.3,315,810,2.2,21.3,6451.9,6523.1,stop,8,0,1030,False,3341,32768,0,0.7,1.0,2026-12-17T10:55:45.445528,T4,MATTR,Lexical diversity of the reply.,human_walkthrough
+7,HM,Phi4,5,6,0.966,False,wehre is my odrer nubmer 4521,"Your odder number, or odometer reading, 4521 is a numerical value typically found on a vehicle. It represents the total distance the vehicle has traveled since it was manufactured, measured in miles (for metric readings) or kilometers (for imperial readings).
+
+
+Odometer readings are commonly displayed on the vehicle's dashboard, usually on the driver's side as part of the instrument panel. Drivers often check their odometer to know the vehicle's mileage for various reasons, such as maintenance schedules, resale value assessments, or to keep track of the total distance traveled on a trip.
+
+
+If you need further assistance or have questions related to odometer readings or anything else, feel free to ask!",2910.0,60.0,138,1139,1.3,22.9,2850.4,2908.3,stop,10,0,1408,False,4618,32768,0,0.7,1.0,2026-12-17T10:55:49.356766,T4,ER,Understands the order-status request despite typos (same rule as ER turn 1).,human_walkthrough

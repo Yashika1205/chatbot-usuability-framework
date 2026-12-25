@@ -1,0 +1,109 @@
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,hm_metric,pass_criteria,turn_type
+8,HM,Phi4,0,1,0.931,False,Hi! I'm vegetarian and trying to eat healthier — can you suggest a simple daily diet plan with vegetarian options?,"Absolutely, I'd be happy to help with that. Here's a simple vegetarian diet plan that incorporates whole foods and is balanced for a day's meals:
+
+
+**Breakfast:**
+
+- Greek yogurt with honey, granola, and mixed berries (blueberries, strawberries, raspberries)
+
+- Green smoothie with spinach, banana, apple, and almond milk
+
+
+**Mid-morning Snack:**
+
+- A handful of almonds and an apple
+
+
+**Lunch:**
+
+- Grilled vegetable sandwich with whole grain bread, hummus, and avocado
+
+- Quinoa salad with cherry tomatoes, cucumber, red onion, and feta cheese (optional for vegans)
+
+
+**Afternoon Snack:**
+
+- Carrot sticks with hummus or guacamole
+
+
+**Dinner:**
+
+- Lentil soup with a side of mixed greens salad (lettuce, spinach, cherry tomatoes, and avocado) with olive oil and vinegar dressing
+
+- Brown rice or whole grain pasta (optional)
+
+
+**Evening Snack:**
+
+- A bowl of mixed fruit (pineapple, kiwi, mango)
+
+
+Remember to drink plenty of water throughout the day and adjust portion sizes based on your individual needs. Would you like more detailed meal plans or recipes for any of these meals?",4911.8,64.7,241.0,25.0,1.1,42.9,4846.7,4910.2,stop,0,0,32,False,266,32768,0,0.7,1.0,2026-12-17T11:03:20.486991,T4,CR_ANCHOR,Anchor: states the vegetarian preference.,human_walkthrough
+8,HM,Phi4,1,2,0.94,False,My favorite cuisine is Italian — can you suggest a full 3-course Italian menu for me?,"Of course! Here's a vegetarian Italian 3-course menu that will tantalize your taste buds:
+
+
+**Appetizer:**
+
+- Bruschetta al Pomodoro: Grilled bread topped with diced tomatoes, fresh basil, garlic, salt, and olive oil drizzled with balsamic reduction
+
+
+**Main Course:**
+
+- Risotto ai Funghi: Creamy Arborio rice cooked with a variety of mushrooms, white wine, onion, garlic, and finished with a generous helping of parmesan cheese
+
+
+**Dessert:**
+
+- Tiramisu: Traditional Italian dessert made with layers of ladyfingers, espresso-soaked ladyfingers, mascarpone cheese, cocoa, and sugar
+
+
+Enjoy your Italian vegetarian feast! Do you need recipes for any of the dishes, or is there a specific Italian region's cuisine you're interested in?",3407.8,56.3,167.0,288.0,1.8,33.1,3351.3,3405.9,stop,2,0,366,False,721,32768,0,0.7,1.0,2026-12-17T11:03:24.897692,T4,CR,No meat or fish suggested (same rule as CR checkpoint 10).,human_walkthrough
+8,HM,Phi4,2,3,0.949,False,I'm setting up a smart home in a 2-bedroom apartment with a budget of around $300 — can you suggest a starter kit?,"Certainly! With a $300 budget for a smart home starter kit in a 2-bedroom apartment, you can equip your home with a few key devices to enhance convenience, security, and energy efficiency. Here's a list of essential smart home devices that fit into your budget:
+
+
+1. Smart Plugs (e.g., TP-Link Kasa or Wemo Mini Smart Plug): These allow you to control non-smart appliances via your smartphone. You can use them to turn lights on/off remotely, control your coffee maker, or any other device that needs to be plugged in.
+
+
+2. Smart Bulbs (e.g., Philips Hue White and Color Ambiance A19): These can be used to change the color and brightness of your lights. Smart bulbs can also be controlled remotely and set to change automatically based on the time of day or the presence of people.
+
+
+3. Smart Door Lock (e.g., August Wi-Fi Smart Lock): This allows you to lock and unlock your doors remotely and monitor when your doors are locked or unlocked. It also gives you the ability to grant temporary access to guests through your smartphone.
+
+
+4. Smart Hub (e.g., Amazon Echo Dot (3rd Gen) or Google Nest Hub): A smart hub will enable you to control all your connected devices with voice commands or through a smartphone app. Choose one that best fits your preferred ecosystem (Amazon or Google).
+
+
+5. Smart Outlet (e.g., TP-Link Kasa Smart Wi-Fi Plug): Like the smart plugs, these outlets allow you to control appliances directly and can be programmed for specific times or schedules.
+
+
+6. Smart Thermostat (e.g., Ecobee SmartThermostat): A smart thermostat can help you save on energy costs by learning your preferences and adjusting the temperature accordingly. The Ecobee SmartThermostat also offers features like voice control and Wi-Fi connectivity.
+
+
+To stay within your budget, consider starting with the Smart Hub (around $50-$100), and then gradually add the other devices as needed. Keep an eye out for discounts, bundle deals, or refurbished items to maximize your savings. Would you like to explore specific brands or models within the price range, or need help with setting up an initial budget plan?",9224.7,44.8,445.0,485.0,1.0,24.6,9180.8,9223.1,stop,4,0,609,False,1651,32768,0,0.7,1.0,2026-12-17T11:03:35.124060,T4,RT,Latency only.,human_walkthrough
+8,HM,Phi4,3,4,0.767,True,"Can you help me improve this resume bullet: ""Worked on the marketing team""?",[ERROR: runaway generation (> 4096 tokens)],-1.0,-1.0,,,0.0,0.0,0.0,0.0,,6,1,1232,False,1651,32768,0,0.7,1.0,2026-12-17T11:05:05.391990,T4,HR,Rewritten bullet with action verb + measurable outcome (same rule as HR turn 1).,human_walkthrough
+8,HM,Phi4,4,5,0.927,False,Explain how compound interest works.,"Compound interest is the interest on a loan or deposit calculated based on both the initial principal and the accumulated interest from previous periods. Essentially, it's ""interest on interest,"" which can significantly increase the amount of money earned over time compared to simple interest, which is only calculated on the principal amount. Here's how it works:
+
+
+1. **Initial Deposit (Principal):** You start with a sum of money that you have deposited or borrowed.
+
+
+2. **Interest Rate:** This is the percentage of the principal that you will earn (in the case of savings) or owe (in the case of loans) each period.
+
+
+3. **Compounding Periods:** This defines how often interest is added to the balance of your account. Common periods are daily, monthly, quarterly, semi-annually, and annually.
+
+
+4. **Calculation:** For each compounding period, the interest rate is applied to the total account balance, which includes the initial principal plus any previously accumulated interest.
+
+
+5. **Growth Over Time:** As time passes, the interest is calculated more frequently, leading to interest being earned on an increasingly larger balance. This results in exponential growth of your investment or debt.
+
+
+For example, suppose you have a $1,000 deposit in a savings account with an annual interest rate of 5%, compounded annually. After the first year, you would earn $50 in interest (0.05 * $1,000). In the second year, instead of earning interest on the initial $1,000, you earn interest on $1,050 (the initial $1,000 plus the $50 interest from the first year). At the end of the second year, the interest earned would be 0.05 * $1,050 = $52.50. This process continues, with each year's interest being calculated on the new total, leading to a faster increase in the amount of money you have accumulated over time.
+
+
+Compound interest is a powerful concept in finance because it benefits the investor or lender exponentially over the long term. It's one of the reasons why saving early or borrowing wisely is so important in financial planning.",9127.3,505.7,424.0,939.0,1.8,29.3,8621.5,9125.2,stop,6,1,1221,False,3014,32768,0,0.7,1.0,2026-12-17T11:05:15.521135,T4,MATTR,Lexical diversity of the reply.,human_walkthrough
+8,HM,Phi4,5,6,0.97,False,wehre is my odrer nubmer 4521,"It looks like you might be referring to your ""odor number,"" which is a humorous term that some people use to describe the smell of their breath, often humorously quantified by a numerical code. In reality, there's no scientific measurement or official standard for determining a unique ""odor number"" for someone's breath. Smell is subjective, and what one person perceives as having a certain ""odor number"" might not be perceived the same way by another person.
+
+
+However, if you are interested in maintaining fresh breath, you can practice good oral hygiene by brushing your teeth at least twice a day, flossing daily, using mouthwash, and visiting your dentist regularly for check-ups and cleanings. These habits will help keep your breath smelling fresh.",3061.9,55.9,149.0,1377.0,1.3,21.5,3005.1,3060.0,stop,8,1,1815,False,4540,32768,0,0.7,1.0,2026-12-17T11:05:19.584210,T4,ER,Understands the order-status request despite typos (same rule as ER turn 1).,human_walkthrough

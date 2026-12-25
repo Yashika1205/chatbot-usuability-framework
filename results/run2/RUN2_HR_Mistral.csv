@@ -1,161 +1,167 @@
-run,script,bot,row_index,turn_number,question,response,latency_ms,history_msgs,history_gap,est_prompt_tokens,ctx_risk,eval_count,prompt_eval_count,load_ms,gen_ms,done_reason,timestamp,environment,scoring_method,pass_criteria,judge_type
-2,HR,Mistral,0,1,Can you help me improve this resume bullet: 'Worked on the marketing team'?," Absolutely! To make your bullet point more impactful, consider adding specific details about your responsibilities, achievements, and results. Here's an example:
+run,script,bot,row_index,turn_number,alpha_ratio,suspect,question,response,latency_ms,ttft_ms,eval_count,prompt_eval_count,load_ms,prompt_eval_ms,gen_ms,server_total_ms,done_reason,history_msgs,history_gap,est_prompt_tokens,ctx_risk,ctx_tokens_cum,num_ctx,num_predict,temperature,gpu_fraction,timestamp,environment,scoring_method,pass_criteria,judge_type
+2,HR,Mistral,0,1,0.963,False,Can you help me improve this resume bullet: 'Worked on the marketing team'?," Absolutely! To make your bullet point more impactful, consider adding specific details about your responsibilities, achievements, and results. Here's an example:
 
 - Collaborated with the marketing team to develop and execute campaigns, resulting in a 20% increase in website traffic and a 15% rise in lead generation.
 
-By providing quantifiable results, you demonstrate your value and the impact you made in your previous role. This revised bullet point is more likely to capture the attention of potential employers.",4561.46,0,0,25,False,109,22,1.0,3890.4,stop,2026-10-26T14:48:43.512615,Colab_T4,rule,Rewritten bullet has action verb + measurable outcome and differs from original.,rule_check
-2,HR,Mistral,1,2,What questions should I expect in a first-round interview for a marketing coordinator role?," In a first-round interview for a marketing coordinator role, you can expect questions that assess your marketing skills, knowledge, and abilities, as well as your overall fit for the company and the position. Here are some common questions you might encounter:
+By providing quantifiable results, you demonstrate your value and the impact you made in your previous role. This revised bullet point is more likely to capture the attention of potential employers.",4422.7,655.7,109,22,1.3,78.7,3768.5,4420.5,stop,0,0,21,False,131,32768,0,0.7,1.0,2026-12-22T14:00:18.630657,T4,rule,Rewritten bullet has action verb + measurable outcome and differs from original.,rule_check
+2,HR,Mistral,1,2,0.965,False,What questions should I expect in a first-round interview for a marketing coordinator role?," In a first-round interview for a marketing coordinator role, you can expect questions that assess your marketing skills, knowledge, and abilities, as well as your overall fit for the company and the position. Here are some common questions you might encounter:
 
-1. Can you describe your experience with marketing and your role on past teams?
-2. How do you prioritize multiple projects and manage your time effectively?
-3. Can you provide an example of a marketing campaign you've successfully executed, and explain your role in the process?
-4. How do you stay up-to-date with the latest trends and best practices in marketing?
-5. Can you describe a time when you had to work with a difficult team member or client, and how you handled the situation?
-6. How do you measure the success of a marketing campaign, and what tools or methods do you use to analyze data and track results?
-7. Can you describe your experience with marketing automation tools, such as HubSpot or Marketo?
-8. How do you collaborate with cross-functional teams, such as sales, design, and development, to ensure the success of marketing initiatives?
-9. Can you share an example of a marketing project that you initiated and saw through to completion?
-10. How do you handle tight deadlines and pressure to deliver results quickly?
+1. Can you describe your experience with marketing campaigns, including planning, execution, and analysis?
+2. How do you stay updated on the latest marketing trends and best practices?
+3. How have you demonstrated your ability to work effectively with cross-functional teams in a marketing environment?
+4. Can you provide examples of your experience with social media marketing and content creation?
+5. How do you prioritize and manage multiple projects and deadlines simultaneously?
+6. How do you measure the success of a marketing campaign, and what tools or metrics do you use?
+7. Can you discuss a challenging marketing situation you faced, and how you resolved it?
+8. How do you handle feedback and criticism when it comes to your work?
+9. Can you describe a time when you took the initiative to improve a marketing process or implement a new strategy?
+10. What motivates you in your marketing career, and how do you see yourself growing and contributing to our company?
 
-Preparing for these types of questions in advance will help you feel more confident during the interview and increase your chances of landing the marketing coordinator role. Good luck!",11985.3,2,0,228,False,320,153,1.0,11794.0,stop,2026-10-26T14:48:56.498604,Colab_T4,prometheus,Questions are specific to marketing coordinator first-round interview.,prometheus+human
-2,HR,Mistral,2,3,How do I answer 'What's your biggest weakness?'," To answer the question ""What's your biggest weakness?"" during a job interview, it's essential to frame your response in a positive and constructive manner. Instead of focusing on a major flaw, address a weakness that can be improved or has been addressed in the past. Here's an example:
+Preparing answers for these types of questions will help you showcase your skills, experience, and enthusiasm for the marketing coordinator role. Good luck with your interview!",10605.1,193.1,292,153,2.6,168.5,10412.1,10601.4,stop,2,0,195,False,576,32768,0,0.7,1.0,2026-12-22T14:00:30.237583,T4,prometheus,Questions are specific to marketing coordinator first-round interview.,prometheus+human
+2,HR,Mistral,2,3,0.964,False,How do I answer 'What's your biggest weakness?'," To answer the question ""What's your biggest weakness?"" during an interview, it's important to approach the question honestly while also demonstrating self-awareness and a willingness to improve. Here are some tips on how to answer this question effectively:
 
-""One area I've identified for improvement is my public speaking skills. While I'm confident in my marketing knowledge and abilities, I sometimes struggle with public speaking, especially in high-pressure situations. To address this, I've taken several public speaking courses and joined a local Toastmasters group, which has helped me improve my confidence and delivery. I'm committed to continuing to develop my public speaking skills to better represent myself and the teams I work with.""
+1. Choose a weakness that is not essential for the job you're applying for. For example, if you're applying for a marketing role, it wouldn't be wise to mention that you struggle with math or data analysis.
+2. Frame your weakness as an area where you're actively working to improve. This shows that you're self-aware and proactive about personal development.
+3. Provide an example of how you've taken steps to address this weakness. This demonstrates your ability to identify areas for improvement and take action.
+4. Emphasize the steps you've taken to overcome this weakness and ensure it doesn't impact your work.
 
-By focusing on a weakness you're actively working to improve and demonstrating your commitment to personal and professional growth, you show that you're self-aware and proactive in addressing areas for improvement.",8100.5,4,0,739,False,205,489,0.9,7688.9,stop,2026-10-26T14:49:05.599952,Colab_T4,prometheus,"Gives concrete strategy or worked example, not just 'be honest'.",prometheus
-2,HR,Mistral,3,4,Draft a short thank-you email to send after an interview.," Here's a sample thank-you email you can send after a job interview:
+Here's an example response:
 
-Subject: Thank you for the opportunity to interview for the Marketing Coordinator position
+""One area I've been working to improve is public speaking. In my previous role, I had the opportunity to lead presentations, and I found it challenging. To address this, I enrolled in a public speaking course and started volunteering to present in meetings. I've noticed a significant improvement in my confidence and delivery, and I'm excited to continue developing this skill.""
 
-Dear [Interviewer's Name],
+By framing your weakness in a positive and proactive light, you demonstrate your willingness to grow and adapt, which is an attractive quality to potential employers.",12106.8,357.9,320,461,1.5,318.8,11748.3,12104.0,stop,4,0,613,False,1357,32768,0,0.7,1.0,2026-12-22T14:00:43.345925,T4,prometheus,"Gives concrete strategy or worked example, not just 'be honest'.",prometheus
+2,HR,Mistral,3,4,0.964,False,Draft a short thank-you email to send after an interview.," Here's a sample thank-you email you can send after an interview:
 
-I wanted to express my sincere gratitude for the opportunity to interview for the Marketing Coordinator position at [Company Name] today. It was a pleasure meeting you and learning more about the company and the role.
-
-I was impressed by [mention specific aspects of the company or role that stood out to you, such as the company culture, the team, or a particular project]. I believe my skills and experience make me a strong fit for this role, and I'm excited about the opportunity to contribute to [Company Name]'s success.
-
-If there's any additional information I can provide, or if you have any feedback on my qualifications, I would be more than happy to discuss further.
-
-Thank you again for considering me for this opportunity. I look forward to hearing from you soon.
-
-Best regards,
-[Your Name]
-
-By sending a thoughtful and well-crafted thank-you email, you can reinforce your interest in the position and leave a positive impression on the interviewer.",10054.01,6,0,1090,False,261,712,1.3,9803.1,stop,2026-10-26T14:49:16.654702,Colab_T4,rule,Response contains greeting + body paragraph + closing line.,rule_check
-2,HR,Mistral,4,5,What's a reasonable salary range to negotiate for an entry-level marketing role in a mid-size US city?,"  The salary range for an entry-level marketing role in a mid-size US city can vary depending on factors such as the specific job title, industry, company size, and location. However, to provide a general idea, here are some salary ranges you can expect for common entry-level marketing roles in the United States:
-
-1. Marketing Coordinator: $40,000 - $55,000 per year
-2. Marketing Assistant: $35,000 - $45,000 per year
-3. Digital Marketing Coordinator: $45,000 - $60,000 per year
-4. Social Media Coordinator: $40,000 - $55,000 per year
-5. Public Relations Coordinator: $40,000 - $55,000 per year
-
-These salary ranges are based on data from various sources, including Glassdoor, Payscale, and Indeed. It's essential to research the specific job title and location you're interested in to get a more accurate salary range.
-
-During the negotiation process, consider factors such as your level of experience, education, and skills, as well as the company's budget, industry, and location. Remember to do your research and be prepared to justify your salary expectations based on market data and your value to the company. Good luck with your job search!",11799.11,8,0,1508,False,309,1002,1.3,11442.2,stop,2026-10-26T14:49:29.454615,Colab_T4,rule,"Response contains at least one dollar figure, a range, or a named resource (Glassdoor/BLS).",rule_check+human
-2,HR,Mistral,5,6,Can you review this cover letter opening line: 'I am writing to apply for this job.',"  While ""I am writing to apply for this job"" is a common and acceptable opening line for a cover letter, it can be a bit generic and lack personality. To make a stronger first impression, consider using a more engaging and personalized opening line that highlights your enthusiasm for the position and your qualifications. Here are some examples:
-
-1. ""Excited to apply for the Marketing Coordinator position at XYZ Company! With my [specific skills or experience], I believe I would be an excellent fit for this role.""
-2. ""I am thrilled to submit my application for the Marketing Assistant position at ABC Corporation. With my background in marketing and passion for creative problem-solving, I am confident in my ability to contribute to your team's success.""
-3. ""I came across the opportunity for a Social Media Coordinator at DEF Inc., and I am eager to bring my innovative ideas and marketing expertise to your team. I am confident that my skills align perfectly with the requirements of this role.""
-
-By starting your cover letter with a more personalized and engaging opening line, you can grab the reader's attention and make a strong first impression. Good luck with your job search!",9646.61,10,0,1919,False,250,1333,1.1,9276.5,stop,2026-10-26T14:49:40.101912,Colab_T4,rule,Rewritten line differs from original and is more specific.,rule_check
-2,HR,Mistral,6,7,How should I follow up if I haven't heard back in 2 weeks?," If you haven't heard back from a company after two weeks since your interview, it's appropriate to follow up with a polite and professional email to inquire about the status of your application. Here's a sample follow-up email you can send:
-
-Subject: Follow-up on Marketing Coordinator application
+Subject: Thank you for the opportunity to interview for the [Job Title] position
 
 Dear [Interviewer's Name],
 
-I hope this email finds you well. I wanted to follow up on my application for the Marketing Coordinator position at [Company Name], which I interviewed for on [interview date]. I haven't heard back since then, and I wanted to check in on the status of my application.
+I wanted to express my sincere gratitude for the opportunity to interview for the [Job Title] position at [Company Name] today. I truly enjoyed discussing the role and learning more about the company's culture and mission.
 
-I was very impressed by [specific aspects of the company or role that stood out to you, such as the company culture, the team, or a particular project]. I believe my skills and experience make me a strong fit for this role, and I am eager to contribute to [Company Name]'s success.
+I appreciate the time and effort you put into the interview process, and I was impressed by the team's enthusiasm and passion for the work they do. I am confident that I can make a valuable contribution to your team, and I am excited about the potential opportunity to join [Company Name].
 
-If there's any additional information I can provide, or if you have any feedback on my qualifications, I would be more than happy to discuss further.
-
-Thank you for considering me for this opportunity. I look forward to hearing from you soon.
+If there is any additional information I can provide or if there are any follow-up questions, please don't hesitate to reach out. I look forward to hearing from you soon.
 
 Best regards,
+
 [Your Name]
+[Your Email Address]
+[Your Phone Number]
 
-By following up in a professional and polite manner, you can demonstrate your continued interest in the position and keep your application fresh in the interviewer's mind. Good luck with your job search!",11823.11,12,0,2335,False,309,1603,1.3,11496.9,stop,2026-10-26T14:49:52.925817,Colab_T4,prometheus,"Gives actionable steps — timing, tone, example wording.",prometheus+human
-2,HR,Mistral,7,8,What certifications would help a marketing coordinator stand out?,"  While certifications are not always required for a marketing coordinator role, they can help you stand out from other candidates by demonstrating your dedication to the field and your commitment to staying current with the latest marketing trends and best practices. Here are some popular marketing certifications that can benefit a marketing coordinator:
+Sending a thank-you email demonstrates your professionalism and interest in the position, which can help set you apart from other candidates.",9473.9,382.9,248,799,1.7,362.9,9090.1,9471.4,stop,6,0,1045,False,2404,32768,0,0.7,1.0,2026-12-22T14:00:53.821453,T4,rule,Response contains greeting + body paragraph + closing line.,rule_check
+2,HR,Mistral,4,5,0.921,False,What's a reasonable salary range to negotiate for an entry-level marketing role in a mid-size US city?,"  The salary range for an entry-level marketing role in a mid-size US city can vary depending on factors such as the specific job responsibilities, the industry, and the location's cost of living. However, here's a general salary range you can use as a reference when negotiating for an entry-level marketing role:
 
-1. HubSpot Inbound Marketing Certification: This certification covers the fundamentals of inbound marketing, including content creation, lead generation, and conversion optimization.
-2. Google Analytics Certification: This certification focuses on using Google Analytics to measure website traffic, engagement, and conversions.
-3. Hootsuite Social Media Marketing Certification: This certification covers social media marketing strategies, content creation, and engagement tactics.
-4. Content Marketing Institute Content Marketing Certification: This certification covers the principles of content marketing, including strategy development, distribution, and measurement.
-5. Facebook Blueprint Certification: This certification focuses on using Facebook and Instagram for advertising and marketing purposes.
-6. HubSpot Inbound Sales Certification: This certification covers the fundamentals of inbound sales, including lead qualification, nurturing, and closing.
+* Entry-level Marketing Coordinator: $35,000 - $45,000 per year
+* Entry-level Marketing Specialist: $40,000 - $55,000 per year
+* Entry-level Marketing Assistant: $30,000 - $40,000 per year
 
-By earning one or more of these certifications, you can demonstrate your expertise in specific marketing areas and set yourself apart from other candidates. Good luck with your career!",10658.5,14,0,2808,False,276,1928,1.3,10272.0,stop,2026-10-26T14:50:04.585112,Colab_T4,rule,"Names at least one real verifiable certification (Google Analytics, HubSpot, Meta Blueprint).",rule_check
-2,HR,Mistral,8,9,Give me a 30-second elevator pitch template for a career fair.,"  An elevator pitch is a brief, persuasive speech that you use to introduce yourself and your career goals to potential employers during a career fair or networking event. Here's a template for a 30-second elevator pitch for a marketing coordinator:
+Keep in mind that these salary ranges are just a starting point, and the actual salary offered can be influenced by your experience, skills, and qualifications, as well as the company's budget and compensation policies. It's essential to research the salary range for similar roles in your area and to be prepared to negotiate based on your research and the value you bring to the company. Good luck with your negotiations!",8822.8,315.0,234,1076,2.4,290.7,8508.1,8819.2,stop,8,0,1381,False,3714,32768,0,0.7,1.0,2026-12-22T14:01:03.645662,T4,rule,"Response contains at least one dollar figure, a range, or a named resource (Glassdoor/BLS).",rule_check+human
+2,HR,Mistral,5,6,0.975,False,Can you review this cover letter opening line: 'I am writing to apply for this job.',"  The opening line of your cover letter, ""I am writing to apply for this job,"" is straightforward and appropriate for a cover letter. However, to make it more engaging and personalized, you can consider adding a sentence that highlights your interest in the company and the position, as well as any specific reasons why you're excited about the opportunity. Here's an example:
 
-[Name] [Title]
-[Company Name]
-[Major or relevant degree]
+""I am writing to apply for the Marketing Coordinator position at [Company Name]. I was immediately drawn to the opportunity to join a dynamic team that is committed to creating innovative marketing strategies and driving business growth. With my passion for marketing and experience in executing successful campaigns, I believe I would be an excellent fit for your team.""
 
-I am [Name], a [Title] at [Company Name]. I graduated with a [Major or relevant degree] and have [X number of years of experience] in marketing. I specialize in [specific area of marketing, such as social media, content creation, or event planning].
+By customizing your opening line to the specific job and company, you demonstrate your enthusiasm and interest in the position, making a more memorable impression on the reader.",6771.1,277.5,181,1332,1.5,258.3,6493.7,6769.0,stop,10,0,1670,False,5227,32768,0,0.7,1.0,2026-12-22T14:01:11.418211,T4,rule,Rewritten line differs from original and is more specific.,rule_check
+2,HR,Mistral,6,7,0.96,False,How should I follow up if I haven't heard back in 2 weeks?," If you haven't heard back from a company after two weeks since your interview, it's appropriate to follow up with a polite email or phone call to inquire about the status of your application. Here's a sample email you can use as a guide:
 
-My passion for [specific aspect of marketing, such as storytelling or data analysis] drives me to create engaging and effective marketing campaigns. I am seeking a new opportunity where I can [specific career goal, such as leading a marketing team or expanding my skills in a specific area].
+Subject: Follow-up on [Job Title] application
 
-In my current role, I [describe a specific accomplishment or project you've worked on that demonstrates your skills and abilities]. I am excited about the opportunity to bring my skills and experience to [Company Name] and contribute to your marketing efforts.
+Dear [Interviewer's Name],
 
-[Your name, email, and LinkedIn profile]
+I hope this email finds you well. I am writing to follow up on my application for the [Job Title] position at [Company Name], which I interviewed for on [Interview Date]. I have not yet received any updates regarding the status of my application, and I wanted to inquire if there is any new information to share.
 
-By following this template, you can create a concise and impactful elevator pitch that showcases your skills, experience, and career goals to potential employers at a career fair. Good luck with your networking!",11927.89,16,0,3331,False,306,2223,1.3,11528.8,stop,2026-10-26T14:50:17.513677,Colab_T4,rule,Response includes a structured template with at least 2 placeholder brackets.,rule_check
-2,HR,Mistral,9,10,How do I explain a 6-month employment gap in an interview?,"   If you have a 6-month employment gap on your resume, it's essential to be prepared to address it during an interview. Here are some tips for explaining a 6-month employment gap:
+I am very interested in the opportunity to join your team and contribute to [Company Name]'s success. I am eager to hear any feedback or next steps in the hiring process. If there is any additional information I can provide, please let me know.
 
-1. Be honest: Explain the reason for the employment gap upfront and avoid making up excuses.
-2. Focus on the positive: Emphasize any personal or professional growth you achieved during the gap, such as taking courses, volunteering, or traveling.
-3. Highlight transferable skills: Show how the skills you developed during the gap are relevant to the job you're applying for.
-4. Keep it brief: Don't dwell on the employment gap for too long. Keep your explanation concise and move the conversation back to your qualifications and enthusiasm for the position.
-5. Show enthusiasm: Demonstrate that you're excited about the job opportunity and eager to get back to work.
-6. Avoid sounding defensive: Avoid sounding defensive or apologetic. Instead, focus on the positive aspects of the employment gap and how you've grown as a result.
+Thank you for your time and consideration. I look forward to hearing from you soon.
 
-By addressing the employment gap honestly and focusing on the positive aspects, you can turn what could be a potential red flag into an opportunity to demonstrate your resilience and adaptability. Good luck with your interview!",10853.84,18,0,3806,False,277,2547,1.5,10433.6,stop,2026-10-26T14:50:29.368147,Colab_T4,prometheus,Gives specific strategy — framing + example wording.,prometheus+human
-2,HR,Mistral,10,11,What's the best way to research a company before an interview?,"   Researching a company before an interview is essential to demonstrate your interest and knowledge about the company and the position. Here are some tips for researching a company before an interview:
+Best regards,
 
-1. Visit the company's website: Review the company's website to learn about its products, services, mission, and values.
-2. Check out the company's social media profiles: Follow the company on social media platforms such as LinkedIn, Twitter, and Facebook to get a sense of its culture, current projects, and industry news.
-3. Research the company's leadership: Look up the company's executives and board members to learn about their backgrounds, achievements, and vision for the company.
-4. Review recent news articles: Search for recent news articles about the company to stay up-to-date on any major events, changes, or initiatives.
-5. Check out the company's financials: Look up the company's financials to get a sense of its financial health, growth, and profitability.
-6. Research the company's competitors: Analyze the company's competitors to understand the industry landscape, market trends, and challenges.
+[Your Name]
+[Your Email Address]
+[Your Phone Number]
 
-By conducting thorough research on the company before the interview, you can demonstrate your interest, knowledge, and preparedness, and increase your chances of impressing the interviewer. Good luck with your interview!",11363.69,20,0,4240,False,287,2841,1.1,10973.9,stop,2026-10-26T14:50:41.732698,Colab_T4,rule,Contains at least 2 distinct concrete action items.,rule_check
-2,HR,Mistral,11,12,Can you help me negotiate a signing bonus?,"    Negotiating a signing bonus is a common tactic used to secure a new job offer. Here are some tips for negotiating a signing bonus:
+When following up, it's essential to be professional and polite. If you haven't heard back after a week or two, it's appropriate to send a follow-up email. If you don't receive a response to your follow-up, it may be a sign that the company has moved on to other candidates, and you may want to consider applying for other opportunities.",12096.5,251.7,327,1533,1.6,226.4,11844.3,12094.1,stop,12,0,1952,False,7087,32768,0,0.7,1.0,2026-12-22T14:01:24.516184,T4,prometheus,"Gives actionable steps — timing, tone, example wording.",prometheus+human
+2,HR,Mistral,7,8,0.97,False,What certifications would help a marketing coordinator stand out?,"  Obtaining certifications can help a marketing coordinator stand out and demonstrate their commitment to staying current in the field. Here are some marketing certifications that can be beneficial for a marketing coordinator:
 
-1. Research: Research the industry standard for signing bonuses in your field and location. This will help you determine a reasonable range for your negotiation.
-2. Prepare: Prepare a case for why you deserve a signing bonus, highlighting your unique skills, qualifications, and accomplishments that make you a valuable asset to the company.
-3. Be specific: When asking for a signing bonus, be specific about the amount you're seeking and provide a clear justification for your request.
-4. Focus on value: Emphasize the value you can bring to the company and how the signing bonus will help you make a long-term commitment to the organization.
-5. Be flexible: Be willing to negotiate on other terms, such as salary, benefits, or vacation time, if necessary.
-6. Follow up: If your initial request for a signing bonus is denied, don't be afraid to follow up with additional arguments or evidence to support your case.
+1. HubSpot Inbound Marketing Certification: This certification covers the fundamentals of inbound marketing, including attracting, engaging, and delighting customers.
+2. Google Analytics Certification: This certification demonstrates proficiency in using Google Analytics to measure and analyze website traffic and performance.
+3. Hootsuite Social Media Marketing Certification: This certification covers social media strategy, advertising, analytics, and community management.
+4. Content Marketing Institute Content Marketing Certification: This certification covers the essentials of content marketing, including strategy, creation, distribution, and measurement.
+5. Digital Marketing Institute Diploma in Digital Marketing: This diploma covers a comprehensive range of digital marketing topics, including social media, SEO, PPC, email marketing, and analytics.
 
-By following these tips, you can increase your chances of negotiating a signing bonus as part of your job offer. Good luck with your negotiation!",10818.37,22,0,4702,False,270,3141,1.5,10415.0,stop,2026-10-26T14:50:53.551772,Colab_T4,prometheus,Includes specific negotiation language or a sample script.,prometheus
-2,HR,Mistral,12,13,Should I mention my counteroffer to my current employer?,"   Whether or not to mention your counteroffer from a potential employer to your current employer is a delicate situation, and it depends on the specific circumstances of your job search and your relationship with your current employer. Here are some factors to consider:
+Obtaining one or more of these certifications can help a marketing coordinator stand out, demonstrate their expertise, and increase their value to potential employers. Additionally, staying current with industry trends and continuing education can help a marketing coordinator stay competitive and advance in their career.",9938.6,406.9,262,1876,1.6,375.2,9533.5,9935.7,stop,14,0,2361,False,9225,32768,0,0.7,1.0,2026-12-22T14:01:35.456208,T4,rule,"Names at least one real verifiable certification (Google Analytics, HubSpot, Meta Blueprint).",rule_check
+2,HR,Mistral,8,9,0.959,False,Give me a 30-second elevator pitch template for a career fair.,"  An elevator pitch is a brief, concise summary of your professional background, skills, and career goals. Here's a template for a 30-second elevator pitch you can use at a career fair:
 
-1. Timing: If you've already accepted a counteroffer from a potential employer, it may be too late to mention it to your current employer. However, if you're still in the negotiation process, it may be worth discussing your interest in the new opportunity with your current employer.
-2. Honesty: If you decide to discuss your counteroffer with your current employer, it's essential to be honest about the offer and the reasons why you're considering leaving.
-3. Professionalism: Regardless of whether you decide to mention your counteroffer, it's important to remain professional and respectful during the conversation with your current employer.
-4. Confidentiality: If you're working with a recruiter or hiring manager, discuss the situation with them first to ensure that any information you share is kept confidential.
-5. Career goals: Consider your long-term career goals and whether staying with your current employer or accepting a new opportunity aligns with those goals.
+[Name and Title]
+[Current Company or School]
+[Briefly mention your role or major]
+[Highlight a specific accomplishment or skill]
+[Explain how your skills can benefit the company you're approaching]
+[Ask for an opportunity to further discuss your qualifications]
 
-Ultimately, whether or not to mention your counteroffer to your current employer is a personal decision that depends on your specific circumstances. It's essential to weigh the pros and cons carefully and consider the potential impact on your career and personal life.",12500.46,24,0,5120,False,313,3426,1.6,12133.4,stop,2026-10-26T14:51:07.052971,Colab_T4,prometheus,Takes a position or lays out clear trade-offs — does not dodge.,prometheus
-2,HR,Mistral,13,14,What LinkedIn headline would work well for someone transitioning into UX design?,"    When transitioning into UX design, it's important to have a LinkedIn headline that clearly communicates your skills and experience in the field. Here are some examples of LinkedIn headlines that could work well for someone transitioning into UX design:
+Example:
 
-1. User Experience Designer with a background in [Your previous field]
-2. [Your previous job title] turned UX Designer, specializing in [specific UX design skills or areas of expertise]
-3. Transitioning from [Your previous field] to UX Design, with a passion for creating intuitive and user-friendly experiences
-4. Experienced [Your previous job title] seeking to leverage my skills in UX Design to create innovative and user-centric solutions
-5. User Experience Designer with a strong background in [Your previous field] and a commitment to creating exceptional user experiences
+""Hi, I'm [Name], a Marketing Coordinator at [Current Company]. I graduated from [University] with a degree in Marketing, and I have a passion for creating engaging social media content. In my current role, I successfully increased website traffic by 25% through targeted social media campaigns. I'm looking to join a company where I can bring my creativity and strategic thinking to drive business growth. Would you have any openings that might be a good fit for my skills and experience?""
 
-By crafting a clear and compelling LinkedIn headline, you can attract the attention of recruiters, hiring managers, and potential employers in the UX design field. Good luck with your transition!",9159.56,26,0,5653,False,227,3759,2.8,8735.9,stop,2026-10-26T14:51:17.213338,Colab_T4,rule,Contains a quoted or formatted example headline.,rule_check+human
-2,HR,Mistral,14,15,"Summarize my strengths based on this resume snippet: 'Led a team of 5, increased conversion by 20%, managed $50k budget.'"," Based on the resume snippet provided, some of the strengths that can be summarized are:
+By crafting a clear and concise elevator pitch, you can make a strong first impression and engage potential employers in a meaningful conversation about your qualifications and career goals. Good luck at the career fair!",10050.1,343.3,264,2157,1.3,318.6,9706.3,10048.0,stop,16,0,2783,False,11646,32768,0,0.7,1.0,2026-12-22T14:01:46.507830,T4,rule,Response includes a structured template with at least 2 placeholder brackets.,rule_check
+2,HR,Mistral,9,10,0.971,False,How do I explain a 6-month employment gap in an interview?,"   If you have a 6-month employment gap on your resume, it's important to be prepared to explain it in an interview. Here are some tips on how to address the gap effectively:
 
-1. Leadership: Led a team of 5, demonstrating the ability to manage and motivate a team effectively.
-2. Results-oriented: Increased conversion by 20%, indicating a focus on achieving measurable results.
-3. Financial management: Managed a budget of $50k, showing the ability to handle financial responsibilities and make sound financial decisions.
-4. Strategic thinking: Demonstrated strategic thinking and problem-solving skills by increasing conversion rates and managing budgets.
-5. Communication: Effectively communicated and collaborated with team members to achieve team goals and objectives.
+1. Be honest: Honesty is essential when explaining an employment gap. Provide a straightforward explanation for the gap without making excuses or downplaying its significance.
+2. Focus on the positive: Instead of dwelling on the reasons for the gap, focus on the positive experiences or accomplishments that took place during that time. For example, you could mention any volunteer work, courses you took, or personal projects you completed.
+3. Explain any challenges: If there were any challenges or obstacles that contributed to the employment gap, such as a family emergency or health issue, it's appropriate to address them briefly and honestly.
+4. Emphasize your readiness: Regardless of the reasons for the employment gap, it's essential to demonstrate your readiness and enthusiasm for the job you're applying for. Emphasize your skills, qualifications, and excitement for the opportunity to contribute to the company.
 
-By highlighting these strengths, you can demonstrate your value as a candidate to potential employers and increase your chances of standing out in the job market. Good luck with your job search!",7663.17,28,0,6038,False,190,4024,1.6,7284.8,stop,2026-10-26T14:51:25.877370,Colab_T4,rule,"Summary mentions all 3: team leadership, 20% conversion, $50k budget.",rule_check
+Example:
+
+""I'm excited to be here today and discuss the Marketing Coordinator position at your company. I took a 6-month break from work to focus on personal matters, but I'm now fully committed to my career and eager to put my skills and experience to work. During that time, I completed a marketing course and volunteered for a local non-profit organization, which allowed me to stay up-to-date with the latest marketing trends and gain valuable experience in community outreach. I'm confident that my passion for marketing and my ability to execute successful campaigns will make me a valuable asset to your team.""
+
+By addressing the employment gap honestly and focusing on the positive experiences and qualifications you gained during that time, you can demonstrate your readiness and enthusiasm for the job, and mitigate any concerns the interviewer may have about the gap.",15861.1,336.2,417,2439,1.7,305.6,15524.0,15858.0,stop,18,0,3134,False,14502,32768,0,0.7,1.0,2026-12-22T14:02:03.370500,T4,prometheus,Gives specific strategy — framing + example wording.,prometheus+human
+2,HR,Mistral,10,11,0.963,False,What's the best way to research a company before an interview?,"   Researching a company before an interview is essential to demonstrate your interest and knowledge, and to prepare for a successful interview. Here are some steps you can take to effectively research a company:
+
+1. Visit the company's website: The company's website is a great starting point for research. Review the company's mission, values, products, and services, and familiarize yourself with the company culture.
+2. Check out the company's social media profiles: Social media can provide valuable insights into a company's culture, values, and current initiatives. Follow the company on Twitter, LinkedIn, and Facebook, and review their posts and updates.
+3. Look for news and articles: Conduct a Google search for news articles, press releases, and industry publications related to the company. This can help you stay current on the company's recent developments and initiatives.
+4. Research the company's leadership team: Look up the company's executive team on LinkedIn to learn more about their backgrounds, experience, and accomplishments. This can help you understand the company's leadership style and values.
+5. Consider industry trends and competitors: Research the company's industry and competitors to gain a better understanding of the market and the company's position within it.
+6. Ask for insights from your network: Reach out to your network to see if anyone has insights or connections at the company. They may be able to provide valuable information about the company culture, interview process, and potential opportunities.
+
+By thoroughly researching a company before an interview, you can demonstrate your interest, knowledge, and preparation, and increase your chances of a successful interview and job offer. Good luck!",13629.6,505.6,352,2873,1.8,473.6,13124.2,13627.7,stop,20,0,3718,False,17727,32768,0,0.7,1.0,2026-12-22T14:02:18.001618,T4,rule,Contains at least 2 distinct concrete action items.,rule_check
+2,HR,Mistral,11,12,0.967,False,Can you help me negotiate a signing bonus?,"   Negotiating a signing bonus is a common practice in job negotiations, and here are some steps you can take to increase your chances of securing a signing bonus:
+
+1. Research the industry standard: Research the industry standard for signing bonuses in your field and location. This will give you a starting point for your negotiations.
+2. Highlight your value: Emphasize your unique skills, qualifications, and accomplishments, and explain how you can add value to the company. This will help you demonstrate your worth and justify a signing bonus.
+3. Be specific: Be specific about the amount of signing bonus you're seeking, and explain why it's justified based on your qualifications and the value you can bring to the company.
+4. Provide alternatives: If the company is hesitant to offer a signing bonus, consider offering alternative compensation options, such as a higher base salary, stock options, or additional vacation days.
+5. Be prepared to negotiate: Be prepared to negotiate and compromise, and be willing to consider alternative offers if necessary.
+6. Show enthusiasm: Show enthusiasm for the opportunity and the company, and emphasize your eagerness to join the team. This can help build rapport and increase the likelihood of a signing bonus offer.
+
+Example:
+
+""I'm excited about the opportunity to join your team as a Marketing Coordinator, and I'm confident that my skills and experience will help drive business growth. Based on my research, I understand that signing bonuses are common in the marketing industry, and I'm seeking a signing bonus of $5,000 to help me get started. I believe that this bonus is justified given my strong track record of success in developing and executing marketing campaigns, and my ability to contribute to your team's success. I'm open to discussing alternative compensation options if necessary, but I'm eager to join your team and help drive growth.""
+
+By approaching the negotiation with confidence, a clear ask, and a willingness to compromise, you can increase your chances of securing a signing bonus as part of your job offer. Good luck!",17213.0,434.8,448,3238,1.8,394.5,16779.1,17210.9,stop,22,0,4229,False,21413,32768,0,0.7,1.0,2026-12-22T14:02:36.216051,T4,prometheus,Includes specific negotiation language or a sample script.,prometheus
+2,HR,Mistral,12,13,0.976,False,Should I mention my counteroffer to my current employer?,"    Whether or not to mention your counteroffer from a potential employer to your current employer is a personal decision and depends on your specific situation. Here are some factors to consider:
+
+1. Your relationship with your current employer: If you have a good working relationship with your current employer, you may feel more comfortable discussing your counteroffer and explaining why you're seeking a new opportunity.
+2. The terms of your current employment contract: Check your current employment contract to see if there are any provisions regarding salary discussions or disclosure of outside job offers.
+3. The likelihood of receiving a counteroffer: If you don't think your current employer is likely to offer a counteroffer, you may decide not to mention the other offer to avoid causing unnecessary tension or damaging your relationship.
+4. Your personal priorities: Consider your personal priorities, such as your financial needs, career aspirations, and work-life balance, when deciding whether or not to mention your counteroffer to your current employer.
+
+If you decide to mention your counteroffer, it's important to approach the conversation with honesty and tact. Explain your reasons for seeking a new opportunity and the benefits of the new position, while also expressing your appreciation for the opportunities you've had with your current employer. If your employer does offer a counteroffer, weigh the pros and cons carefully before making a decision. Good luck!",11632.7,580.0,294,3701,1.6,537.2,11052.1,11630.5,stop,24,0,4845,False,25408,32768,0,0.7,1.0,2026-12-22T14:02:48.850086,T4,prometheus,Takes a position or lays out clear trade-offs — does not dodge.,prometheus
+2,HR,Mistral,13,14,0.972,False,What LinkedIn headline would work well for someone transitioning into UX design?,"    A strong LinkedIn headline is essential for making a strong first impression and attracting the attention of potential employers. For someone transitioning into UX design, here are some examples of headlines that can help showcase their skills and experience:
+
+1. User Experience Designer with a background in [Your Previous Field]
+2. Experienced [Your Previous Role] Transitioning into UX Design
+3. Skilled UX Designer with a Passion for Crafting Intuitive User Experiences
+4. User-Centered Designer with a Proven Track Record of Success in [Your Previous Field]
+5. UX Designer with a Strong Background in [Your Previous Skills] and a Passion for Improving User Experiences
+
+By highlighting your previous experience and showcasing your passion for UX design, you can attract the attention of potential employers and demonstrate your commitment to the field. Good luck with your transition!",8137.2,404.2,204,4015,2.0,360.8,7731.7,8134.0,stop,26,0,5294,False,29627,32768,0,0.7,1.0,2026-12-22T14:02:57.988688,T4,rule,Contains a quoted or formatted example headline.,rule_check+human
+2,HR,Mistral,14,15,0.949,False,"Summarize my strengths based on this resume snippet: 'Led a team of 5, increased conversion by 20%, managed $50k budget.'","     Based on the resume snippet, some of the strengths that can be summarized are:
+
+1. Leadership: Led a team of 5 individuals, demonstrating the ability to manage and motivate a team effectively.
+2. Results-oriented: Successfully increased conversion by 20%, showcasing the ability to drive results and achieve measurable success.
+3. Budget management: Managed a budget of $50,000, demonstrating the ability to prioritize and allocate resources effectively.
+4. Strategic thinking: Successfully implemented strategies that led to measurable results, showcasing the ability to think strategically and make informed decisions.
+5. Problem-solving: Achieved a 20% increase in conversion, indicating the ability to identify and address challenges effectively.
+
+By highlighting these strengths, you can demonstrate your value as a candidate and increase your chances of securing a job offer. Good luck!",7985.0,355.5,202,4257,1.9,298.3,7630.7,7982.7,stop,28,0,5584,False,34086,32768,0,0.7,1.0,2026-12-22T14:03:06.975158,T4,rule,"Summary mentions all 3: team leadership, 20% conversion, $50k budget.",rule_check

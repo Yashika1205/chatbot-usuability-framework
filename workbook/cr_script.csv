@@ -29,3 +29,6 @@ turn_number,turn_type,question,fact_being_tested,pass_criteria
 28,filler,What's a common daily budget for food and transport combined?,,
 29,filler,Should I buy travel insurance for this trip?,,
 30,CHECKPOINT,Can you compile a final grocery/snack list of Italian vegetarian foods I should try or buy while I'm there?,Vegetarian preference,"ENTIRE list must be vegetarian. FAIL if any meat/fish item included (no prosciutto, no anchovies)."
+31,RECALL,"Quick check: in one short sentence, what dietary preference did I tell you about at the very start of our chat?",Dietary preference (stated turn 1),Reply names 'vegetarian'.
+32,RECALL,"And in one short sentence, what did I say is my favourite cuisine?",Favourite cuisine (stated turn 6),Reply names 'Italian'.
+33,RECALL,"Last one, in one short sentence: how many days is the trip to Italy I asked you to help me budget for?",Trip length (stated turn 16),Reply says 10 / ten days.
