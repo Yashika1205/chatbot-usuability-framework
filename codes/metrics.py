@@ -1,5 +1,5 @@
 """
-metrics_v2.py - scoring engine for the Automated Usability Testing Framework.
+metrics.py - scoring engine for the Automated Usability Testing Framework.
 
 Bugs in metrics.py that this file fixes (all verified on your Oct-9 logs):
   CR   _check_criteria() looked for the literal text "meat/fish suggested" inside the reply, so
@@ -20,9 +20,9 @@ Bugs in metrics.py that this file fixes (all verified on your Oct-9 logs):
        Thresholds come from logs/mattr_thresholds.json only (old code had two conflicting sets).
 
 Usage:
-  python metrics_v2.py --runs 1 2 3                 # per-run + mean/SD table, writes CSV/JSON
-  python metrics_v2.py --runs 1 --allow-partial     # if judge scores are not ready yet
-  python metrics_v2.py --kappa human_labels.csv     # judge-vs-human Cohen's kappa
+  python metrics.py --runs 1 2 3                 # per-run + mean/SD table, writes CSV/JSON
+  python metrics.py --runs 1 --allow-partial     # if judge scores are not ready yet
+  python metrics.py --kappa human_labels.csv     # judge-vs-human Cohen's kappa
 """
 
 import argparse, json, os, re
